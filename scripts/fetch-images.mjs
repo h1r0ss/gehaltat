@@ -1,6 +1,6 @@
 // Downloads images attached to collected posts (mostly payslip screenshots) so extraction agents
 // can look at them. Each image is stored as data/images/<postId>-<n>.jpg, converted and shrunk
-// with macOS `sips` to at most 1568 px on the long edge (the size the model reads anyway).
+// (macOS `sips`, elsewhere ImageMagick) to at most 1568 px on the long edge (the size the model reads anyway).
 // Images contain personal data: they stay local (gitignored) and are removed with
 // `npm run purge-images` once extraction is done. Posts that already have an extraction result
 // are skipped, so a re-run after a new collection only fetches the new posts' images.
@@ -78,7 +78,12 @@ async function fetchImage({ url, file }) {
 }
 
 // Converts to JPEG and shrinks (never enlarges) so the long edge is at most MAX_EDGE.
+// macOS uses the built-in `sips`; other systems use ImageMagick (`convert`, first frame only).
 async function toJpeg(input, output) {
+  if (process.platform !== 'darwin') {
+    await run('convert', [`${input}[0]`, '-resize', `${MAX_EDGE}x${MAX_EDGE}>`, output]);
+    return;
+  }
   const { stdout } = await run('sips', ['-g', 'pixelWidth', '-g', 'pixelHeight', input]);
   const longEdge = Math.max(...[...stdout.matchAll(/pixel(?:Width|Height): (\d+)/g)].map((match) => Number(match[1])));
   const resize = longEdge > MAX_EDGE ? ['-Z', String(MAX_EDGE)] : [];

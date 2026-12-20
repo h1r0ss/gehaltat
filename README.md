@@ -20,7 +20,7 @@ npm run build        # type-check and production build to dist/
 | Step | Command | Output |
 |---|---|---|
 | 1. Collect all posts and full comment threads | `npm run collect` | `data/raw/posts.jsonl`, `data/raw/collection-log.json` |
-| 2. Download attached images (payslips), shrunk to ≤1568 px | `npm run images` | `data/images/*.jpg` (local only) |
+| 2. Download attached images (payslips), shrunk to ≤1568 px (macOS `sips`, elsewhere ImageMagick) | `npm run images` | `data/images/*.jpg` (local only) |
 | 3. OCR the images with local tesseract (cross-check only) | `npm run ocr` | `data/raw/ocr.jsonl` (local only) |
 | 4. Write compact shards for extraction | `npm run prepare-extraction` | `data/extraction/input/*.md` |
 | 5. Agents read each post: text, comments and images (see `docs/extraction-guide.md`) | agent writes output, then `npm run check-extraction -- <shard.md>` | `data/extraction/output/*.jsonl` |
@@ -30,7 +30,7 @@ npm run build        # type-check and production build to dist/
 
 Steps 1–5 are incremental: re-runs skip posts, images and shards that were already processed.
 
-- **Collection** (`scripts/collect.mjs`) reads the [Arctic Shift](https://github.com/ArthurHeitmann/arctic_shift) Reddit archive API, because reddit.com rejects server-side requests. Each run re-fetches the whole subreddit (it was created on 5 February 2026, so this is only a few thousand items). Requests are sequential and back off on rate limits. Completeness check on 30 September 2026: every one of the 1,185 r/GehaltAT posts known to the independent [PullPush](https://pullpush.io) archive was in the collection (1,271 posts); reddit.com itself could not be queried to compare.
+- **Collection** (`scripts/collect.mjs`) reads the [Arctic Shift](https://github.com/ArthurHeitmann/arctic_shift) Reddit archive API, because reddit.com rejects server-side requests. Runs are incremental: posts and comments of the last 30 days (`REFRESH_DAYS`), or since the newest stored post after a longer pause, are fetched again, so new posts get their full comment threads; older posts keep their stored comments and only their score, comment count, flair and removal status are refreshed by id. `FULL=1 npm run collect` re-fetches the whole subreddit (created on 5 February 2026). Requests are sequential and back off on rate limits. Completeness check on 30 September 2026: every one of the 1,185 r/GehaltAT posts known to the independent [PullPush](https://pullpush.io) archive was in the collection (1,271 posts); reddit.com itself could not be queried to compare.
 - **Extraction** is done by LLM agents following `docs/extraction-guide.md`. They read the post text, the relevant comments and an OCR transcript of each payslip, and open the image itself when the transcript is unclear. Agents may only report figures stated in the post or printed on the payslip, never computed ones. Figures read from the image itself need an `[image] …` evidence line. Posts without images and without any figure-like text are skipped automatically (`data/extraction/output/auto-skip.jsonl`).
 - **Validation** (`scripts/lib/records.mjs`) checks every figure against the post text, the comments and the local OCR text. It also checks plausible ranges and net/gross and annual/monthly ratios. Image figures that OCR cannot confirm are kept with `figuresVerified: false` and confidence capped at 0.8. Other unconfirmed figures are dropped, and records without a usable figure are rejected (`data/processed/rejected.json`).
 - **Derived values**: missing annual gross = monthly × payments per year; missing monthly = annual ÷ payments, or hourly × hours × 4.33. Payments per year default to 14 (the Austrian norm) unless stated. Derived fields are listed in each record's `derived` array and marked in the UI. Seniority follows stated experience (junior < 2, mid 2–5, senior 6+ years), except for leads.
@@ -38,7 +38,7 @@ Steps 1–5 are incremental: re-runs skip posts, images and shards that were alr
 
 ## Publishing
 
-`npm run build` writes a static site to `dist/` (the dataset is `dist/data/salaries.json`). Host it on any static host (Netlify, Cloudflare Pages, GitHub Pages, S3) with gzip or brotli enabled. To refresh the data, run steps 1–7 above, then build again. Removals and deletions on Reddit are only picked up by a fresh `npm run collect`.
+`npm run build` writes a static site to `dist/` (the dataset is `dist/data/salaries.json`). Host it on any static host (Netlify, Cloudflare Pages, GitHub Pages, S3) with gzip or brotli enabled. To refresh the data, run steps 1–7 above, then build again. Removed posts are picked up by every `npm run collect`; deleted comments on posts older than the refresh window only by `FULL=1 npm run collect`.
 
 **GitHub Pages (free):** the build uses relative paths (`base: './'` in `vite.config.ts`), so it works under `https://<user>.github.io/<repo>/`. `.github/workflows/deploy.yml` tests, builds and deploys on every push to `main`; enable it once under Settings → Pages → Source: "GitHub Actions". Only `public/data/salaries.json` (redacted) is committed; the raw posts, extraction files, reports and note translations stay local (see `.gitignore`), so the data is refreshed by running the pipeline locally and pushing the new `public/data/salaries.json`.
 
