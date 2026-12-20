@@ -1044,6 +1044,14 @@
     "Utility Field Supervisor": "service-field-technicians",
     "Digital Transformation Manager": "business-strategy-consulting",
     "Steel Construction Fitter": "skilled-trades-crafts",
-    "Auditor": "finance-accounting"
+    "Auditor": "finance-accounting",
+    "Program Manager": "project-management",
+    "Facility Technician": "service-field-technicians",
+    "Product Developer": "degree-engineers",
+    "Industrial Electrician": "electrical-installation",
+    "Technical Drafter": "technical-design-drafting",
+    "Software Architect": "it-infrastructure-operations",
+    "Support Team Lead": "it-infrastructure-operations",
+    "Sales Manager": "b2b-sales-account-management"
   }
 }
