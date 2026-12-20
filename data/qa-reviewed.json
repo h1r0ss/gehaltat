@@ -1,6 +1,8 @@
 {
   "comment": "QA flags checked by hand against the source and kept as they are; npm run qa leaves them out so only new findings show. Key: record id, then check name and the reason.",
   "records": {
+    "1w4jnwv": { "mix-up": "Monatslohn 2,948.85 read from the payslip image; the same collective-agreement wage appears in other posts" },
+    "1tun4x1": { "title-outlier": "medtech field sales, all-in, 8 years; base 7,342 read from the payslip image" },
     "1vv5jzl": { "label": "payslip OCR merges columns; gross 3,474.75 and payout 2,515.65 fit a 30h month", "privacy": "\"Kinder- und Jugend-WG\" is the workplace (residential youth care), not a family detail" },
     "1szoyj4": { "label": "civil-servant payslip layout; net 3,031.18 against gross 4,542.21 is plausible" },
     "1sl5gih": { "label": "civil-servant payslip layout; net 2,776.18 against gross 3,979.84 is plausible" },

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T22:46:28.943Z",
+  "generatedAt": "2026-12-20T23:32:07.387Z",
   "subreddit": "GehaltAT",
   "roleFamilies": [
     {
@@ -718,8 +718,8 @@
   "coverage": {
     "postsCollected": 1006,
     "commentsCollected": 27503,
-    "postsWithSalary": 611,
-    "records": 617,
+    "postsWithSalary": 625,
+    "records": 631,
     "firstPostDate": "2026-02-10",
     "lastPostDate": "2026-12-17"
   },
@@ -2446,8 +2446,8 @@
       ],
       "figuresVerified": true,
       "evidence": [
-        "Brutto 4.867,68",
-        "Netto 3.659,78"
+        "[image] Brutto 4.867,68",
+        "[image] Netto 3.659,78"
       ],
       "confidence": 0.85,
       "notes": "Mechanical engineer with HTL diploma, 7 years at the company, 38.5h. Clean month.",
@@ -2476,7 +2476,7 @@
       "paymentsPerYear": 14,
       "grossMonthly": 3636.93,
       "grossAnnual": 50917,
-      "netMonthly": 2470.62,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": null,
@@ -2488,12 +2488,11 @@
       ],
       "figuresVerified": true,
       "evidence": [
-        "[image] Summe Brutto 3.636,93",
-        "Auszahlungsbetrag EURO 2.470,62"
+        "[image] Summe Brutto 3.636,93"
       ],
-      "confidence": 0.8,
-      "notes": "C# developer with HTL IT diploma, 4 years at the company. Gross includes a 350.10 supplement and 33.13 home-office expense refund; payout is after an employee pension fund contribution.",
-      "notesDe": "C#-Entwickler mit HTL-Abschluss in Informationstechnologie, 4 Jahre im Unternehmen. Brutto enthält 350,10 € Ergänzungszulage und 33,13 € Aufwandserstattung für das Arbeitszimmer; Auszahlung nach Abzug eines Pensionskassenbeitrags.",
+      "confidence": 0.7,
+      "notes": "C# developer with an HTL IT diploma, 4 years at the company. Gross includes a 350.10 supplement and a 33.13 home-office refund; the 2,470.62 payout comes after an employee pension fund contribution.",
+      "notesDe": "C#-Entwickler mit HTL-Abschluss (IT), 4 Jahre im Unternehmen. Das Brutto enthält eine Ergänzungszulage von 350,10 € und einen Homeoffice-Kostenersatz von 33,13 €; die Auszahlung von 2.470,62 € folgt nach einem Pensionskassenbeitrag des Dienstnehmers.",
       "collectiveAgreementGroup": null
     },
     {
@@ -2598,7 +2597,7 @@
       "seniority": null,
       "experienceYears": null,
       "region": null,
-      "hoursPerWeek": null,
+      "hoursPerWeek": 60,
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
@@ -3440,7 +3439,7 @@
       "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
-      "allIn": null,
+      "allIn": true,
       "collectiveAgreement": "Metallindustrie",
       "salarySource": "post",
       "derived": [
@@ -3449,7 +3448,8 @@
       ],
       "figuresVerified": true,
       "evidence": [
-        "Geboten werden 3.400 € brutto bei einer 4-Tage-Woche"
+        "Geboten werden 3.400 € brutto bei einer 4-Tage-Woche",
+        "sämtliche 50-%-Zuschläge (z. B. bei Überstunden über 10 Stunden täglich) abgegolten"
       ],
       "confidence": 0.8,
       "notes": "Offer for field service technician (electrical/metal), 4x9.6h week; contract would classify as VG 2 and offset overtime surcharges via overpayment.",
@@ -3591,8 +3591,8 @@
       "upvotes": 0,
       "numComments": 19,
       "jobTitle": "Ordinationsassistenz (Quereinstieg)",
-      "standardizedTitle": "Unspecified Position",
-      "roleFamily": "other",
+      "standardizedTitle": "Medical Office Assistant",
+      "roleFamily": "administrative-clerical",
       "industry": "Healthcare & Social",
       "seniority": null,
       "experienceYears": null,
@@ -3685,7 +3685,7 @@
       "paymentsPerYear": 14,
       "grossMonthly": 6428.57,
       "grossAnnual": 90000,
-      "netMonthly": 3770.28,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": null,
@@ -3697,12 +3697,11 @@
       "figuresVerified": true,
       "evidence": [
         "Jahresgehalt: 90k € brutto",
-        "Gehalt 6.428,57",
-        "NETTO 3.770,28"
+        "Gehalt 6.428,57"
       ],
-      "confidence": 0.8,
-      "notes": "Field sales engineer for industrial plants. Base salary; payslip adds a 272 company-car benefit (non-cash). Target bonus of 30% and per diems on top; 30-60h working time.",
-      "notesDe": "Außendienst-Vertriebsingenieur für Industrieanlagen. Grundgehalt; der Lohnzettel weist zusätzlich 272 € Sachbezug für den Firmenwagen aus. Dazu 30 % Zielprämie und Diäten; Arbeitszeit 30–60 Std.",
+      "confidence": 0.75,
+      "notes": "Field sales engineer for industrial plants, 30-60h. Base salary; payslip adds a 272 non-cash company-car benefit, so net omitted. Target bonus 30% and per diems on top.",
+      "notesDe": "Vertriebsingenieur im Außendienst für Industrieanlagen, 30–60 Std. Grundgehalt; der Lohnzettel enthält zusätzlich einen Sachbezug von 272 € für den Firmenwagen, daher kein Netto. Zielbonus 30 % und Diäten kommen dazu.",
       "collectiveAgreementGroup": null
     },
     {
@@ -3717,7 +3716,7 @@
       "jobTitle": "Produktionsmitarbeiter Lebensmittelproduktion (Leihfirma)",
       "standardizedTitle": "Production Worker",
       "roleFamily": "production-manufacturing-operations",
-      "industry": "Other",
+      "industry": "Engineering & Manufacturing",
       "seniority": null,
       "experienceYears": null,
       "region": null,
@@ -3863,8 +3862,8 @@
       ],
       "figuresVerified": true,
       "evidence": [
-        "Brutto 6.007,17",
-        "Netto 3.888,73"
+        "[image] Brutto 6.007,17",
+        "[image] Netto 3.888,73"
       ],
       "confidence": 0.85,
       "notes": "Head of digital marketing leading a small team, about 2 home-office days a week. Gross includes a small transit-ticket benefit. Clean month.",
@@ -3927,7 +3926,7 @@
       "industry": "Legal",
       "seniority": "senior",
       "experienceYears": 9,
-      "region": "Upper Austria",
+      "region": null,
       "hoursPerWeek": 38.5,
       "employmentType": "employee",
       "salaryKind": "current",
@@ -5065,19 +5064,18 @@
       "bonusAnnual": null,
       "allIn": true,
       "collectiveAgreement": null,
-      "salarySource": "image",
+      "salarySource": "comment",
       "derived": [
         "paymentsPerYear",
         "grossAnnual"
       ],
       "figuresVerified": true,
       "evidence": [
-        "[image] Basic Salary 1.900,00",
-        "[image] All-In Flat Rate 200,00"
+        "Base 1,900€ + 250€ for shifts (Not 9-5) + 200€ for hours out of office as standard."
       ],
       "confidence": 0.7,
-      "notes": "Base only; payslip also shows 250 shift bonus, 200 all-in flat rate and about 3,360 commission. Contracted 38.5h, works 50-60h.",
-      "notesDe": "Nur Grundgehalt; der Lohnzettel zeigt zusätzlich 250 € Schichtzulage, 200 € All-In-Pauschale und rund 3.360 € Provision. Vertraglich 38,5 Std., arbeitet 50–60 Std.",
+      "notes": "Private aviation sales role: 1,900 base plus 250 for shift work and a 200 flat rate for hours out of office, commission on top. Contracted 38.5h but usually 50-60h.",
+      "notesDe": "Vertrieb in der Privatluftfahrt: 1.900 € Grundgehalt plus 250 € für Schichtarbeit und 200 € Pauschale für Stunden außerhalb des Büros, dazu Provision. Vertraglich 38,5 Std., meist 50–60 Std.",
       "collectiveAgreementGroup": null
     },
     {
@@ -5683,9 +5681,9 @@
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 4369.49,
-      "grossAnnual": 61173,
-      "netMonthly": 2894.39,
+      "grossMonthly": 4105.6,
+      "grossAnnual": 57478,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": null,
@@ -5695,14 +5693,13 @@
         "paymentsPerYear",
         "grossAnnual"
       ],
-      "figuresVerified": false,
+      "figuresVerified": true,
       "evidence": [
-        "[image] Summe Bruttobezüge 4.369,49",
-        "[image] IBAN 2.894,39"
+        "[image] Grundvergütung 4.105,60"
       ],
-      "confidence": 0.8,
-      "notes": "General university staff (MedUni Wien), QM of scientific output, post-PhD but non-research track; irregular extra workshop income (240-480 EUR) not included; next KV step in 3-3.5 yrs.",
-      "notesDe": "Allgemeines Universitätspersonal (MedUni Wien), Qualitätsmanagement für wissenschaftlichen Output, nach dem PhD aber nicht in der Forschungslaufbahn; unregelmäßiges Zusatzeinkommen aus Workshops (240–480 €) nicht enthalten; nächste KV-Stufe in 3–3,5 Jahren.",
+      "confidence": 0.75,
+      "notes": "General university staff (MedUni Wien), QM of scientific output, post-PhD but non-research track; base pay only, month also shows a MedUni special payment and a job-ticket subsidy, so net omitted.",
+      "notesDe": "Allgemeines Universitätspersonal (MedUni Wien), Qualitätsmanagement wissenschaftlicher Leistungen, nach dem PhD, aber nicht in der Forschung; nur Grundgehalt, im Monat auch eine Sonderzahlung und ein Jobticket-Zuschuss, daher kein Netto.",
       "collectiveAgreementGroup": null
     },
     {
@@ -5865,7 +5862,7 @@
       ],
       "figuresVerified": false,
       "evidence": [
-        "[image] Gehalt 5.700,00",
+        "[image] Summe der Bezüge 5.700,00",
         "[image] Auszahlung 3.527,77"
       ],
       "confidence": 0.8,
@@ -6020,7 +6017,7 @@
       "paymentsPerYear": 14,
       "grossMonthly": 5170,
       "grossAnnual": 72380,
-      "netMonthly": 3195.67,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": 8000,
       "allIn": null,
@@ -6036,9 +6033,9 @@
         "3.195,67 Netto",
         "Jahresprämie von ca. 8.000€"
       ],
-      "confidence": 0.85,
-      "notes": "Retail controller; Brutto as stated excludes a 212 EUR Jobrad (bike-lease) salary conversion seen on payslip; ca. 8k annual bonus and 64 EUR/month meal voucher also reported.",
-      "notesDe": "Controller im Einzelhandel; das angegebene Brutto schließt eine am Lohnzettel ersichtliche Gehaltsumwandlung von 212 € für ein Jobrad (Fahrrad-Leasing) aus; zusätzlich werden ca. 8.000 € Jahresbonus und 64 €/Monat Essensgutschein angegeben.",
+      "confidence": 0.75,
+      "notes": "Retail controller; 5,170 gross as OP states (payslip gross is reduced by a 212 bike-lease conversion, so net omitted). Ca. 8k annual bonus and 64 EUR/month meal voucher also reported.",
+      "notesDe": "Controller im Handel; 5.170 € brutto laut Poster (das Brutto am Lohnzettel ist um 212 € Jobrad-Umwandlung gekürzt, daher kein Netto). Dazu ca. 8.000 € Jahresbonus und 64 € Essensgutscheine im Monat.",
       "collectiveAgreementGroup": null
     },
     {
@@ -6369,48 +6366,6 @@
       "collectiveAgreementGroup": null
     },
     {
-      "id": "1w68zpr",
-      "postId": "1w68zpr",
-      "sourceUrl": "https://www.reddit.com/r/GehaltAT/comments/1w68zpr/",
-      "postDate": "2026-09-03",
-      "postTitle": "Maschinenmonteur im Gleisbau",
-      "flair": null,
-      "upvotes": 119,
-      "numComments": 89,
-      "jobTitle": "Maschinenmonteur im Gleisbau",
-      "standardizedTitle": "Track Technician",
-      "roleFamily": "skilled-trades-crafts",
-      "industry": "Construction & Trades",
-      "seniority": "junior",
-      "experienceYears": null,
-      "region": null,
-      "hoursPerWeek": 38.5,
-      "employmentType": "employee",
-      "salaryKind": "current",
-      "paymentsPerYear": 14,
-      "grossMonthly": 2909.34,
-      "grossAnnual": 40731,
-      "netMonthly": null,
-      "hourlyGross": 18.59,
-      "bonusAnnual": null,
-      "allIn": null,
-      "collectiveAgreement": null,
-      "salarySource": "image",
-      "derived": [
-        "paymentsPerYear",
-        "grossAnnual"
-      ],
-      "figuresVerified": true,
-      "evidence": [
-        "[image] Stundenlohn 18,59",
-        "[image] Grundlohn 2.909,34"
-      ],
-      "confidence": 0.75,
-      "notes": "Base pay for track construction worker; payslip includes extensive variable items (39h overtime, night work, weekend premiums, daily allowances).",
-      "notesDe": "Grundlohn für einen Gleisbauarbeiter; der Lohnzettel enthält umfangreiche variable Posten (39 Std. Überstunden, Nachtarbeit, Wochenendzuschläge, Tagesdiäten).",
-      "collectiveAgreementGroup": null
-    },
-    {
       "id": "1w6e9zl",
       "postId": "1w6e9zl",
       "sourceUrl": "https://www.reddit.com/r/GehaltAT/comments/1w6e9zl/",
@@ -6470,9 +6425,9 @@
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 3675.17,
-      "grossAnnual": 51452,
-      "netMonthly": 2612.22,
+      "grossMonthly": 2948.85,
+      "grossAnnual": 41284,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": null,
@@ -6482,14 +6437,14 @@
         "paymentsPerYear",
         "grossAnnual"
       ],
-      "figuresVerified": true,
+      "figuresVerified": false,
       "evidence": [
-        "[image] Brutto 3.675,17",
-        "[image] Netto 2.612,22"
+        "[image] Monatslohn 2.948,85",
+        "[image] Leistungspramie 400,00"
       ],
-      "confidence": 0.85,
-      "notes": "Clean payslip with fixed allowances. Started at 2600-2700 brutto, now 3000-3100 after master certification. Will increase to 3700 in 5 months.",
-      "notesDe": "Sauberer Lohnzettel mit fixen Zulagen. Start bei 2.600–2.700 € brutto, jetzt 3.000–3.100 € nach dem Meisterbrief. Steigt in 5 Monaten auf 3.700 €.",
+      "confidence": 0.75,
+      "notes": "Base 2948.85; payslip also shows a 400 performance premium and 122.43 assembly allowance. Post states pay rises to about 3000-3100 after master certification.",
+      "notesDe": "Grundlohn 2.948,85 €; der Lohnzettel zeigt zusätzlich 400 € Leistungsprämie und 122,43 € Montagezulage. Laut Post steigt der Lohn nach der Meisterprüfung auf etwa 3.000–3.100 €.",
       "collectiveAgreementGroup": null
     },
     {
@@ -6596,8 +6551,8 @@
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 3637.33,
-      "grossAnnual": 50923,
+      "grossMonthly": 3600,
+      "grossAnnual": 50400,
       "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
@@ -6611,11 +6566,11 @@
       "figuresVerified": true,
       "evidence": [
         "[image] Gehalt 3.600,00",
-        "[image] Fahtverg./SV frei 37,33"
+        "[image] FAHRTVERG./SV FREI 37,33"
       ],
       "confidence": 0.7,
-      "notes": "HTL grad, entry position; will increase to 3700€ in 5 months with good performance. 38.5h contracted, often works 44h with gleitzeit comp.",
-      "notesDe": "HTL-Absolvent, Einstiegsposition; steigt bei guter Leistung in 5 Monaten auf 3.700 €. Vertraglich 38,5 Std., arbeitet oft 44 Std. mit Gleitzeitausgleich.",
+      "notes": "HTL graduate in an entry role, 38.5h contracted and often 44h with flexitime paid out at +50%. Base 3600 plus 37.33 tax-free travel allowance.",
+      "notesDe": "HTL-Absolvent in einer Einstiegsposition, vertraglich 38,5 Std., oft 44 Std. mit Gleitzeit-Auszahlung zu +50 %. Grundgehalt 3.600 € plus 37,33 € steuerfreie Fahrtvergütung.",
       "collectiveAgreementGroup": null
     },
     {
@@ -6656,8 +6611,8 @@
         "[image] Auszahlung 2.401,31"
       ],
       "confidence": 0.85,
-      "notes": "Intern/student; KV metal collective agreement. Comments note this is good for internship. Will reach 3800€ brutto with bachelor, 4500€ brutto with master.",
-      "notesDe": "Praktikant/Student; Metaller-Kollektivvertrag. Kommentare bezeichnen dies als gut für ein Praktikum. Erreicht 3.800 € brutto mit Bachelor, 4.500 € brutto mit Master.",
+      "notes": "Paid internship during BSc studies, hourly pay at metal KV; comments give 3800 with a completed bachelor and 4500 with a master.",
+      "notesDe": "Bezahltes Praktikum während des Bachelorstudiums, Stundenlohn nach Metall-KV; laut Kommentaren 3.800 € mit Bachelor- und 4.500 € mit Masterabschluss.",
       "collectiveAgreementGroup": null
     },
     {
@@ -6716,12 +6671,12 @@
       "seniority": "senior",
       "experienceYears": 6,
       "region": null,
-      "hoursPerWeek": null,
+      "hoursPerWeek": 38.5,
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 4284.47,
-      "grossAnnual": 59983,
+      "grossMonthly": 3579.83,
+      "grossAnnual": 50118,
       "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
@@ -6738,8 +6693,8 @@
         "[image] Provision scharfen 588,17"
       ],
       "confidence": 0.65,
-      "notes": "Unclean payslip with commission (588 provision). Base 3579.83; total gross 4284.47. Not using net due to variable commission items.",
-      "notesDe": "Unsauberer Lohnzettel mit Provision (588 € Provision). Basis 3.579,83 €; Gesamtbrutto 4.284,47 €. Netto wird wegen variabler Provisionsposten nicht verwendet.",
+      "notes": "Base Monatslohn 3579.83; payslip also shows 588.17 and 91.50 sales commission, 24 travel allowance and a small shift allowance, so net is not used.",
+      "notesDe": "Monatslohn 3.579,83 €; der Lohnzettel zeigt zusätzlich 588,17 € und 91,50 € Provision, 24 € Fahrtkostenzuschuss und eine kleine Schichtzulage, daher kein Netto.",
       "collectiveAgreementGroup": null
     },
     {
@@ -6804,8 +6759,8 @@
       "employmentType": "intern",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 1686.46,
-      "grossAnnual": 23610,
+      "grossMonthly": 1666.46,
+      "grossAnnual": 23330,
       "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
@@ -6819,11 +6774,11 @@
       "figuresVerified": true,
       "evidence": [
         "[image] Gehalt 1.666,46",
-        "[image] Auszahlung 1.993,33"
+        "[image] KM Geld 115,50"
       ],
-      "confidence": 0.45,
-      "notes": "Payslip has OCR errors and is hard to read. Netto appears higher than gross on transcript. Has offer for 1000-1250 brutto for 10-15h/week during studies.",
-      "notesDe": "Lohnzettel enthält OCR-Fehler und ist schwer lesbar. Im Transkript erscheint Netto höher als Brutto. Hat ein Angebot über 1.000–1.250 € brutto für 10–15 Std./Woche neben dem Studium.",
+      "confidence": 0.6,
+      "notes": "Holiday-job month; payslip also has 115.50 mileage money and holiday and Christmas bonus shares, so net omitted. Offer of 1000-1250 for 10-15h a week during studies.",
+      "notesDe": "Ferialmonat; der Lohnzettel enthält zusätzlich 115,50 € Kilometergeld sowie anteiliges Urlaubs- und Weihnachtsgeld, daher kein Netto. Angebot von 1.000–1.250 € für 10–15 Std. pro Woche während des Studiums.",
       "collectiveAgreementGroup": null
     },
     {
@@ -7179,7 +7134,7 @@
       "paymentsPerYear": 14,
       "grossMonthly": 4239.82,
       "grossAnnual": 59357,
-      "netMonthly": 2818.31,
+      "netMonthly": 2828.91,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": false,
@@ -7192,12 +7147,12 @@
       "figuresVerified": true,
       "evidence": [
         "[image] Gehalt 4.239,82",
-        "[image] Auszahlung 2.818,31",
+        "[image] Netto 2.828,91",
         "38,5 stunden die woche kein allin"
       ],
-      "confidence": 0.9,
-      "notes": "HTL, 6y building automation then 4y energy sector. No all-in, no staff responsibility. Made 65k brutto annual with overtime.",
-      "notesDe": "HTL, 6 Jahre Gebäudeautomation, danach 4 Jahre Energiebranche. Kein All-In, keine Personalverantwortung. Kam mit Überstunden auf 65.000 € brutto im Jahr.",
+      "confidence": 0.85,
+      "notes": "HTL, 6 years building automation then 4 years in energy. No all-in, 38.5h, no reports. A 148.39 premium is shown in brackets outside the Brutto.",
+      "notesDe": "HTL, 6 Jahre Gebäudeautomation, danach 4 Jahre in der Energiebranche. Kein All-In, 38,5 Std., keine Mitarbeiterverantwortung. Eine Prämie von 148,39 € steht in Klammern außerhalb des Bruttos.",
       "collectiveAgreementGroup": null
     },
     {
@@ -7262,9 +7217,9 @@
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 3474.75,
-      "grossAnnual": 48647,
-      "netMonthly": 2515.65,
+      "grossMonthly": 2905.14,
+      "grossAnnual": 40672,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": null,
@@ -7277,12 +7232,11 @@
       "figuresVerified": true,
       "evidence": [
         "[image] Gehalt 2.905,14",
-        "[image] Brutto 3.474,75",
-        "[image] Auszahlung 2.515,65"
+        "[image] Brutto 3.474,75"
       ],
-      "confidence": 0.8,
-      "notes": "30h/week in 24h shift work. SWÖ collective agreement VWG 8 (5yr experience credited). Shift/night/weekend premiums included. Also works side jobs.",
-      "notesDe": "30 Std./Woche im 24-Stunden-Schichtdienst. SWÖ-Kollektivvertrag, Verwendungsgruppe 8 (5 Jahre Erfahrung angerechnet). Schicht-, Nacht- und Wochenendzulagen inkludiert. Arbeitet zusätzlich Nebenjobs.",
+      "confidence": 0.75,
+      "notes": "30h week worked in 24h shifts; base 2905.14, the month also has night-duty, Sunday and public-holiday premiums paid per hour (Brutto 3474.75). SWÖ VWG 8 with 5 years credited.",
+      "notesDe": "30-Std.-Woche in 24-Std.-Diensten; Grundgehalt 2.905,14 €, im Monat zusätzlich stundenweise Nachtdienst-, Sonntags- und Feiertagszuschläge (Brutto 3.474,75 €). SWÖ VWG 8 mit 5 angerechneten Jahren.",
       "collectiveAgreementGroup": "VWG 8"
     },
     {
@@ -7388,9 +7342,9 @@
       "employmentType": "civil_servant",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 6327.27,
-      "grossAnnual": 88582,
-      "netMonthly": 3872.41,
+      "grossMonthly": 5991.69,
+      "grossAnnual": 83884,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": null,
@@ -7402,12 +7356,12 @@
       ],
       "figuresVerified": true,
       "evidence": [
-        "[image] Gesamtbrutto 6.327,27",
-        "[image] Gesetzliches Netto 3.872,41"
+        "[image] Gehalt 5.991,69",
+        "[image] Gesamtbrutto 6.327,27"
       ],
-      "confidence": 0.9,
-      "notes": "Lawyer (Juristin) in public sector, Vorarlberg. 4 years experience excluding court year/internships. Expert role without management. Automatic advancement every 24 months.",
-      "notesDe": "Juristin im öffentlichen Dienst, Vorarlberg. 4 Jahre Erfahrung, Gerichtsjahr und Praktika nicht mitgezählt. Expertenrolle ohne Führungsverantwortung. Automatische Vorrückung alle 24 Monate.",
+      "confidence": 0.75,
+      "notes": "Expert role without staff responsibility in an outsourced public body, 4 years experience, automatic advancement every 24 months. Base 5991.69 plus 352 fixed allowance and 33 travel money, minus a 49.42 bike-lease conversion.",
+      "notesDe": "Expertinnenrolle ohne Personalverantwortung in einer ausgegliederten öffentlichen Einrichtung, 4 Jahre Erfahrung, automatische Vorrückung alle 24 Monate. Grundgehalt 5.991,69 € plus 352 € fixe Zulage und 33 € Fahrtkostenvergütung, abzüglich 49,42 € Dienstrad-Umwandlung.",
       "collectiveAgreementGroup": null
     },
     {
@@ -7515,7 +7469,7 @@
       "paymentsPerYear": 14,
       "grossMonthly": 3700,
       "grossAnnual": 51800,
-      "netMonthly": 2502.61,
+      "netMonthly": 2575.54,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": null,
@@ -7531,8 +7485,8 @@
         "[image] Netto 2.575,54"
       ],
       "confidence": 0.85,
-      "notes": "Entry salary after Bachelor in civil engineering, no prior experience. Works for major Austrian construction firm (Essen-based). Comments indicate typical entry salary; more expected with experience.",
-      "notesDe": "Einstiegsgehalt nach Bachelor in Bauingenieurwesen, keine Vorerfahrung. Arbeitet für ein großes österreichisches Bauunternehmen (mit Sitz in Essen). Kommentare deuten auf ein typisches Einstiegsgehalt hin; mit Erfahrung wird mehr erwartet.",
+      "notes": "Entry-level estimator (Kalkulant) after a civil engineering bachelor, no prior experience, 40h.",
+      "notesDe": "Kalkulant als Berufseinstieg nach einem Bachelor in Bauingenieurwesen, keine Vorerfahrung, 40 Std.",
       "collectiveAgreementGroup": null
     },
     {
@@ -7728,7 +7682,7 @@
       "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
-      "allIn": false,
+      "allIn": null,
       "collectiveAgreement": null,
       "salarySource": "image",
       "derived": [
@@ -7767,7 +7721,7 @@
       "paymentsPerYear": 14,
       "grossMonthly": 4393.21,
       "grossAnnual": 61505,
-      "netMonthly": 2857.22,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": null,
@@ -7780,11 +7734,11 @@
       "figuresVerified": true,
       "evidence": [
         "[image] Gehalt 4393,21",
-        "[image] Uberweisung 2.857,22"
+        "[image] Betriebsratsumlage -21,97"
       ],
-      "confidence": 0.85,
-      "notes": "Commercial specialist at Wiener Stadtwerke (confirmed via payslip format in comments); clean month, no overtime or bonus.",
-      "notesDe": "Kaufmännischer Sachbearbeiter bei den Wiener Stadtwerken (laut Kommentaren anhand des Lohnzettelformats bestätigt); sauberer Monat, keine Überstunden oder Prämie.",
+      "confidence": 0.75,
+      "notes": "Commercial specialist with a law master, 37.5h, clean Gehalt month; payout withheld because canteen consumption and works-council dues are deducted after tax.",
+      "notesDe": "Kaufmännische Fachkraft mit Master in Wirtschaftsrecht, 37,5 Std., sauberer Gehaltsmonat; kein Netto, weil Konsumation und Betriebsratsumlage nach Steuern abgezogen werden.",
       "collectiveAgreementGroup": null
     },
     {
@@ -8014,8 +7968,8 @@
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 9467.76,
-      "grossAnnual": 132549,
+      "grossMonthly": 7867.76,
+      "grossAnnual": 110149,
       "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
@@ -8028,12 +7982,12 @@
       ],
       "figuresVerified": true,
       "evidence": [
-        "[image] Total gross amount 9.467, 76",
-        "[image] Bank transfer 6.429,30"
+        "[image] Y103 Bonehty Salary 7.867,76",
+        "[image] 3149 Car allowance taxable 1.100, 00"
       ],
-      "confidence": 0.8,
-      "notes": "Solution Architect at Big Tech (Mag7) in Vienna, AI/Cloud consulting. No all-in; overtime paid or converted to time off. Fixed car & wellness allowances.",
-      "notesDe": "Solution Architect bei einem Big-Tech-Konzern (Mag7) in Wien, AI-/Cloud-Beratung. Kein All-In; Überstunden werden ausbezahlt oder in Zeitausgleich umgewandelt. Fixe Auto- und Wellness-Zulagen.",
+      "confidence": 0.75,
+      "notes": "Solution Architect in cloud/AI at a large tech firm in Vienna, no all-in, overtime paid or taken as time off. Base 7867.76 plus 1100 car allowance and 500 wellness benefit.",
+      "notesDe": "Solution Architect für Cloud/KI bei einem großen Tech-Konzern in Wien, kein All-In, Überstunden bezahlt oder als Zeitausgleich. Grundgehalt 7.867,76 € plus 1.100 € Autopauschale und 500 € Wellness-Leistung.",
       "collectiveAgreementGroup": null
     },
     {
@@ -9171,7 +9125,7 @@
       "industry": "Logistics & Transport",
       "seniority": "senior",
       "experienceYears": 7,
-      "region": null,
+      "region": "Vienna",
       "hoursPerWeek": 38.5,
       "employmentType": "employee",
       "salaryKind": "current",
@@ -9194,8 +9148,8 @@
         "[image] Netto 3.008,47"
       ],
       "confidence": 0.9,
-      "notes": "All-in contract (rarely works more than 40h); logistics solution design role, contract-logistics calculations, 7 years experience.",
-      "notesDe": "All-In-Vertrag (arbeitet selten mehr als 40 Std.); Rolle im Logistik-Lösungsdesign, Kalkulation für Kontraktlogistik, 7 Jahre Erfahrung.",
+      "notes": "All-in logistics solution design role, rarely above 40h. Gehalt 4591.10 is the whole Brutto; tax-free meal vouchers sit outside it.",
+      "notesDe": "All-In, Solution Design in der Logistik, selten über 40 Std. Das Gehalt von 4.591,10 € ist das gesamte Brutto; steuerfreie Essensbons stehen außerhalb.",
       "collectiveAgreementGroup": null
     },
     {
@@ -9254,7 +9208,7 @@
       "industry": "Construction & Trades",
       "seniority": "junior",
       "experienceYears": null,
-      "region": "Upper Austria",
+      "region": null,
       "hoursPerWeek": 40,
       "employmentType": "employee",
       "salaryKind": "current",
@@ -9303,7 +9257,7 @@
       "paymentsPerYear": 14,
       "grossMonthly": 4100,
       "grossAnnual": 57400,
-      "netMonthly": null,
+      "netMonthly": 2800,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": null,
@@ -9317,8 +9271,8 @@
         "Basislohn ist \\~ 4100€ brutto a 14 Gehälter"
       ],
       "confidence": 0.7,
-      "notes": "Shift supervisor (plastics) with staff responsibility; moved from Germany in 2024; not yet paid as Meister. Payslip month included a large vacation bonus.",
-      "notesDe": "Schichtleiter (Kunststoffbranche) mit Personalverantwortung; 2024 aus Deutschland zugezogen; wird noch nicht als Meister bezahlt. Im abgerechneten Monat war ein hoher Urlaubsbonus enthalten.",
+      "notes": "Shift supervisor with staff responsibility in plastics, moved from Germany in 2024, not yet paid as Meister. OP gives a normal month as about 4100 gross and 2800 net at 14 payments.",
+      "notesDe": "Schichtleiter mit Personalverantwortung in der Kunststoffbranche, 2024 aus Deutschland gekommen, noch nicht als Meister eingestuft. Laut Poster ein normaler Monat mit etwa 4.100 € brutto und 2.800 € netto bei 14 Gehältern.",
       "collectiveAgreementGroup": null
     },
     {
@@ -9343,7 +9297,7 @@
       "paymentsPerYear": 14,
       "grossMonthly": 4198.42,
       "grossAnnual": 58778,
-      "netMonthly": null,
+      "netMonthly": 2831.54,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": null,
@@ -9353,14 +9307,14 @@
         "paymentsPerYear",
         "grossAnnual"
       ],
-      "figuresVerified": true,
+      "figuresVerified": false,
       "evidence": [
-        "[image] Bruttobezug 4,198.42",
-        "[image] Nettobezug 2.93154"
+        "[image] Bruttobezug 4.198,42",
+        "[image] Nettobezug 2.831,54"
       ],
-      "confidence": 0.85,
-      "notes": "R&D engineer (acoustic measurement technology) under retail KV per OP's own comment; commenters say OP is underpaid vs. chemical-industry R&D scale.",
-      "notesDe": "F&E im Bereich Akustik-Messtechnik, laut eigenem Kommentar unter dem Handels-KV eingestuft; Kommentatoren halten die Bezahlung im Vergleich zum Gehaltsschema der Chemieindustrie-F&E für zu niedrig.",
+      "confidence": 0.8,
+      "notes": "R&D engineer in acoustic measurement under the retail KV, 11 years experience. Bruttobezug includes a fixed 30.42 job ticket; a canteen share is deducted after the net.",
+      "notesDe": "F&E-Ingenieurin in der Akustikmesstechnik nach Handels-KV, 11 Jahre Erfahrung. Der Bruttobezug enthält ein fixes Jobticket von 30,42 €; ein Kantinenanteil wird nach dem Netto abgezogen.",
       "collectiveAgreementGroup": null
     },
     {
@@ -9564,11 +9518,11 @@
       "figuresVerified": true,
       "evidence": [
         "[image] Monatslohn 3.846,40",
-        "[image] Netto 3.124,43"
+        "[image] 5040 | 05*Taggeld frei 311,30"
       ],
       "confidence": 0.7,
-      "notes": "Carpenter (Zimmerer), 12y experience including apprenticeship, 5y as Obermonteur (lead). Currently in hall/agricultural construction. Payslip transcript is garbled; values estimated from readable portions.",
-      "notesDe": "Zimmerer, 12 Jahre Erfahrung inklusive Lehre, davon 5 Jahre als Obermonteur (Vorarbeiter). Aktuell im Hallen- und Landwirtschaftsbau tätig. Lohnzettel-Transkript ist fehlerhaft; Werte aus den lesbaren Teilen geschätzt.",
+      "notes": "Carpenter and foreman-level site lead in hall and agricultural building, 12 years including apprenticeship. Base 3846.40; payslip also has travel money, bad-weather pay and holiday pay.",
+      "notesDe": "Zimmerer und Obermonteur im Hallen- und Landwirtschaftsbau, 12 Jahre inklusive Lehre. Grundlohn 3.846,40 €; der Lohnzettel enthält zusätzlich Taggeld, Schlechtwetterentschädigung und Urlaubsentgelt.",
       "collectiveAgreementGroup": null
     },
     {
@@ -9672,8 +9626,8 @@
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 4560.7,
-      "grossAnnual": 63850,
+      "grossMonthly": 3250.7,
+      "grossAnnual": 45510,
       "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
@@ -9686,13 +9640,12 @@
       ],
       "figuresVerified": true,
       "evidence": [
-        "[image] Entgelt Gesundheitsberufe 3.250,70",
-        "[image] Gesamtbrutto 4.560,70",
-        "[image] Auszahlung 3.164,75"
+        "[image] Entgelt Gesundheitsberufe 07 3.250,70",
+        "[image] Nacht-/Journaldienst Pflg 05 6,00 404,56"
       ],
-      "confidence": 0.65,
-      "notes": "Registered nurse (DGKP) on neurology ward; 1 year with current employer. Unclean month with night service shifts (6x). Using gross total but payslip hard to parse.",
-      "notesDe": "Diplomierte Gesundheits- und Krankenpflegerin (DGKP) auf einer neurologischen Station; 1 Jahr beim aktuellen Arbeitgeber. Unsauberer Monat mit Nachtdiensten (6x). Gesamtbrutto verwendet, Lohnzettel jedoch schwer auszuwerten.",
+      "confidence": 0.75,
+      "notes": "Registered nurse on a neurology ward, one year at the employer. Base 3250.70; payslip adds a fixed SEG supplement plus night and Sunday duty pay.",
+      "notesDe": "DGKP auf einer neurologischen Station, ein Jahr beim Dienstgeber. Grundgehalt 3.250,70 €; dazu eine fixe SEG-Zulage sowie Nacht- und Sonntagsdienste.",
       "collectiveAgreementGroup": null
     },
     {
@@ -9707,7 +9660,7 @@
       "jobTitle": "Entwickler RnD",
       "standardizedTitle": "Research & Development Engineer",
       "roleFamily": "software-development",
-      "industry": "IT & Software",
+      "industry": "Engineering & Manufacturing",
       "seniority": "junior",
       "experienceYears": 0,
       "region": null,
@@ -9724,15 +9677,16 @@
       "collectiveAgreement": null,
       "salarySource": "image",
       "derived": [
+        "paymentsPerYear",
         "grossAnnual"
       ],
       "figuresVerified": true,
       "evidence": [
         "[image] Gehalt 4.502,00"
       ],
-      "confidence": 0.5,
-      "notes": "Entry salary (0 YoE in field) after diploma in mechatronics. Transcript garbled; only base salary readable at 4502. Estimated 14 payments based on standard practice. Netto figure unreliable.",
-      "notesDe": "Einstiegsgehalt (0 Jahre Erfahrung im Bereich) nach Diplom in Mechatronik. Transkript fehlerhaft; nur das Grundgehalt mit 4.502 € lesbar. 14 Gehälter nach gängiger Praxis angenommen. Netto-Wert unzuverlässig.",
+      "confidence": 0.6,
+      "notes": "Entry salary after a mechatronics degree, preceded by an apprenticeship and a master thesis at the same company. Base Gehalt 4502; payslip adds a home-office allowance and a tax-free transit ticket.",
+      "notesDe": "Einstiegsgehalt nach einem Mechatronikstudium, davor Lehre und Masterarbeit im selben Unternehmen. Grundgehalt 4.502 €; dazu eine Homeoffice-Zulage und ein steuerfreies Öffi-Ticket.",
       "collectiveAgreementGroup": null
     },
     {
@@ -9796,9 +9750,9 @@
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 3621.37,
-      "grossAnnual": 50699,
-      "netMonthly": 2708.22,
+      "grossMonthly": 2742.8,
+      "grossAnnual": 38399,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": null,
@@ -9811,12 +9765,11 @@
       "figuresVerified": true,
       "evidence": [
         "[image] Gehalt/Entsch. 2.742,80",
-        "[image] Summe Beziige 3.621,37",
-        "Auszahlungsbetrag: EUR 2.708,22"
+        "[image] 9404Taggeld 15,00 231,00"
       ],
-      "confidence": 0.85,
-      "notes": "Parking warden (Parksheriff) Vienna, 13y tenure. Many allowances are partially tax-free, resulting in favorable net/gross ratio. Entry position requires no formal training.",
-      "notesDe": "Parksheriff, Wien, 13 Jahre Betriebszugehörigkeit. Viele Zulagen sind teilweise steuerfrei, was zu einem günstigen Netto-Brutto-Verhältnis führt. Einstiegsposition erfordert keine formale Ausbildung.",
+      "confidence": 0.75,
+      "notes": "Parking enforcement officer in Vienna, 13 years in the job. Base 2742.80; payslip adds performance and night allowances plus travel money.",
+      "notesDe": "Parksheriff in Wien, 13 Jahre im Job. Grundgehalt 2.742,80 €; dazu Leistungs- und Nachtzulagen sowie Taggeld.",
       "collectiveAgreementGroup": null
     },
     {
@@ -9976,11 +9929,11 @@
       "figuresVerified": true,
       "evidence": [
         "[image] Monatslohn 2.614,79",
-        "[image] Brutto ca. 2.800"
+        "[image] 251 Samstag-Zulage 8,20 7,81 64,04"
       ],
       "confidence": 0.65,
-      "notes": "Unclean payslip with shift premiums, night allowances, overtime. Base 2614.79; estimated gross 2800 with variables. Comments confirm this is typical for role.",
-      "notesDe": "Unsauberer Lohnzettel mit Schichtzulagen, Nachtzulagen, Überstunden. Basis 2.614,79 €; geschätztes Brutto 2.800 € inklusive variabler Posten. Kommentare bestätigen, dass dies für die Rolle typisch ist.",
+      "notes": "Forklift operator in food production, 5-shift rotation with about 25 overtime hours a month, no apprenticeship. Base 2614.79; shift, night and overtime items excluded.",
+      "notesDe": "Staplerfahrer in der Lebensmittelproduktion, 5-Schicht-Betrieb mit etwa 25 Überstunden im Monat, ohne Lehrabschluss. Grundlohn 2.614,79 €; Schicht-, Nacht- und Überstundenposten nicht enthalten.",
       "collectiveAgreementGroup": null
     },
     {
@@ -10102,8 +10055,8 @@
         "[image] Netto 1.558,00"
       ],
       "confidence": 0.8,
-      "notes": "Part-time (20h) technical architect, 10y experience, min wage per collective. 5 years at same firm. Billed at 131€/h to clients. Wants to negotiate raise.",
-      "notesDe": "Teilzeit (20 Std.) als technischer Architekt, 10 Jahre Erfahrung, KV-Mindestlohn. 5 Jahre in derselben Firma. Wird Kunden gegenüber mit 131 €/Std. verrechnet. Möchte eine Gehaltserhöhung verhandeln.",
+      "notes": "Building physicist in a civil-engineering office, 20h part-time, 10 years experience, paid at the collective minimum. Clean payslip of 1898 gross and 1558 net; wants to negotiate.",
+      "notesDe": "Bauphysiker in einem Ziviltechnikerbüro, 20 Std. Teilzeit, 10 Jahre Erfahrung, bezahlt nach KV-Minimum. Sauberer Lohnzettel mit 1.898 € brutto und 1.558 € netto; möchte verhandeln.",
       "collectiveAgreementGroup": null
     },
     {
@@ -10209,9 +10162,9 @@
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 6258.17,
-      "grossAnnual": 87614,
-      "netMonthly": 3473.89,
+      "grossMonthly": 6391.38,
+      "grossAnnual": 89479,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": null,
@@ -10224,54 +10177,11 @@
       "figuresVerified": true,
       "evidence": [
         "[image] Gehalt 6.391,38",
-        "[image] Sachbezug Pkw 533,25",
-        "[image] Auszahlung 3.473,89"
+        "[image] 5713 Job Bike Gehaltsverzicht -163,21"
       ],
-      "confidence": 0.8,
-      "notes": "Sales role in renewable energy; 5y at this job, 12y total experience. Car benefit (533€/month). Payslip shows exit 01.01.2025 but OP clarifies this is internal group transfer, no break in employment.",
-      "notesDe": "Vertriebsrolle im Bereich erneuerbare Energie; 5 Jahre in diesem Job, 12 Jahre Gesamterfahrung. Sachbezug Firmenwagen (533 €/Monat). Der Lohnzettel zeigt ein Austrittsdatum 01.01.2025, der Verfasser stellt jedoch klar, dass es sich um einen konzerninternen Wechsel ohne Unterbrechung des Dienstverhältnisses handelt.",
-      "collectiveAgreementGroup": null
-    },
-    {
-      "id": "1v0v6vz",
-      "postId": "1v0v6vz",
-      "sourceUrl": "https://www.reddit.com/r/GehaltAT/comments/1v0v6vz/",
-      "postDate": "2026-07-19",
-      "postTitle": "Verdiene ich fair?",
-      "flair": null,
-      "upvotes": 23,
-      "numComments": 35,
-      "jobTitle": "Thekenkraft",
-      "standardizedTitle": "Bartender",
-      "roleFamily": "hospitality-food-service",
-      "industry": "Hospitality & Tourism",
-      "seniority": "mid",
-      "experienceYears": 2,
-      "region": null,
-      "hoursPerWeek": 24,
-      "employmentType": "employee",
-      "salaryKind": "current",
-      "paymentsPerYear": 14,
-      "grossMonthly": 1210.73,
-      "grossAnnual": 16950,
-      "netMonthly": 1021.04,
-      "hourlyGross": null,
-      "bonusAnnual": null,
-      "allIn": null,
-      "collectiveAgreement": null,
-      "salarySource": "image",
-      "derived": [
-        "paymentsPerYear",
-        "grossAnnual"
-      ],
-      "figuresVerified": true,
-      "evidence": [
-        "[image] Monatslohn 1.210,73",
-        "[image] Netto 1.021,04"
-      ],
-      "confidence": 0.65,
-      "notes": "Bar staff (hotel collective training). Partial month (26 days, started 05.06). Training: Hotel manager, chef, server. Unhappy with pay relative to workload; seeking new position.",
-      "notesDe": "Barpersonal (Ausbildung im Hotel-Kollektivvertrag). Teilmonat (26 Tage, Beginn 05.06.). Ausbildung: Hotelmanagement, Koch, Service. Unzufrieden mit der Bezahlung im Verhältnis zur Arbeitsbelastung; sucht eine neue Stelle.",
+      "confidence": 0.75,
+      "notes": "Sales role in renewable energies, 5 years in the job and 12 in the sector. Base 6391.38; payslip has a company-car benefit, per diems, a bike salary conversion and traffic-fine and canteen deductions.",
+      "notesDe": "Vertrieb im Bereich erneuerbare Energien, 5 Jahre im Job und 12 in der Branche. Grundgehalt 6.391,38 €; der Lohnzettel enthält einen Sachbezug für den Firmenwagen, Diäten, eine Jobrad-Umwandlung sowie Abzüge für Strafen und Kantine.",
       "collectiveAgreementGroup": null
     },
     {
@@ -10335,9 +10245,9 @@
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 5129.34,
-      "grossAnnual": 71811,
-      "netMonthly": 3302.39,
+      "grossMonthly": 5021,
+      "grossAnnual": 70294,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": null,
@@ -10349,13 +10259,12 @@
       ],
       "figuresVerified": true,
       "evidence": [
-        "Beziige Lohn/Gehalt 5.021,00 EUR",
-        "Sachbezug Offi-Ticket 108,34 EUR",
-        "Ergebnis Auszahlungsbetrag 3.302,39 EUR"
+        "[image] Beziige Lohn/Gehalt 5.021,00 EUR",
+        "[image] Sachbezug Offi-Ticket 108,34 EUR"
       ],
-      "confidence": 0.9,
-      "notes": "Senior IT BA at in-house IT service provider. HTL grad, 9y total experience. Recently completed masters. 80% remote work.",
-      "notesDe": "Senior IT-Business-Analyst bei einem internen IT-Dienstleister. HTL-Absolvent, 9 Jahre Gesamterfahrung. Hat kürzlich den Master abgeschlossen. 80% Remote-Arbeit.",
+      "confidence": 0.75,
+      "notes": "Senior IT business analyst at an in-house IT provider in Vienna, 9 years experience, mostly remote. Base 5021; payslip adds a 108.34 transit-ticket benefit and deducts works-council dues.",
+      "notesDe": "Senior IT-Business-Analyst bei einem internen IT-Dienstleister in Wien, 9 Jahre Erfahrung, überwiegend remote. Grundgehalt 5.021 €; dazu ein Öffi-Ticket-Sachbezug von 108,34 € und Abzug der Betriebsratsumlage.",
       "collectiveAgreementGroup": null
     },
     {
@@ -10449,9 +10358,9 @@
       "flair": null,
       "upvotes": 32,
       "numComments": 21,
-      "jobTitle": "Büroangsteller Pharma",
-      "standardizedTitle": "Office Manager",
-      "roleFamily": "administrative-clerical",
+      "jobTitle": "Büroangestellter Pharma",
+      "standardizedTitle": "Manufacturing Support Specialist",
+      "roleFamily": "production-manufacturing-operations",
       "industry": "Pharma & Chemicals",
       "seniority": "mid",
       "experienceYears": 3,
@@ -10471,11 +10380,12 @@
       "derived": [],
       "figuresVerified": true,
       "evidence": [
-        "Jahresgehalt ca 69.000€ brutto / 45.000€ netto"
+        "Jahresgehalt ca 69.000€ brutto / 45.000€ netto",
+        "Das doppelte Gehalt ist die Nachzahlung der KV-Verhandlungen"
       ],
-      "confidence": 0.85,
-      "notes": "Manufacturing Support Manager, no experience needed at hire. 3y with current employer. 50% remote, Wiener Linien ticket covered, 6% VPR bonus. KV wage increase recently negotiated.",
-      "notesDe": "Manufacturing Support Manager, bei Einstellung keine Erfahrung erforderlich. 3 Jahre beim aktuellen Arbeitgeber. 50% Remote, Wiener-Linien-Ticket übernommen, 6% VPR-Bonus. KV-Lohnerhöhung kürzlich verhandelt.",
+      "confidence": 0.75,
+      "notes": "Manufacturing support (customer-to-production coordination, audits), no reports. 69k gross and 45k net annually stated; payslip month includes KV back pay and holiday pay.",
+      "notesDe": "Manufacturing Support (Koordination zwischen Kunden und Produktion, Audits), keine Mitarbeiterverantwortung. Laut Post 69.000 € brutto und 45.000 € netto im Jahr; der Lohnzettel-Monat enthält eine KV-Nachzahlung und Urlaubsgeld.",
       "collectiveAgreementGroup": null
     },
     {
@@ -10576,7 +10486,7 @@
       "roleFamily": "medicine-pharmacy",
       "industry": "Healthcare & Social",
       "seniority": "senior",
-      "experienceYears": 15,
+      "experienceYears": null,
       "region": "Upper Austria",
       "hoursPerWeek": 40,
       "employmentType": "civil_servant",
@@ -10586,7 +10496,7 @@
       "grossAnnual": 95393,
       "netMonthly": null,
       "hourlyGross": null,
-      "bonusAnnual": 2633.69,
+      "bonusAnnual": null,
       "allIn": null,
       "collectiveAgreement": null,
       "salarySource": "image",
@@ -10600,8 +10510,8 @@
         "[image] Sonderklassgebühren 2.633,69"
       ],
       "confidence": 0.7,
-      "notes": "Specialist (Facharzt) in public hospital. 15y total (6y med school, 3y general, 6y specialist). Monthly honoraria 2000-3000€ for private patients. Base salary per collective; limited by system.",
-      "notesDe": "Facharzt in einem öffentlichen Krankenhaus. Insgesamt 15 Jahre (6 Jahre Medizinstudium, 3 Jahre Turnusausbildung, 6 Jahre Facharztausbildung). Monatliche Honorare von 2.000–3.000 € für Privatpatienten. Grundgehalt nach Kollektivvertrag; systembedingt begrenzt.",
+      "notes": "Anaesthesiology specialist in a public hospital in Upper Austria, about 40h. Base 6813.80; payslip also shows night and weekend duty pay, a training allowance and monthly private-patient honoraria of 2000-3000.",
+      "notesDe": "Facharzt für Anästhesie in einem öffentlichen Spital in Oberösterreich, etwa 40 Std. Grundgehalt 6.813,80 €; der Lohnzettel zeigt zusätzlich Nacht- und Wochenenddienste, einen Fortbildungszuschuss und monatliche Sonderklassegebühren von 2.000–3.000 €.",
       "collectiveAgreementGroup": null
     },
     {
@@ -10682,9 +10592,9 @@
       "evidence": [
         "[image] Summe der Bezigs 4.700,00"
       ],
-      "confidence": 0.8,
-      "notes": "IT Systems Engineer Expert (network/security), food industry. No higher education (apprenticeship only). Comments praise salary for age/education profile.",
-      "notesDe": "IT Systems Engineer Expert (Netzwerk/Security), Lebensmittelbranche. Keine höhere Ausbildung (nur Lehre). Kommentare loben das Gehalt für dieses Alters- und Ausbildungsprofil.",
+      "confidence": 0.7,
+      "notes": "IT system engineer expert (network/security) in the food industry, apprenticeship only. Gross 4700 from a partly garbled payslip; net read from the printed deduction result.",
+      "notesDe": "IT-Systemtechniker (Netzwerk/Security) in der Lebensmittelindustrie, nur Lehrabschluss. Brutto 4.700 € von einem teils unleserlichen Lohnzettel; Netto aus dem gedruckten Abzugsergebnis.",
       "collectiveAgreementGroup": null
     },
     {
@@ -10711,7 +10621,7 @@
       "grossAnnual": 88200,
       "netMonthly": null,
       "hourlyGross": null,
-      "bonusAnnual": 800,
+      "bonusAnnual": null,
       "allIn": null,
       "collectiveAgreement": null,
       "salarySource": "post",
@@ -10725,8 +10635,8 @@
         "Rufbereitschaft kommt noch zusätzlich dazu (je nach Monat ungefähr 800–1.000 € brutto)"
       ],
       "confidence": 0.9,
-      "notes": "Cloud consultant (Azure/AWS/Google), 11y experience. Just received 4.2% raise + bonus now fixed. On-call duty 800-1000/month. 100% flexible remote. Very satisfied.",
-      "notesDe": "Cloud-Consultant (Azure/AWS/Google), 11 Jahre Erfahrung. Hat gerade 4,2% Erhöhung erhalten, Bonus jetzt fix. Bereitschaftsdienst 800–1.000 €/Monat. 100% flexibel remote. Sehr zufrieden.",
+      "notes": "Cloud consultant (Azure/AWS/Google) in a Lower Austrian IT firm, 11 years experience, 38.5-45h. Fixed gross about 6300 after a 4.2% raise plus on-call duty of 800-1000 a month.",
+      "notesDe": "Cloud-Consultant (Azure/AWS/Google) in einem niederösterreichischen IT-Unternehmen, 11 Jahre Erfahrung, 38,5–45 Std. Fixgehalt nach 4,2 % Erhöhung etwa 6.300 € plus 800–1.000 € Rufbereitschaft im Monat.",
       "collectiveAgreementGroup": null
     },
     {
@@ -10751,7 +10661,7 @@
       "paymentsPerYear": 14,
       "grossMonthly": 2500,
       "grossAnnual": 35000,
-      "netMonthly": 1919.09,
+      "netMonthly": 2067.72,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": null,
@@ -10764,11 +10674,11 @@
       "figuresVerified": true,
       "evidence": [
         "[image] Gehalt 2.500,00",
-        "[image] Auszahlung 1.919,09"
+        "[image] Netto 2.067,72"
       ],
       "confidence": 0.85,
-      "notes": "Junior lawyer (Konzipient) small law office (LU), Vienna. 40-45h/week. No collective agreement for Konzipients; considered exploitative by many. Paying half RA union fee (Akonto).",
-      "notesDe": "Konzipient in einer kleinen Rechtsanwaltskanzlei (LU), Wien. 40–45 Std./Woche. Kein Kollektivvertrag für Konzipienten; von vielen als ausbeuterisch angesehen. Zahlt die halbe Rechtsanwaltskammer-Gebühr (Akonto).",
+      "notes": "Junior lawyer (Konzipient) in a small Vienna law office, 40-45h. Half of the bar association advance is deducted from pay.",
+      "notesDe": "Rechtsanwaltsanwärter (Konzipient) in einer kleinen Wiener Kanzlei, 40–45 Std. Die Hälfte der Kammer-Akontozahlung wird vom Gehalt abgezogen.",
       "collectiveAgreementGroup": null
     },
     {
@@ -10791,8 +10701,8 @@
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 5008.88,
-      "grossAnnual": 70124,
+      "grossMonthly": 3397.52,
+      "grossAnnual": 47565,
       "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
@@ -10803,14 +10713,14 @@
         "paymentsPerYear",
         "grossAnnual"
       ],
-      "figuresVerified": true,
+      "figuresVerified": false,
       "evidence": [
-        "[image] Monatsionn 3.997,52",
-        "[image] Brutto 5.008,88"
+        "[image] Monatslohn 3.397,52",
+        "[image] Brutto 5.093,54"
       ],
-      "confidence": 0.5,
-      "notes": "Fiber technician, 4-day week, field-based. Accommodations (3 nights/week) paid. Payslip transcript garbled; base visible at ~3997, gross 5008.88 with allowances.",
-      "notesDe": "Glasfasertechniker, 4-Tage-Woche, Außendienst. Unterkunft (3 Nächte/Woche) wird bezahlt. Lohnzettel-Transkript fehlerhaft; Basis sichtbar bei ca. 3.997 €, Brutto 5.008,88 € inklusive Zulagen.",
+      "confidence": 0.75,
+      "notes": "Fibre technician on a 4-day week, travelling nationwide with accommodation paid. Base Monatslohn 3397.52; the month also has per diems, dirt, hazard and assembly allowances paid per quantity, holiday pay and travel time.",
+      "notesDe": "Glasfasermonteur mit 4-Tage-Woche, österreichweit unterwegs, Unterkunft bezahlt. Monatslohn 3.397,52 €; im Monat zusätzlich Diäten, mengenabhängige Schmutz-, Erschwernis-, Gefahren- und Montagezulagen, Feiertagsentgelt und Heimfahrtszeiten.",
       "collectiveAgreementGroup": null
     },
     {
@@ -10958,9 +10868,9 @@
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 3965.65,
-      "grossAnnual": 55519,
-      "netMonthly": 2761.85,
+      "grossMonthly": 3520.25,
+      "grossAnnual": 49284,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": null,
@@ -10973,12 +10883,11 @@
       "figuresVerified": true,
       "evidence": [
         "[image] Grundbezug 3.520,25",
-        "[image] Brutto 3.965,65",
-        "[image] Auszahlung 2.761,85"
+        "[image] 4437 Nachtdienstzulage stfr KVE 24,00 4,10 98,40"
       ],
-      "confidence": 0.85,
-      "notes": "Traffic dispatcher for private railway (EVU). Recently hired (13 Apr 2026). Querentrant from failed Fahrdienstleiter training with ÖBB. No prior RR experience required; has railway knowledge from training.",
-      "notesDe": "Fahrdienstleiter bei einem privaten Eisenbahnunternehmen (EVU). Kürzlich eingestellt (13. April 2026). Quereinsteiger nach abgebrochener Fahrdienstleiter-Ausbildung bei den ÖBB. Keine Bahnerfahrung vorausgesetzt; verfügt aber durch die Ausbildung über Bahnwissen.",
+      "confidence": 0.75,
+      "notes": "Traffic dispatcher at a private railway operator, career changer with prior signal-box training. Base 3520.25 plus a fixed function allowance; night and Sunday surcharges excluded.",
+      "notesDe": "Verkehrsdisponent bei einem privaten Eisenbahnunternehmen, Quereinsteiger mit Fahrdienstleiter-Ausbildung. Grundbezug 3.520,25 € plus fixe Funktionszulage; Nacht- und Sonntagszulagen nicht enthalten.",
       "collectiveAgreementGroup": null
     },
     {
@@ -11001,8 +10910,8 @@
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 4356.3,
-      "grossAnnual": 60988,
+      "grossMonthly": 3495.53,
+      "grossAnnual": 48937,
       "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
@@ -11016,12 +10925,11 @@
       "figuresVerified": true,
       "evidence": [
         "[image] Monatslohn 3.495,53",
-        "[image] Kompetenzzulage 860,77",
-        "[image] Brutto 5.009,74"
+        "[image] Kompetenzzulage 860,77"
       ],
       "confidence": 0.7,
-      "notes": "Industrial painter. 1y fixed, 4y prior on contract (leasing). Unclean payslip with vacation/holiday proration and SEG allowances. Gross 5009.74.",
-      "notesDe": "Industrielackierer. 1 Jahr fix angestellt, davor 4 Jahre über Leasing/Zeitarbeit. Unsauberer Lohnzettel mit anteiligem Urlaubs-/Feiertagsentgelt und SEG-Zulagen. Brutto 5.009,74 €.",
+      "notes": "Industrial painter, one year permanent after four years on contract. Base 3495.53 plus an 860.77 competence allowance; payslip also has SEG and vacation proration and back pay.",
+      "notesDe": "Industrielackierer, ein Jahr fix angestellt nach vier Jahren Leasing. Monatslohn 3.495,53 € plus 860,77 € Kompetenzzulage; der Lohnzettel enthält außerdem SEG-Zulagen, Urlaubsaliquotierung und eine Nachzahlung.",
       "collectiveAgreementGroup": null
     },
     {
@@ -11044,9 +10952,9 @@
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 4763.18,
-      "grossAnnual": 66685,
-      "netMonthly": 3192.72,
+      "grossMonthly": 4543,
+      "grossAnnual": 63602,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": null,
@@ -11058,13 +10966,11 @@
       ],
       "figuresVerified": true,
       "evidence": [
-        "[image] KV Lohn/Gehalt 4.061,00",
-        "[image] Uberzahlung 482,00",
-        "[image] Brutto 4.763,18"
+        "[image] Gehalt 4.543,00"
       ],
-      "confidence": 0.9,
-      "notes": "Software developer, 7y experience, just promoted to ST2 (2nd full year). IT collective agreement. Many company benefits. Internal promotion coming with 500€ function bonus + 100€ raise next year.",
-      "notesDe": "Softwareentwickler, 7 Jahre Erfahrung, gerade auf ST2 befördert (2. volles Jahr). IT-Kollektivvertrag. Viele Firmenbenefits. Interne Beförderung kommt nächstes Jahr mit 500 € Funktionszulage plus 100 € Erhöhung.",
+      "confidence": 0.75,
+      "notes": "Software developer under the IT collective agreement ST2, 7 years experience. Base 4543 (KV 4061 plus 482 overpayment); the month also has a telework allowance, a public-holiday average and a personal allowance.",
+      "notesDe": "Softwareentwickler nach IT-KV ST2, 7 Jahre Erfahrung. Grundgehalt 4.543 € (KV 4.061 € plus 482 € Überzahlung); im Monat zusätzlich Telearbeitspauschale, Feiertagsdurchschnitt und eine persönliche Zulage.",
       "collectiveAgreementGroup": "ST2"
     },
     {
@@ -11087,9 +10993,9 @@
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 3540.48,
-      "grossAnnual": 49567,
-      "netMonthly": 2496.2,
+      "grossMonthly": 3500,
+      "grossAnnual": 49000,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": null,
@@ -11102,12 +11008,11 @@
       "figuresVerified": true,
       "evidence": [
         "[image] Monatslohn 3.500,00",
-        "[image] Brutto 3.540,48",
-        "[image] Netto 2.496,20"
+        "[image] 3090 Zeitzuschlag 25% frei 8,00 5,06 40,48"
       ],
-      "confidence": 0.9,
-      "notes": "Mechanical technician, 3y experience. B2 German. Uses firm for language learning while building skills; planning to switch after C1 certification (1-2 years).",
-      "notesDe": "Mechaniker, 3 Jahre Erfahrung. Deutsch auf B2-Niveau. Nutzt die Firma, um nebenbei Deutsch zu lernen und Fähigkeiten aufzubauen; plant nach dem C1-Zertifikat (in 1–2 Jahren) einen Wechsel.",
+      "confidence": 0.75,
+      "notes": "Mechanical engineering technician, 3 years experience, learning German on the job and planning to switch once C1 is reached. Base 3500; payslip adds 8 hours of a 25% time surcharge.",
+      "notesDe": "Maschinenbautechniker, 3 Jahre Erfahrung, lernt im Job Deutsch und will nach Erreichen von C1 wechseln. Monatslohn 3.500 €; dazu 8 Stunden Zeitzuschlag von 25 %.",
       "collectiveAgreementGroup": null
     },
     {
@@ -11207,7 +11112,7 @@
       "industry": "Engineering & Manufacturing",
       "seniority": "senior",
       "experienceYears": 13,
-      "region": null,
+      "region": "Styria",
       "hoursPerWeek": 38.5,
       "employmentType": "employee",
       "salaryKind": "current",
@@ -11217,7 +11122,7 @@
       "netMonthly": 4514,
       "hourlyGross": null,
       "bonusAnnual": null,
-      "allIn": false,
+      "allIn": true,
       "collectiveAgreement": "Elektro- und Elektronikindustrie",
       "salarySource": "post",
       "derived": [],
@@ -11241,7 +11146,7 @@
       "flair": null,
       "upvotes": 1,
       "numComments": 0,
-      "jobTitle": "Maschinenbauing",
+      "jobTitle": "Maschinenbauingenieur",
       "standardizedTitle": "Mechanical Engineer",
       "roleFamily": "degree-engineers",
       "industry": "Engineering & Manufacturing",
@@ -11269,9 +11174,9 @@
         "[image] Brutto 7.089,00",
         "[image] Netto 4.260,52"
       ],
-      "confidence": 0.9,
-      "notes": "All-in contract, no decap. Organmandat as GmbH director. E-car sachbezug. Additional 20% variable bonus possible (structured as 140k + 20% variable in comments).",
-      "notesDe": "All-In-Vertrag, kein Deckel. Organmandat als GmbH-Geschäftsführer. Sachbezug E-Auto. Zusätzlich bis zu 20% variabler Bonus möglich (laut Kommentaren strukturiert als 140.000 € plus 20% variabel).",
+      "confidence": 0.85,
+      "notes": "All-in contract in metalworking (40 employees). E-car as sachbezug. R&D plus several functions, personnel responsibility for 15 staff.",
+      "notesDe": "All-In-Vertrag in der Metallverarbeitung (40 Mitarbeitende). E-Auto als Sachbezug. F&E plus mehrere Funktionen, Personalverantwortung für 15 Mitarbeitende.",
       "collectiveAgreementGroup": null
     },
     {
@@ -11299,7 +11204,7 @@
       "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
-      "allIn": false,
+      "allIn": null,
       "collectiveAgreement": null,
       "salarySource": "image",
       "derived": [
@@ -11351,9 +11256,9 @@
         "[image] Marktwert/Autzehr Zulage 290,48",
         "[image] Summe Bruttobeziige 2.671,74"
       ],
-      "confidence": 0.85,
-      "notes": "Part-time 25h. 4 years at company, started as intern. Recently completed bachelor. Net approximately 1950-1980 after deductions. Requested raise for next year.",
-      "notesDe": "Teilzeit 25 Std. 4 Jahre im Unternehmen, begonnen als Praktikant. Hat kürzlich den Bachelor abgeschlossen. Netto nach Abzügen ca. 1.950–1.980 €. Hat für nächstes Jahr eine Gehaltserhöhung beantragt.",
+      "confidence": 0.8,
+      "notes": "Part-time 25h in payments product management. 4 years at the company, started as an intern. Raise requested for next year.",
+      "notesDe": "Teilzeit 25 Std. im Produktmanagement für Zahlungsverkehr. 4 Jahre im Unternehmen, als Praktikant begonnen. Gehaltserhöhung für nächstes Jahr beantragt.",
       "collectiveAgreementGroup": null
     },
     {
@@ -11376,9 +11281,9 @@
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 8300.22,
-      "grossAnnual": 116203,
-      "netMonthly": 4766.73,
+      "grossMonthly": 7200.22,
+      "grossAnnual": 100803,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": true,
@@ -11394,9 +11299,9 @@
         "[image] Total gross amount 8.300,22",
         "[image] Statutory Net Pay 4.766,73"
       ],
-      "confidence": 0.85,
-      "notes": "Theoretical all-in but regular 40h/week. 100% home office. ESPP stock payment plan. Company car allowance. Payslip in English format (international company).",
-      "notesDe": "Theoretisch All-In, aber regulär 40 Std./Woche. 100% Homeoffice. ESPP-Aktienprogramm. Firmenwagenzulage. Lohnzettel im englischen Format (internationales Unternehmen).",
+      "confidence": 0.75,
+      "notes": "Theoretical all-in but usually 40h/week. 100% home office. Payslip unclean: taxable car allowance on top of base, plus an ESPP share-plan deduction.",
+      "notesDe": "Theoretisch All-In, meist aber 40 Std. pro Woche. 100 % Homeoffice. Unsauberer Lohnzettel: steuerpflichtige Autopauschale zusätzlich zum Grundgehalt und ein ESPP-Abzug für Mitarbeiteraktien.",
       "collectiveAgreementGroup": null
     },
     {
@@ -11531,12 +11436,12 @@
       "upvotes": 157,
       "numComments": 125,
       "jobTitle": "Geschäftsführer Metallindustrie",
-      "standardizedTitle": "Operations Manager",
+      "standardizedTitle": "Managing Director",
       "roleFamily": "management-executive",
       "industry": "Engineering & Manufacturing",
       "seniority": "lead",
       "experienceYears": 19,
-      "region": "Styria",
+      "region": null,
       "hoursPerWeek": null,
       "employmentType": "employee",
       "salaryKind": "current",
@@ -11582,8 +11487,8 @@
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 3950,
-      "grossAnnual": 55300,
+      "grossMonthly": 3965,
+      "grossAnnual": 55510,
       "netMonthly": 2709.28,
       "hourlyGross": null,
       "bonusAnnual": null,
@@ -11599,9 +11504,9 @@
         "[image] Brutto 3.965,00",
         "[image] Netto 2.709,28"
       ],
-      "confidence": 0.9,
-      "notes": "HTL graduate. Clean payslip with only telearbeitspauschale as allowance.",
-      "notesDe": "HTL-Absolvent. Sauberer Lohnzettel, als einzige Zulage die Telearbeitspauschale.",
+      "confidence": 0.85,
+      "notes": "HTL graduate. Payslip is clean: base salary plus a fixed 15.00 telework allowance, no variable items.",
+      "notesDe": "HTL-Absolvent. Sauberer Lohnzettel: Grundgehalt plus fixe Telearbeitspauschale von 15,00 €, keine variablen Posten.",
       "collectiveAgreementGroup": null
     },
     {
@@ -11619,7 +11524,7 @@
       "industry": "IT & Software",
       "seniority": "senior",
       "experienceYears": 20,
-      "region": null,
+      "region": "Salzburg",
       "hoursPerWeek": 38.5,
       "employmentType": "employee",
       "salaryKind": "current",
@@ -11720,11 +11625,11 @@
       "evidence": [
         "Brutto: 103000",
         "[image] Monatsgehalt 7.407,14",
-        "[image] Uberweisung 4.501,58"
+        "[image] Gesetzliches Netto 4.501,58"
       ],
       "confidence": 0.85,
-      "notes": "Data-center construction program lead for an international group, 14 YoE, immigrated 2022. All-in contract; also gets 15% bonus, company car (EV) and stock program.",
-      "notesDe": "Leiter des Bauprogramms für Rechenzentren bei einem internationalen Konzern, 14 Jahre Erfahrung, 2022 zugewandert. All-In-Vertrag; erhält zusätzlich 15% Bonus, Firmenwagen (E-Auto) und Aktienprogramm.",
+      "notes": "Data-center construction program lead for an international group, 14 YoE, all-in contract. Also 15% bonus, company car and stock program. Clean payslip.",
+      "notesDe": "Programmleiter im Rechenzentrumsbau für einen internationalen Konzern, 14 Jahre Erfahrung, All-In-Vertrag. Dazu 15 % Bonus, Firmenwagen und Aktienprogramm. Sauberer Lohnzettel.",
       "collectiveAgreementGroup": null
     },
     {
@@ -12012,8 +11917,8 @@
         "[image] Netto 2.505,07"
       ],
       "confidence": 0.85,
-      "notes": "Entry started 22.05.2023 (about 1 year). Second payslip shown (November 2025) with overtime: base 1940.01 with extensive UStd items, shows unclean month.",
-      "notesDe": "Einstieg am 22.05.2023 (ca. 1 Jahr). Gezeigt wird ein zweiter Lohnzettel (November 2025) mit Überstunden: Basis 1.940,01 € mit umfangreichen Überstundenposten, zeigt einen unsauberen Monat.",
+      "notes": "Employed since May 2023, 38,5h. First payslip is a plain salary month; a second payslip with overtime and a big travel/diäten month was added.",
+      "notesDe": "Beschäftigt seit Mai 2023, 38,5 Std. Der erste Lohnzettel ist ein normaler Gehaltsmonat; ein zweiter mit Überstunden und hohen Reisekosten/Diäten wurde ergänzt.",
       "collectiveAgreementGroup": null
     },
     {
@@ -12078,23 +11983,25 @@
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": null,
-      "grossAnnual": null,
-      "netMonthly": 5215.91,
+      "grossMonthly": 2948.85,
+      "grossAnnual": 41284,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": false,
       "collectiveAgreement": null,
       "salarySource": "image",
-      "derived": [],
+      "derived": [
+        "grossAnnual"
+      ],
       "figuresVerified": true,
       "evidence": [
-        "[image] Brutto 6.233,94",
-        "[image] Netto 5.215,91"
+        "[image] MLohn 2.948,85",
+        "4 Jahre Lehre und 3 Jahre als Elektrotechniker"
       ],
       "confidence": 0.7,
-      "notes": "7 years experience. Multiple allowances including montage, diäten, shift surcharges, location benefits. Unclean payslip, gross approximated from itemized components. Comment states ~4.5 years full-time equivalent.",
-      "notesDe": "7 Jahre Erfahrung. Mehrere Zulagen, darunter Montage, Diäten, Schichtzuschläge, Standortvorteile. Unsauberer Lohnzettel, Brutto aus den Einzelposten geschätzt. Ein Kommentar nennt ca. 4,5 Jahre Vollzeitäquivalent.",
+      "notes": "Montage work in Berlin Mon-Thu, flights paid. Base only; payslip also shows overtime, montage, travel time, per diems and a tax-free 26 item.",
+      "notesDe": "Montage in Berlin von Montag bis Donnerstag, Flüge bezahlt. Nur Grundlohn; der Lohnzettel zeigt zusätzlich Überstunden, Montagezulage, Wegzeit, Diäten und einen steuerfreien Posten nach § 26.",
       "collectiveAgreementGroup": null
     },
     {
@@ -12121,7 +12028,7 @@
       "grossAnnual": 74032,
       "netMonthly": 3543.02,
       "hourlyGross": null,
-      "bonusAnnual": 166.68,
+      "bonusAnnual": null,
       "allIn": false,
       "collectiveAgreement": null,
       "salarySource": "image",
@@ -12160,7 +12067,7 @@
       "paymentsPerYear": 14,
       "grossMonthly": 6165,
       "grossAnnual": 86310,
-      "netMonthly": 3805.85,
+      "netMonthly": 3789.05,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": false,
@@ -12172,12 +12079,12 @@
       "figuresVerified": true,
       "evidence": [
         "[image] Gehalt 6.165,00",
-        "[image] Auszahlungsbetrag 3.805,85",
+        "[image] Nettobezug 3.789,05",
         "Kein All-In"
       ],
       "confidence": 0.9,
-      "notes": "No all-in, no staff responsibility. TU Master/Dipl.Ing. Commenters note 10 YoE seems overstated (~4.5 years full-time actual); ~6 years SE then architect progression.",
-      "notesDe": "Kein All-In, keine Personalverantwortung. TU-Master/Dipl.-Ing. Kommentatoren merken an, dass 10 Jahre Erfahrung übertrieben wirken (tatsächlich ca. 4,5 Jahre Vollzeit); ca. 6 Jahre als Software-Entwickler, danach Aufstieg zum Architekten.",
+      "notes": "No all-in, no staff responsibility, TU Master. Clean month; a 16,80 home-office cost reimbursement sits on top. Commenters doubt 10 YoE (about 4,5 full-time).",
+      "notesDe": "Kein All-In, keine Personalverantwortung, TU-Master. Sauberer Monat; ein Homeoffice-Kostenersatz von 16,80 € kommt dazu. Kommentare bezweifeln 10 Jahre Erfahrung (etwa 4,5 in Vollzeit).",
       "collectiveAgreementGroup": null
     },
     {
@@ -12217,8 +12124,8 @@
         "[image] Gesamtbrutto 3.645,51"
       ],
       "confidence": 0.65,
-      "notes": "Base salary only; unclean payslip with NFS allowance (50€), shift multiplier allowances, and various other items. Stated net approximately 2583 (from Auszahlung after deductions). DF substitute + tactical leader (FK2).",
-      "notesDe": "Nur Grundgehalt; unsauberer Lohnzettel mit NFS-Zulage (50 €), Schichtzuschlägen und diversen weiteren Posten. Angegebenes Netto ca. 2.583 € (laut Auszahlung nach Abzügen). DF-Vertretung plus taktischer Führer (FK2).",
+      "notes": "Base only; payslip also shows an NFS allowance, SEG allowances and a weekly-hours component. 48h shift duty with leadership tasks.",
+      "notesDe": "Nur Grundgehalt; der Lohnzettel zeigt zusätzlich eine NFS-Zulage, SEG-Zulagen und einen Wochenstunden-Anteil. 48-Std.-Schichtdienst mit Führungsaufgaben.",
       "collectiveAgreementGroup": null
     },
     {
@@ -12241,9 +12148,9 @@
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 4222.71,
-      "grossAnnual": 59118,
-      "netMonthly": 3230.14,
+      "grossMonthly": 3542.8,
+      "grossAnnual": 49599,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": false,
@@ -12254,12 +12161,12 @@
       ],
       "figuresVerified": true,
       "evidence": [
-        "[image] Summe: Brutto 4.222,71 EUR",
-        "[image] Summe: Netto 3.230,14 EUR"
+        "[image] Normalstunden 170,00 20,840 3.542,80 EUR",
+        "[image] Zuschlag 50% fur Uberstunden 21,75 10,420 226,64 EUR"
       ],
-      "confidence": 0.9,
-      "notes": "Leiharbeit (temp agency). 11 months in role. 1 year + 6 months shortened apprenticeship.",
-      "notesDe": "Leiharbeit (Zeitarbeitsfirma). 11 Monate in der Rolle. 1 Jahr plus 6 Monate verkürzte Lehre.",
+      "confidence": 0.75,
+      "notes": "Temp agency, 11 months in the role, shortened apprenticeship. Base line only; the month also has 21,75 overtime hours with a 50% surcharge.",
+      "notesDe": "Leiharbeit, 11 Monate in der Rolle, verkürzte Lehre. Nur Grundlohn; im Monat zusätzlich 21,75 Überstunden mit 50 % Zuschlag.",
       "collectiveAgreementGroup": null
     },
     {
@@ -12301,6 +12208,47 @@
       "confidence": 0.85,
       "notes": "Quereinsteiger IT, HTL IT. Started at 2.6k, negotiated to 2.9k. Planning to ask for 3.5k at 1y mark.",
       "notesDe": "Quereinsteiger in der IT, HTL IT. Gestartet bei 2.600 €, ausgehandelt auf 2.900 €. Plant, nach 1 Jahr 3.500 € zu fordern.",
+      "collectiveAgreementGroup": null
+    },
+    {
+      "id": "1u3bov2",
+      "postId": "1u3bov2",
+      "sourceUrl": "https://www.reddit.com/r/GehaltAT/comments/1u3bov2/",
+      "postDate": "2026-06-11",
+      "postTitle": "Polizist - 20 Dienstjahre - Vollzeit Schichtdienst - Mittlere Führungsebene (Gehalt mit 27 Überstunden)",
+      "flair": null,
+      "upvotes": 88,
+      "numComments": 52,
+      "jobTitle": "Polizist",
+      "standardizedTitle": "Police Officer",
+      "roleFamily": "security-public-safety",
+      "industry": "Public Sector",
+      "seniority": "lead",
+      "experienceYears": 20,
+      "region": "Lower Austria",
+      "hoursPerWeek": null,
+      "employmentType": "civil_servant",
+      "salaryKind": "current",
+      "paymentsPerYear": 14,
+      "grossMonthly": 3144.1,
+      "grossAnnual": 44017,
+      "netMonthly": null,
+      "hourlyGross": null,
+      "bonusAnnual": null,
+      "allIn": false,
+      "collectiveAgreement": null,
+      "salarySource": "image",
+      "derived": [
+        "grossAnnual"
+      ],
+      "figuresVerified": true,
+      "evidence": [
+        "[image] Grundbezug 04/2026 3.144,10",
+        "Vollzeit Schichtdienst - Mittlere Führungsebene (Gehalt mit 27 Überstunden)"
+      ],
+      "confidence": 0.6,
+      "notes": "Police officer, 20 years of service, middle management, full-time shift duty. Base line only; the payslip month carries 27 overtime hours plus function, danger and weekend allowances.",
+      "notesDe": "Polizist, 20 Dienstjahre, mittleres Management, Vollzeit im Schichtdienst. Nur Grundbezug; der Lohnzettel-Monat enthält 27 Überstunden sowie Funktions-, Gefahren- und Wochenendzulagen.",
       "collectiveAgreementGroup": null
     },
     {
@@ -12364,9 +12312,9 @@
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 3792.7,
-      "grossAnnual": 53098,
-      "netMonthly": 2700,
+      "grossMonthly": 2948.85,
+      "grossAnnual": 41284,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": false,
@@ -12379,12 +12327,11 @@
       "evidence": [
         "[image] Monatslohn 2.948,85",
         "[image] Prämie 489,29",
-        "[image] Brutto 3.792,70",
-        "[image] Netto 2.700,00"
+        "[image] Brutto 3.792,70"
       ],
-      "confidence": 0.9,
-      "notes": "Second year after LAP. September 2026 raise to 3k net. 40 vacation days, 4-day week. Company vehicle for private use without sachbezug. Bonus, travel allowance, installation allowance.",
-      "notesDe": "Zweites Jahr nach der Lehrabschlussprüfung (LAP). Erhöhung auf 3.000 € netto im September 2026. 40 Urlaubstage, 4-Tage-Woche. Firmenfahrzeug zur Privatnutzung ohne Sachbezug. Bonus, Fahrtkostenzulage, Montagezulage.",
+      "confidence": 0.75,
+      "notes": "Second year after LAP, 4-day week, 40 vacation days, company vehicle for private use. Base only; payslip also shows a Prämie, travel and installation allowances.",
+      "notesDe": "Zweites Jahr nach der LAP, 4-Tage-Woche, 40 Urlaubstage, Firmenfahrzeug auch privat. Nur Grundlohn; der Lohnzettel zeigt zusätzlich eine Prämie, Entfernungs- und Montagezulagen.",
       "collectiveAgreementGroup": null
     },
     {
@@ -12402,7 +12349,7 @@
       "industry": "Engineering & Manufacturing",
       "seniority": "mid",
       "experienceYears": null,
-      "region": null,
+      "region": "Lower Austria",
       "hoursPerWeek": 38.5,
       "employmentType": "employee",
       "salaryKind": "current",
@@ -12464,9 +12411,9 @@
         "[image] Brutto 3.812,81",
         "[image] Netto 2.757,09"
       ],
-      "confidence": 0.65,
-      "notes": "No LAP. Apprenticeship never completed but extensive experience. Multiple overtime rates (50%, 100%), travel allowances, installation bonus, fixed standby. Approx 2450-2500 netto without overtime.",
-      "notesDe": "Keine Lehrabschlussprüfung. Lehre nie abgeschlossen, aber umfangreiche Erfahrung. Mehrere Überstundensätze (50%, 100%), Fahrtkostenzulagen, Montageprämie, fixe Bereitschaft. Ca. 2.450–2.500 € netto ohne Überstunden.",
+      "confidence": 0.75,
+      "notes": "No LAP, small company. Base only; payslip also shows overtime, 50% surcharges, travel allowance, installation allowance and fixed standby pay.",
+      "notesDe": "Ohne LAP, kleines Unternehmen. Nur Grundlohn; der Lohnzettel zeigt zusätzlich Überstunden, 50-%-Zuschläge, Entfernungszulage, Montagezulage und fixe Bereitschaft.",
       "collectiveAgreementGroup": null
     },
     {
@@ -12491,7 +12438,7 @@
       "paymentsPerYear": 14,
       "grossMonthly": 2795.27,
       "grossAnnual": 39134,
-      "netMonthly": 2339.03,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": false,
@@ -12506,9 +12453,9 @@
         "[image] Brutto 3.250,74",
         "[image] Netto 2.339,03"
       ],
-      "confidence": 0.8,
-      "notes": "Started Sept 2025 (6 months). Night work shifts 3-4 times/month. Multiple shift allowances (night, Sunday) included. Unclean but traceable base.",
-      "notesDe": "Beginn September 2025 (6 Monate). Nachtdienste 3–4 Mal im Monat. Mehrere Schichtzulagen (Nacht, Sonntag) enthalten. Unsauber, aber nachvollziehbare Basis.",
+      "confidence": 0.75,
+      "notes": "30h week as a social-pedagogy specialist, in the job since Sept 2025. Unclean payslip: night, Sunday and standby allowances, holiday and leave averages, back pay for April.",
+      "notesDe": "30-Std.-Woche als sozialpädagogische Fachkraft, seit Sept. 2025 im Job. Unsauberer Lohnzettel: Nacht-, Sonntags- und Bereitschaftszulagen, Urlaubs- und Feiertagsdurchschnitt, Nachzahlung für April.",
       "collectiveAgreementGroup": null
     },
     {
@@ -12531,23 +12478,25 @@
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": null,
-      "grossAnnual": null,
-      "netMonthly": 6251.99,
+      "grossMonthly": 3344.44,
+      "grossAnnual": 46822,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": false,
       "collectiveAgreement": null,
       "salarySource": "image",
-      "derived": [],
+      "derived": [
+        "grossAnnual"
+      ],
       "figuresVerified": true,
       "evidence": [
-        "[image] Brutto 8.502,26",
-        "[image] Netto 6.251,99"
+        "[image] MONATSLOHN 3.344,44",
+        "[image] Brutto 8.502,26"
       ],
       "confidence": 0.75,
-      "notes": "Unclean payslip with sachbezug PKW, feiertagsentgelt, taggeld, night allowance, zero-rated 50% surcharge. Includes company vehicle. 50-60 hours/week typical, variable income. Base without allowances likely 3.3-4.3k net.",
-      "notesDe": "Unsauberer Lohnzettel mit Sachbezug PKW, Feiertagsentgelt, Taggeld, Nachtzulage, steuerfreiem 50%-Zuschlag. Inklusive Firmenfahrzeug. Typischerweise 50–60 Std./Woche, variables Einkommen. Basis ohne Zulagen vermutlich 3.300–4.300 € netto.",
+      "notes": "Two-way excavator driver, about a year in the role, 50-60h weeks. Unclean payslip: holiday pay, Urlaubszuschuss, per diems, overtime and night surcharges, car benefit.",
+      "notesDe": "Zweiwegebaggerfahrer, etwa ein Jahr in der Rolle, 50–60-Std.-Wochen. Unsauberer Lohnzettel: Feiertagsentgelt, Urlaubszuschuss, Taggeld, Überstunden- und Nachtzuschläge, Sachbezug für das Auto.",
       "collectiveAgreementGroup": null
     },
     {
@@ -12572,7 +12521,7 @@
       "paymentsPerYear": 14,
       "grossMonthly": 4727.9,
       "grossAnnual": 66191,
-      "netMonthly": 3306.62,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": false,
@@ -12588,8 +12537,8 @@
         "[image] Auszahlung 3.306,62"
       ],
       "confidence": 0.75,
-      "notes": "10 years total (apprentice 2012-2016, work since 2016). Unclean payslip with holiday, overtimes (100% and others), culture/sports contributions, union/works council. Payslip OCR partially unclear.",
-      "notesDe": "Insgesamt 10 Jahre (Lehre 2012–2016, berufstätig seit 2016). Unsauberer Lohnzettel mit Feiertagsentgelt, Überstunden (100% und weitere), Kultur-/Sportbeiträgen, Gewerkschaft/Betriebsrat. Lohnzettel per OCR teilweise unklar.",
+      "notes": "Apprenticeship 2012-2016, in the company since 2016. Unclean payslip: holiday and overtime lines, back pay for two months, culture/sport and union/works-council deductions.",
+      "notesDe": "Lehre 2012–2016, seit 2016 im Unternehmen. Unsauberer Lohnzettel: Feiertags- und Überstundenposten, Nachzahlungen für zwei Monate, Abzüge für Kultur-/Sportverein, Gewerkschaft und Betriebsrat.",
       "collectiveAgreementGroup": null
     },
     {
@@ -12627,11 +12576,11 @@
       "evidence": [
         "[image] Monatslohn 4.153,78",
         "[image] Kompetenzzulage 499,29",
-        "[image] Brutto 5.604,29"
+        "Brutto 4653€= Ö. Brutto/Netto Rechner=3045€Netto"
       ],
-      "confidence": 0.8,
-      "notes": "5 years experience, 2nd career path (Zweiter Bildungsweg). Base 4.153,78 + competence allowance 499.29. Jobrad reduction applied. Extensive overtime shown (50%-100% rates). Approx 3045 netto without overtime.",
-      "notesDe": "5 Jahre Erfahrung, zweiter Bildungsweg. Basis 4.153,78 € plus Kompetenzzulage 499,29 €. Jobrad-Abzug angewendet. Umfangreiche Überstunden ausgewiesen (50%–100% Zuschlag). Ca. 3.045 € netto ohne Überstunden.",
+      "confidence": 0.75,
+      "notes": "Second-chance education, about 5 years experience, 38,5h. Unclean payslip: Jobrad conversion, overtime, back pay for April, union and works-council dues, plus a fixed competence allowance.",
+      "notesDe": "Zweiter Bildungsweg, etwa 5 Jahre Erfahrung, 38,5 Std. Unsauberer Lohnzettel: Jobrad-Umwandlung, Überstunden, Nachzahlung für April, Gewerkschafts- und Betriebsratsbeiträge, dazu eine fixe Kompetenzzulage.",
       "collectiveAgreementGroup": null
     },
     {
@@ -12782,7 +12731,7 @@
       "paymentsPerYear": 14,
       "grossMonthly": 3272,
       "grossAnnual": 45808,
-      "netMonthly": null,
+      "netMonthly": 2350,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": false,
@@ -12839,8 +12788,8 @@
         "[image] Netto 2.868,85"
       ],
       "confidence": 0.9,
-      "notes": "MSP System Engineer, no on-call duty. Includes non-cash benefit: private use of electric company car (not added to cash gross).",
-      "notesDe": "MSP System Engineer, kein Bereitschaftsdienst. Enthält Sachbezug: Privatnutzung eines elektrischen Firmenwagens (nicht zum Bargeldbrutto hinzugerechnet).",
+      "notes": "MSP system engineer, no on-call duty, IT apprenticeship 2008-2012. Clean month; the payslip also values private use of an electric company car as a non-cash benefit.",
+      "notesDe": "MSP-Systemtechniker, keine Rufbereitschaft, IT-Lehre 2008–2012. Sauberer Monat; der Lohnzettel bewertet die Privatnutzung eines E-Firmenwagens zusätzlich als Sachbezug.",
       "collectiveAgreementGroup": null
     },
     {
@@ -12905,9 +12854,9 @@
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 4970.73,
-      "grossAnnual": 69590,
-      "netMonthly": 3114.13,
+      "grossMonthly": 4418,
+      "grossAnnual": 61852,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": null,
@@ -12919,12 +12868,12 @@
       ],
       "figuresVerified": true,
       "evidence": [
-        "[image] BRUTTO 4.970,73",
-        "[image] NETTO 3.114,13"
+        "[image] Gehalt 4.418,00",
+        "Grundgehalt (38,5H) ist inkl 20 Überstunden pro Monat."
       ],
-      "confidence": 0.8,
-      "notes": "Base salary includes a fixed monthly allowance for 20 overtime hours (per OP). Brutto/Netto also include routine site per-diems and a company car (Sachbezug).",
-      "notesDe": "Grundgehalt enthält laut Verfasser eine fixe monatliche Pauschale für 20 Überstunden. Brutto/Netto enthalten außerdem übliche Baustellendiäten und einen Firmenwagen (Sachbezug).",
+      "confidence": 0.75,
+      "notes": "Civil engineering technician, 3 years experience. Base line only; the payslip month also carries site per diems, a company-car benefit and a fixed overtime lump sum.",
+      "notesDe": "Bautechniker, 3 Jahre Erfahrung. Nur Grundgehalt; der Lohnzettel-Monat enthält zusätzlich Baustellen-Taggeld, einen Firmenwagen-Sachbezug und eine fixe Überstundenpauschale.",
       "collectiveAgreementGroup": null
     },
     {
@@ -13003,7 +12952,7 @@
       "evidence": [
         "Mitte 2025 - 5000€"
       ],
-      "confidence": 0.85,
+      "confidence": 0.75,
       "notes": "MSc; salary rose 3600->4200->4600->5000 since 2023 (OP comment). All-In contract. Net omitted: payslip includes an April back-pay adjustment.",
       "notesDe": "MSc; Gehalt stieg laut Kommentar des Verfassers seit 2023 von 3.600 € über 4.200 € und 4.600 € auf 5.000 €. All-In-Vertrag. Netto nicht angegeben: Lohnzettel enthält eine Nachzahlungskorrektur für April.",
       "collectiveAgreementGroup": null
@@ -13321,7 +13270,7 @@
       "paymentsPerYear": 14,
       "grossMonthly": 4786.59,
       "grossAnnual": 67012,
-      "netMonthly": 3481.02,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": null,
@@ -13331,14 +13280,14 @@
         "paymentsPerYear",
         "grossAnnual"
       ],
-      "figuresVerified": false,
+      "figuresVerified": true,
       "evidence": [
-        "[image] Summe Bezüge 4.786,59",
-        "[image] Auszahlung 3.481,02"
+        "[image] Gehalt 4.782,00",
+        "[image] Betriebsrestaurant 69,62-"
       ],
-      "confidence": 0.8,
-      "notes": "Marketing Manager (no reports), industrial group, 13 yrs exp, HTL plus Master. Negligible extra item (10 cents) on the payslip.",
-      "notesDe": "Marketing Manager (ohne Mitarbeitende), Industriekonzern, 13 Jahre Erfahrung, HTL plus Master. Vernachlässigbarer Zusatzposten (10 Cent) am Lohnzettel.",
+      "confidence": 0.75,
+      "notes": "Marketing manager without reports at an industrial group, 13 years experience, HTL plus master. No net: the payout is reduced by canteen and works-council deductions.",
+      "notesDe": "Marketing Manager ohne Mitarbeiterverantwortung in einem Industriekonzern, 13 Jahre Erfahrung, HTL plus Master. Kein Netto: die Auszahlung ist um Kantine und Betriebsratsumlage gekürzt.",
       "collectiveAgreementGroup": null
     },
     {
@@ -13361,9 +13310,9 @@
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 3277.01,
-      "grossAnnual": 45878,
-      "netMonthly": 2287.31,
+      "grossMonthly": 3194.81,
+      "grossAnnual": 44727,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": null,
@@ -13373,14 +13322,14 @@
         "paymentsPerYear",
         "grossAnnual"
       ],
-      "figuresVerified": false,
+      "figuresVerified": true,
       "evidence": [
-        "[image] Summe der Bezüge 3.277,01",
-        "[image] Auszahlung 2.287,31"
+        "[image] Teilzeit-Entgelt 130,13 24,55 3.194,81",
+        "[image] Summe der Bezige: 3.277, 01"
       ],
-      "confidence": 0.8,
-      "notes": "Part-time (30h) Technical Editor, 6 years experience, Matura only. Includes small telework and commute allowances; no separate Netto line, used Auszahlung.",
-      "notesDe": "Teilzeit (30 Std.) Technical Editor, 6 Jahre Erfahrung, nur Matura. Enthält kleine Telearbeits- und Fahrtkostenzulagen; keine eigene Netto-Zeile, Auszahlung verwendet.",
+      "confidence": 0.75,
+      "notes": "Part-time 30h technical editor, 6 years experience, Matura only. Base line only; the month also carries a commute allowance and a telework allowance, plus a company pension-plan deduction.",
+      "notesDe": "Technischer Redakteur in Teilzeit (30 Std.), 6 Jahre Erfahrung, nur Matura. Nur Grundgehalt; im Monat zusätzlich Fahrtkostenersatz und Telearbeitspauschale sowie ein Abzug für die betriebliche Pensionskasse.",
       "collectiveAgreementGroup": null
     },
     {
@@ -13403,9 +13352,9 @@
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 7684,
-      "grossAnnual": 107576,
-      "netMonthly": 4737.12,
+      "grossMonthly": 7342,
+      "grossAnnual": 102788,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": true,
@@ -13417,12 +13366,12 @@
       ],
       "figuresVerified": true,
       "evidence": [
-        "[image] Brutto 7.684,00",
-        "[image] Netto 4.737,12"
+        "[image] Gehalt 7.342,00",
+        "[image] Diaten Inland frei Betrag 342,00"
       ],
-      "confidence": 0.85,
-      "notes": "Medtech sales, All-In, 8 YoE (DGKP/ICU, Pharmareferent, MBA). Shown pay is base only; quarterly commission + year-end bonus excluded (OP's OTE target ~130-150k/yr).",
-      "notesDe": "Medizintechnik-Vertrieb, All-In, 8 Jahre Erfahrung (DGKP/Intensivstation, Pharmareferent, MBA). Gezeigte Bezahlung ist nur die Basis; quartalsweise Provision plus Jahresendbonus nicht enthalten (laut Verfasser OTE-Ziel ca. 130.000–150.000 €/Jahr).",
+      "confidence": 0.75,
+      "notes": "Medtech field sales, all-in, 8 YoE. Base only; the payslip month also shows 342 domestic per diems. Quarterly commission and year-end bonus not stated as amounts.",
+      "notesDe": "Medizintechnik-Außendienst, All-In, 8 Jahre Erfahrung. Nur Grundgehalt; der Lohnzettel-Monat zeigt zusätzlich 342 € Inlandsdiäten. Quartalsprovision und Jahresbonus nicht als Betrag genannt.",
       "collectiveAgreementGroup": null
     },
     {
@@ -13526,9 +13475,9 @@
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 3384.22,
-      "grossAnnual": 47379,
-      "netMonthly": 2414.95,
+      "grossMonthly": 3107.8,
+      "grossAnnual": 43509,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": false,
@@ -13540,12 +13489,11 @@
       "figuresVerified": true,
       "evidence": [
         "[image] Gehalt incl.Mehr/Ust.P. 20,00 3.107,80",
-        "[image] Gesamtbrutto 3.384,22",
-        "[image] Gesetzl.Netto 2.414,95"
+        "[image] Gesamtbrutto 3.384,22"
       ],
-      "confidence": 0.85,
-      "notes": "3-year apprentice + 4.5 years as employee + 7 years as dept leader (14 total). 14 employees supervised. 20 hour overtime/week pauschale. Typical 43-45 hours/week actual.",
-      "notesDe": "3 Jahre Lehre plus 4,5 Jahre als Angestellter plus 7 Jahre als Abteilungsleiter (insgesamt 14 Jahre). 14 Mitarbeiter unterstellt. Überstundenpauschale für 20 Std./Woche. Tatsächlich üblicherweise 43–45 Std./Woche.",
+      "confidence": 0.75,
+      "notes": "Department lead in food retail with 14 staff, actually 43-45h a week. The Gehalt line already contains a 20-hour overtime lump sum; the month adds time credits and surcharges.",
+      "notesDe": "Abteilungsleiter im Lebensmittelhandel mit 14 Mitarbeitenden, tatsächlich 43–45 Std. pro Woche. Das Gehalt enthält bereits eine Pauschale für 20 Überstunden; im Monat kommen Zeitgutschriften und Zuschläge dazu.",
       "collectiveAgreementGroup": null
     },
     {
@@ -13568,9 +13516,9 @@
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 6036.99,
-      "grossAnnual": 84518,
-      "netMonthly": 3491.5,
+      "grossMonthly": 5936.39,
+      "grossAnnual": 83109,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": false,
@@ -13582,12 +13530,11 @@
       "figuresVerified": true,
       "evidence": [
         "[image] Gehalt 5.936,39",
-        "[image] Sachbezug Pkw 573,00",
-        "[image] Brutto: 6.036,99"
+        "[image] Sachbezug Pkw 573,00"
       ],
-      "confidence": 0.9,
-      "notes": "HTL Elektronik. 9 years in company (project technician 4y, project leader 5y). ST2 with overpayment. Company car (sachbezug net deduction). Travel diäten included. Feels underpaid for responsibility.",
-      "notesDe": "HTL Elektronik. 9 Jahre im Unternehmen (4 Jahre Projekttechniker, 5 Jahre Projektleiter). ST2 mit Überzahlung. Firmenwagen (Sachbezug als Netto-Abzug). Reisediäten enthalten. Fühlt sich für die Verantwortung unterbezahlt.",
+      "confidence": 0.75,
+      "notes": "Project lead for automated measurement systems, HTL electronics, 9 years in the company, IT-KV ST2 with overpayment. Base only; payslip adds a company-car benefit and domestic/foreign per diems.",
+      "notesDe": "Projektleiter für automatisierte Messsysteme, HTL Elektronik, 9 Jahre im Unternehmen, IT-KV ST2 mit Überzahlung. Nur Grundgehalt; dazu ein Firmenwagen-Sachbezug und In- und Auslandsdiäten.",
       "collectiveAgreementGroup": null
     },
     {
@@ -13650,9 +13597,9 @@
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 5411.98,
-      "grossAnnual": 75768,
-      "netMonthly": 3567.25,
+      "grossMonthly": 4110.43,
+      "grossAnnual": 57546,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": false,
@@ -13664,12 +13611,52 @@
       "figuresVerified": true,
       "evidence": [
         "[image] Gehalt/Entsch. 3.817,43",
-        "[image] Summe Beziige: EUR 5.411,98",
-        "[image] AUSZAHLUNGSBETRAG: EUR 3.567,25"
+        "[image] SUMME 4.110,43"
       ],
-      "confidence": 0.85,
-      "notes": "High entry salary in specialized area. 3-4 12.5h shifts/week including night, Sundays, holidays. 1+ year in role. Various shift allowances and night supplements included in figures.",
-      "notesDe": "Hohes Einstiegsgehalt in einem spezialisierten Bereich. 3–4 Schichten à 12,5 Std./Woche, inklusive Nacht, Sonntag, Feiertag. Über 1 Jahr in der Rolle. Verschiedene Schichtzulagen und Nachtzuschläge in den Zahlen enthalten.",
+      "confidence": 0.8,
+      "notes": "Registered nurse in a specialised unit, 1+ year in the job, 3-4 shifts of 12,5h per week incl. nights, Sundays and holidays. The current-month SUMME 4110.43 is the base plus fixed hardship and nursing allowances; night, Sunday and overtime pay sit in a separate back-pay block.",
+      "notesDe": "Diplomierte Pflegefachkraft auf einer Spezialstation, über 1 Jahr im Job, 3–4 Dienste à 12,5 Std. pro Woche inkl. Nächte, Sonn- und Feiertage. Die SUMME 4.110,43 € des laufenden Monats ist das Grundgehalt plus fixe Erschwernis- und Pflegezulagen; Nacht-, Sonntags- und Überstundenentgelt stehen in einem eigenen Nachzahlungsblock.",
+      "collectiveAgreementGroup": null
+    },
+    {
+      "id": "1tu17qa",
+      "postId": "1tu17qa",
+      "sourceUrl": "https://www.reddit.com/r/GehaltAT/comments/1tu17qa/",
+      "postDate": "2026-06-01",
+      "postTitle": "33J / Biomedizinische(r) Analytiker(in) / 20h / 10 Jahre Berufserfahrung",
+      "flair": null,
+      "upvotes": 9,
+      "numComments": 2,
+      "jobTitle": "Biomedizinische Analytikerin",
+      "standardizedTitle": "Biomedical Analyst",
+      "roleFamily": "allied-health-medical-technicians",
+      "industry": "Healthcare & Social",
+      "seniority": "senior",
+      "experienceYears": 10,
+      "region": null,
+      "hoursPerWeek": 20,
+      "employmentType": "employee",
+      "salaryKind": "current",
+      "paymentsPerYear": 14,
+      "grossMonthly": 2175.36,
+      "grossAnnual": 30455,
+      "netMonthly": 1786.85,
+      "hourlyGross": null,
+      "bonusAnnual": null,
+      "allIn": false,
+      "collectiveAgreement": null,
+      "salarySource": "image",
+      "derived": [
+        "grossAnnual"
+      ],
+      "figuresVerified": false,
+      "evidence": [
+        "[image] Summe Bruttobezüge 2.175,36",
+        "[image] Überweisung 1.786,85"
+      ],
+      "confidence": 0.8,
+      "notes": "Biomedical analyst in a hospital lab, 20h a week, 10 years experience. Clean month: fixed nursing allowances and a job-ticket subsidy; payout follows only social insurance and tax.",
+      "notesDe": "Biomedizinische Analytikerin in einem Spitalslabor, 20 Std. pro Woche, 10 Jahre Erfahrung. Sauberer Monat: fixe Pflegezulagen und ein Jobticket-Zuschuss; die Auszahlung folgt nur nach Sozialversicherung und Steuer.",
       "collectiveAgreementGroup": null
     },
     {
@@ -13708,8 +13695,8 @@
         "Grundgehalt etwas über 100k, Rest Aktien und Bonus"
       ],
       "confidence": 0.6,
-      "notes": "18 years at the company, Dipl.-Ing. Software Engineering. Base salary \"slightly above 100k\" per the post; the annual payslip total of 176,100.89 also contains shares and bonus. Full-stack developer, technical architect and DevOps; 80% home office.",
-      "notesDe": "18 Jahre im Unternehmen, Dipl.-Ing. Software Engineering. Grundgehalt laut Beitrag „etwas über 100k“; die Jahressumme am Lohnzettel von 176.100,89 € enthält zusätzlich Aktien und Bonus. Full-Stack-Entwicklung, technische Architektur und DevOps; 80 % Homeoffice.",
+      "notes": "18 years at the company, Dipl.-Ing. Software Engineering, technical architect and DevOps. Base slightly above 100k per the post; the yearly payslip total also holds shares and bonus. 80% home office.",
+      "notesDe": "18 Jahre im Unternehmen, Dipl.-Ing. Software Engineering, technischer Architekt und DevOps. Grundgehalt laut Post knapp über 100.000 €; die Jahressumme am Lohnzettel enthält auch Aktien und Bonus. 80 % Homeoffice.",
       "collectiveAgreementGroup": null
     },
     {
@@ -13732,9 +13719,9 @@
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 3180.02,
-      "grossAnnual": 44520,
-      "netMonthly": 2337.47,
+      "grossMonthly": 3073.99,
+      "grossAnnual": 43036,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": false,
@@ -13746,12 +13733,11 @@
       "figuresVerified": true,
       "evidence": [
         "[image] MONATSLOHN 3.073,99",
-        "[image] Brutto 3.180,02",
-        "[image] Netto 2.337,47"
+        "[image] SCHMUTZZULAGE 136,75 0,726 99,29"
       ],
-      "confidence": 0.9,
-      "notes": "8 years total (including 4 year apprenticeship). Only 20€ above KV minimum after 4 years as journeyman. Limited wage growth despite tenure.",
-      "notesDe": "Insgesamt 8 Jahre (inklusive 4 Jahre Lehre). Nach 4 Jahren als Geselle nur 20 € über dem KV-Minimum. Trotz Betriebszugehörigkeit kaum Gehaltswachstum.",
+      "confidence": 0.75,
+      "notes": "Metal technician (welder) at a large industrial plant in Burgenland, 38,5h, 8 years incl. apprenticeship. Base line only; the payslip adds a variable dirt allowance and holiday/leave averages.",
+      "notesDe": "Metalltechniker (Schweißer) in einem großen Industriebetrieb im Burgenland, 38,5 Std., 8 Jahre inkl. Lehre. Nur Grundlohn; der Lohnzettel enthält zusätzlich eine variable Schmutzzulage sowie Feiertags- und Urlaubsdurchschnitte.",
       "collectiveAgreementGroup": null
     },
     {
@@ -13774,8 +13760,8 @@
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 7349.86,
-      "grossAnnual": 102898,
+      "grossMonthly": 4978.2,
+      "grossAnnual": 69695,
       "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
@@ -13788,12 +13774,11 @@
       "figuresVerified": true,
       "evidence": [
         "[image] Gehalt 4.978,20",
-        "[image] Brutto 7.349,86",
-        "[image] Netto 5.126,57"
+        "[image] Brutto 7.349,86"
       ],
-      "confidence": 0.9,
-      "notes": "HTL (not university). 6 months new employer. 7 years total experience. TGA planning/execution. Multiple items: diäten, KM geld (travel), overtime. Extensive business travel (2-3 days/week, hotels covered by employer).",
-      "notesDe": "HTL (kein Studium). 6 Monate beim neuen Arbeitgeber. Insgesamt 7 Jahre Erfahrung. Planung und Ausführung von TGA (Gebäudetechnik). Mehrere Posten: Diäten, Kilometergeld, Überstunden. Umfangreiche Dienstreisen (2–3 Tage/Woche, Hotels vom Arbeitgeber übernommen).",
+      "confidence": 0.75,
+      "notes": "Electrical engineer for TGA planning, HTL plus 7 years experience, 6 months in the company. Base only; the month also has per diems, 1.051,50 km money, overtime and a back pay.",
+      "notesDe": "Elektrotechniker in der TGA-Planung, HTL plus 7 Jahre Erfahrung, 6 Monate im Unternehmen. Nur Grundgehalt; im Monat zusätzlich Diäten, 1.051,50 € Kilometergeld, Überstunden und eine Nachzahlung.",
       "collectiveAgreementGroup": null
     },
     {
@@ -13816,22 +13801,26 @@
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": null,
-      "grossAnnual": null,
-      "netMonthly": 3653.12,
-      "hourlyGross": null,
+      "grossMonthly": 3444,
+      "grossAnnual": 48216,
+      "netMonthly": null,
+      "hourlyGross": 23.12,
       "bonusAnnual": null,
       "allIn": false,
       "collectiveAgreement": null,
       "salarySource": "image",
-      "derived": [],
+      "derived": [
+        "grossMonthly",
+        "grossAnnual"
+      ],
       "figuresVerified": true,
       "evidence": [
-        "[image] Brutto 4976.80"
+        "[image] Pauschallohn 1,0 23,12",
+        "[image] Pauschal 124,60 2.880,75"
       ],
       "confidence": 0.7,
-      "notes": "Contract from 2016 (grandfathered terms). 5-shift schedule (6 work / 4 free days). Shift work since 2000 (26 years). Maintenance duties on steam, water, gas lines throughout steelworks. Voluntary deductions for funeral, sports, music clubs.",
-      "notesDe": "Vertrag aus 2016 (Bestandsschutz-Konditionen). 5-Schicht-System (6 Arbeitstage, 4 freie Tage). Schichtarbeit seit 2000 (26 Jahre). Instandhaltung von Dampf-, Wasser- und Gasleitungen im gesamten Stahlwerk. Freiwillige Abzüge für Sterbekasse, Sport- und Musikvereine.",
+      "notes": "Pipefitter in steelworks maintenance, 5-shift system, 34,4h contract. Paid by the hour (Pauschallohn 23.12; 27.68 including fixed SEG, competence and shift allowances); the month also has night and public-holiday surcharges, holiday pay and a bike-leasing conversion.",
+      "notesDe": "Rohrschlosser in der Instandhaltung eines Stahlwerks, 5-Schicht-Betrieb, 34,4 Std. laut Vertrag. Bezahlung pro Stunde (Pauschallohn 23,12 €; 27,68 € inkl. fixer SEG-, Kompetenz- und Schichtzulagen); im Monat zusätzlich Nacht- und Feiertagszuschläge, Urlaubsgeld und eine Radleasing-Umwandlung.",
       "collectiveAgreementGroup": null
     },
     {
@@ -13909,9 +13898,9 @@
       ],
       "figuresVerified": true,
       "evidence": [
-        "Brutto 5.223,92",
-        "Netto 3.338,45",
-        "1000 Gehalt 5.185,00"
+        "[image] Brutto 5.223,92",
+        "[image] Netto 3.338,45",
+        "[image] Gehalt 5.185,00"
       ],
       "confidence": 0.85,
       "notes": "OSS/BSS telecom software developer at same firm 6 years; comments reference 13th/14th salary (14 payments/yr); ST1 pay grade noted, no bonus mentioned.",
@@ -13938,8 +13927,8 @@
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 6155.68,
-      "grossAnnual": 86180,
+      "grossMonthly": 3563,
+      "grossAnnual": 49882,
       "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
@@ -13952,13 +13941,13 @@
       ],
       "figuresVerified": true,
       "evidence": [
+        "A-Montage Monatslohn 3.563,00",
         "Brutto 6.155,68",
-        "Netto 5.160,88",
-        "A-Montage Monatslohn 3.563,00"
+        "Diaten Ausland frei Betrag 1.248,13"
       ],
       "confidence": 0.75,
-      "notes": "Foreign assembly supervisor; gross includes per-diems and KM allowance as regular pay; tax-free foreign portion applied. 56h/week disputed by commenters as not fully representative.",
-      "notesDe": "Montageleiter im Auslandseinsatz; Brutto enthält Diäten und Kilometergeld als regulären Bezug; steuerfreier Auslandsanteil angewendet. 56 Std./Woche werden von Kommentatoren als nicht ganz repräsentativ angezweifelt.",
+      "notes": "Montage supervisor working abroad; only the monthly base wage is reported. Payslip adds foreign per-diems, KM money and a fixed montage bonus. 56h/week.",
+      "notesDe": "Montageleiter im Auslandseinsatz; angegeben ist nur der monatliche Grundlohn. Der Lohnzettel enthält zusätzlich Auslandsdiäten, Kilometergeld und eine fixe Montageprämie. 56 Std. pro Woche.",
       "collectiveAgreementGroup": null
     },
     {
@@ -13995,8 +13984,8 @@
         "Grundnetto 3530€"
       ],
       "confidence": 0.75,
-      "notes": "9 years company, 12 years total. MSc Elektrotechnik, HTL Ing. Lead hardware dev role. Historically ~4300 netto (20-30 overtime/month). Currently 3530 base as workload reduced (crisis, consolidation). Considering job change.",
-      "notesDe": "9 Jahre in der Firma, 12 Jahre insgesamt. MSc Elektrotechnik, HTL-Ing. Leitende Rolle in der Hardwareentwicklung. Historisch ca. 4.300 € netto (20–30 Std. Überstunden/Monat). Aktuell 3.530 € Basis, da die Auslastung sank (Krise, Konsolidierung). Überlegt einen Jobwechsel.",
+      "notes": "9 years in the company, 12 years total, MSc Elektrotechnik. Lead hardware design role. About 4300 netto in earlier years with 20-30 overtime hours; now 3530 base net as workload dropped in a crisis.",
+      "notesDe": "9 Jahre im Unternehmen, 12 Jahre gesamt, MSc Elektrotechnik. Leitende Rolle im Hardware-Design. In früheren Jahren etwa 4.300 € netto mit 20–30 Überstunden; jetzt 3.530 € Grundnetto, weil die Arbeitslast in einer Krise gesunken ist.",
       "collectiveAgreementGroup": null
     },
     {
@@ -14033,8 +14022,8 @@
       ],
       "figuresVerified": true,
       "evidence": [
-        "4.670,41",
-        "Uberweisung = Auszahlung 3.112,15",
+        "[image] Summe Bezüge 4.670,41",
+        "[image] Auszahlung 3.112,15",
         "Bilanzprämie (etwa brutto 1000/Jahr)"
       ],
       "confidence": 0.75,
@@ -14119,12 +14108,13 @@
       ],
       "figuresVerified": true,
       "evidence": [
+        "Gehalt 4.499,09",
         "BRUTTO 4.559,09",
         "NETTO 2.939,62"
       ],
-      "confidence": 0.9,
-      "notes": "Non-university PhD researcher (funded projects, industry feasibility studies, no teaching); gross includes fixed city-voucher allowance.",
-      "notesDe": "PhD-Forscher außerhalb der Universität (geförderte Projekte, Machbarkeitsstudien für die Industrie, keine Lehre); Brutto enthält eine fixe City-Gutschein-Zulage.",
+      "confidence": 0.85,
+      "notes": "PhD researcher in non-university research (funded projects, industry studies, no teaching), 35h/week. Gross includes a fixed 60 city-voucher benefit; printed net is after that voucher is deducted.",
+      "notesDe": "PhD-Forscher in außeruniversitärer Forschung (geförderte Projekte, Industriestudien, keine Lehre), 35 Std. pro Woche. Das Brutto enthält einen fixen Stadtgutschein von 60 €; das gedruckte Netto ist nach Abzug dieses Gutscheins.",
       "collectiveAgreementGroup": null
     },
     {
@@ -14413,8 +14403,8 @@
         "Uberstunden (50,00%) 10,00 41,89 418,90"
       ],
       "confidence": 0.75,
-      "notes": "IT project manager, 18 YoE, same firm 15+ years; base Gehalt-Brutto 5990 excludes ~10h overtime this month; printed net (4181 per title) includes that overtime, so net omitted.",
-      "notesDe": "IT-Projektmanager, 18 Jahre Erfahrung, über 15 Jahre in derselben Firma; Basis Gehalt-Brutto 5.990 € ohne die ca. 10 Std. Überstunden diesen Monat; das gedruckte Netto (4.181 € laut Titel) enthält diese Überstunden, daher Netto nicht angegeben.",
+      "notes": "IT project manager, 18 YoE, 15+ years at the same firm. Base 5990; payslip also shows ~10 overtime hours, day and travel money and a bike-conversion deduction, so no net reported.",
+      "notesDe": "IT-Projektmanager, 18 Jahre Erfahrung, über 15 Jahre im selben Unternehmen. Grundgehalt 5.990 €; der Lohnzettel zeigt auch etwa 10 Überstunden, Tag- und Reisegeld sowie einen Abzug für eine Rad-Umwandlung, daher kein Netto.",
       "collectiveAgreementGroup": null
     },
     {
@@ -14615,13 +14605,13 @@
       ],
       "figuresVerified": true,
       "evidence": [
+        "1000 Gehalt 5.714,29",
         "Brutto 5.849,39",
-        "Netto 3.694,02",
-        "1000 Gehalt 5.714,29"
+        "Netto 3.694,02"
       ],
-      "confidence": 0.9,
-      "notes": "iOS/Android developer at small Vienna startup (~10 people), 7 YoE; all-in contract but no forced overtime. 14 salaries/yr (13th & 14th extra). Fixed meal allowance included.",
-      "notesDe": "iOS-/Android-Entwickler in einem kleinen Wiener Startup (ca. 10 Personen), 7 Jahre Erfahrung; All-In-Vertrag, aber keine erzwungenen Überstunden. 14 Gehälter/Jahr (13. und 14. zusätzlich). Fixe Essenszulage enthalten.",
+      "confidence": 0.85,
+      "notes": "iOS/Android developer at a small Vienna company (~10 people), 7 YoE; all-in contract but overtime rarely needed. 14 payments/yr. Gross includes a fixed monthly meal allowance.",
+      "notesDe": "iOS/Android-Entwickler in einer kleinen Wiener Firma (ca. 10 Personen), 7 Jahre Erfahrung; All-In-Vertrag, Überstunden aber selten nötig. 14 Gehälter pro Jahr. Das Brutto enthält eine fixe monatliche Essenszulage.",
       "collectiveAgreementGroup": null
     },
     {
@@ -14644,9 +14634,9 @@
       "employmentType": "civil_servant",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 4628.44,
-      "grossAnnual": 64798,
-      "netMonthly": 3123.05,
+      "grossMonthly": 4620.61,
+      "grossAnnual": 64689,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": null,
@@ -14658,12 +14648,12 @@
       ],
       "figuresVerified": true,
       "evidence": [
-        "Summe Beziige: EUR 4.628,44",
-        "AUSZAHLUNGSBETRAG: EUR 3.123,05"
+        "[image] Gehalt/Entsch. 4.327,61",
+        "[image] SUMME 4.620,61"
       ],
-      "confidence": 0.9,
-      "notes": "ICU registered nurse (DGKP), Stadt Wien; payslip deliberately excludes weekend/night shifts and overtime per OP disclaimer. Typical net with those extras is 3500-3700.",
-      "notesDe": "Diplomierte Gesundheits- und Krankenpflegerin (DGKP) auf der Intensivstation, Stadt Wien; laut ausdrücklichem Hinweis des Verfassers schließt der Lohnzettel Wochenend-/Nachtdienste und Überstunden bewusst aus. Typisches Netto mit diesen Zuschlägen liegt bei 3.500–3.700 €.",
+      "confidence": 0.8,
+      "notes": "ICU registered nurse (DGKP), Stadt Wien, 40h; this month has no weekend or night shifts. The current-month SUMME 4620.61 is the base plus fixed hardship allowance and nursing bonus; the payout follows union and staff dues, so no net.",
+      "notesDe": "Intensivpflegerin (DGKP) bei der Stadt Wien, 40 Std.; in diesem Monat keine Wochenend- oder Nachtdienste. Die SUMME 4.620,61 € des laufenden Monats ist das Grundgehalt plus fixe Erschwerniszulage und Pflegeprämie; die Auszahlung folgt nach Gewerkschafts- und Personalvertretungsbeiträgen, daher kein Netto.",
       "collectiveAgreementGroup": null
     },
     {
@@ -16107,6 +16097,49 @@
       "collectiveAgreementGroup": null
     },
     {
+      "id": "1t482ln",
+      "postId": "1t482ln",
+      "sourceUrl": "https://www.reddit.com/r/GehaltAT/comments/1t482ln/",
+      "postDate": "2026-05-05",
+      "postTitle": "Versicherungsinnendienst",
+      "flair": null,
+      "upvotes": 0,
+      "numComments": 21,
+      "jobTitle": "Versicherungsinnendienst",
+      "standardizedTitle": "Insurance Administrator",
+      "roleFamily": "banking-insurance-services",
+      "industry": "Finance & Insurance",
+      "seniority": null,
+      "experienceYears": null,
+      "region": null,
+      "hoursPerWeek": null,
+      "employmentType": "employee",
+      "salaryKind": "current",
+      "paymentsPerYear": 14,
+      "grossMonthly": 5052.99,
+      "grossAnnual": 70742,
+      "netMonthly": null,
+      "hourlyGross": null,
+      "bonusAnnual": null,
+      "allIn": null,
+      "collectiveAgreement": null,
+      "salarySource": "image",
+      "derived": [
+        "paymentsPerYear",
+        "grossAnnual"
+      ],
+      "figuresVerified": false,
+      "evidence": [
+        "[image] 1000 Gehalt 5.052,99",
+        "[image] 4105 Leistungszulage neu 12x 1.300,00",
+        "[image] 7020 Uriaubsgeld 2.526,50"
+      ],
+      "confidence": 0.75,
+      "notes": "Insurance back-office clerk; base Gehalt only. Payslip also shows a fixed monthly 1300 performance allowance, holiday pay and back payments from earlier months, so the printed total is not a regular month.",
+      "notesDe": "Sachbearbeiter im Innendienst einer Versicherung; nur Grundgehalt. Der Lohnzettel zeigt auch eine fixe monatliche Leistungszulage von 1.300 €, Urlaubsgeld und Nachzahlungen aus früheren Monaten, daher ist die gedruckte Summe kein normaler Monat.",
+      "collectiveAgreementGroup": null
+    },
+    {
       "id": "1t4cx0u",
       "postId": "1t4cx0u",
       "sourceUrl": "https://www.reddit.com/r/GehaltAT/comments/1t4cx0u/",
@@ -16583,30 +16616,31 @@
       "industry": "Public Sector",
       "seniority": "lead",
       "experienceYears": null,
-      "region": "Vienna",
+      "region": null,
       "hoursPerWeek": null,
       "employmentType": "civil_servant",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 4542.21,
-      "grossAnnual": 63591,
-      "netMonthly": 3031.18,
+      "grossMonthly": 4542.14,
+      "grossAnnual": 63590,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": false,
       "collectiveAgreement": "RIVIT",
       "salarySource": "image",
       "derived": [
+        "paymentsPerYear",
         "grossAnnual"
       ],
       "figuresVerified": false,
       "evidence": [
         "[image] Grundbezug 4.480,45",
-        "[image] Summe Bruttobeziige 4.542,21"
+        "[image] Summe Bruttobezüge 4.542,14"
       ],
-      "confidence": 0.8,
-      "notes": "RIVIT 5 Bedienst level 2. New RIVIT contract. Apprenticeship background + Berufsreifeprüfung. Leadership position but junior pay grade.",
-      "notesDe": "RIVIT 5, Bedienstetenstufe 2. Neuer RIVIT-Vertrag. Hintergrund als Lehrabsolvent plus Berufsreifeprüfung. Führungsposition, aber junior Gehaltsstufe.",
+      "confidence": 0.75,
+      "notes": "Deputy team lead in the federal service, RIVIT 5 level 2, apprenticeship plus Berufsreifeprüfung. Summe Bruttobezüge is the base plus a fixed commuter subsidy and a small reward; the transfer follows a pension-plan deduction, so no net.",
+      "notesDe": "Stellvertretende Teamleitung im Bundesdienst, RIVIT 5 Stufe 2, Lehre plus Berufsreifeprüfung. Die Summe Bruttobezüge ist das Grundgehalt plus fixer Fahrtkostenzuschuss und eine kleine Belohnung; die Überweisung folgt nach einem Pensionskassenabzug, daher kein Netto.",
       "collectiveAgreementGroup": "5/2"
     },
     {
@@ -16624,7 +16658,7 @@
       "industry": "Education & Research",
       "seniority": "senior",
       "experienceYears": null,
-      "region": "Vienna",
+      "region": null,
       "hoursPerWeek": 40,
       "employmentType": "employee",
       "salaryKind": "current",
@@ -16638,6 +16672,7 @@
       "collectiveAgreement": null,
       "salarySource": "image",
       "derived": [
+        "paymentsPerYear",
         "grossAnnual"
       ],
       "figuresVerified": true,
@@ -16646,8 +16681,8 @@
         "[image] Auszahlungsbetrag 3.208,96"
       ],
       "confidence": 0.9,
-      "notes": "University position requires Doktorat (PhD). First year as Senior Lecturer. 14x payments. 40h/week teaching + prep/research. Clean payslip.",
-      "notesDe": "Universitätsposition erfordert ein Doktorat (PhD). Erstes Jahr als Senior Lecturer. 14 Gehälter. 40 Std./Woche Lehre plus Vorbereitung/Forschung. Sauberer Lohnzettel.",
+      "notes": "Senior lecturer at a university (PhD required), first year in the role: about 14 teaching hours plus preparation and tool development, roughly 40h. Only social insurance and income tax are deducted, so the payout equals the net.",
+      "notesDe": "Senior Lecturer an einer Universität (PhD erforderlich), erstes Jahr in der Rolle: etwa 14 Lehrstunden plus Vorbereitung und Toolentwicklung, rund 40 Std. Abgezogen werden nur Sozialversicherung und Lohnsteuer, daher entspricht die Auszahlung dem Netto.",
       "collectiveAgreementGroup": null
     },
     {
@@ -16662,7 +16697,7 @@
       "jobTitle": "Servicetechniker Gewerbe-Elektrogeräte",
       "standardizedTitle": "Service Technician",
       "roleFamily": "service-field-technicians",
-      "industry": "Retail & Sales",
+      "industry": "Construction & Trades",
       "seniority": "junior",
       "experienceYears": 1,
       "region": null,
@@ -16670,9 +16705,9 @@
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 4711.31,
-      "grossAnnual": 65958,
-      "netMonthly": 3257.17,
+      "grossMonthly": 3069,
+      "grossAnnual": 42966,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": false,
@@ -16684,12 +16719,13 @@
       ],
       "figuresVerified": true,
       "evidence": [
-        "[image] Summe der Beziige 4.711,31",
-        "[image] Auszahlung 3.257,17"
+        "[image] 100 Gehalt 3.069,00",
+        "[image] 5081 Aushilfe Pramie lfd. 25,00 25,00 625,00",
+        "[image] Summe der Beziige 4.711,31"
       ],
-      "confidence": 0.7,
-      "notes": "Unclean month: includes Funktionszulagen, Urlaubsentgelt, Reisespesen, and Aushilfe Praemie. Base salary approx 3069, various allowances. ~1 year experience but learned as Anlagenelektriker since apprenticeship.",
-      "notesDe": "Unsauberer Monat: enthält Funktionszulagen, Urlaubsentgelt, Reisespesen und Aushilfsprämie. Grundgehalt ca. 3.069 €, diverse Zulagen. Ca. 1 Jahr Erfahrung, aber seit der Lehre als Anlagenelektriker ausgebildet.",
+      "confidence": 0.75,
+      "notes": "Service technician for commercial electrical appliances, about 1 year in service after an electrician apprenticeship. Base Gehalt only; payslip adds fixed function allowances, travel expenses and a shortage premium.",
+      "notesDe": "Servicetechniker für gewerbliche Elektrogeräte, etwa 1 Jahr im Service nach einer Elektrikerlehre. Nur Grundgehalt; der Lohnzettel enthält zusätzlich fixe Funktionszulagen, Reisekosten und eine Mangelprämie.",
       "collectiveAgreementGroup": null
     },
     {
@@ -16792,26 +16828,28 @@
       "hoursPerWeek": 38.5,
       "employmentType": "employee",
       "salaryKind": "current",
-      "paymentsPerYear": 12,
+      "paymentsPerYear": 14,
       "grossMonthly": 2700,
-      "grossAnnual": 32400,
-      "netMonthly": 2012.38,
+      "grossAnnual": 37800,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": false,
-      "collectiveAgreement": "Handel",
+      "collectiveAgreement": null,
       "salarySource": "image",
       "derived": [
+        "paymentsPerYear",
         "grossAnnual"
       ],
       "figuresVerified": true,
       "evidence": [
-        "[image] Grundgehalt 2.700,00",
+        "[image] 100 Grundgehalt 2.700,00",
+        "[image] 701 Monatskarte SV frei +Lst pfli 52,50",
         "[image] Auszahlung in EUR 2.012,38"
       ],
       "confidence": 0.75,
-      "notes": "Retail collective agreement. Long career 11 years but still junior level. Low wages typical for retail sector.",
-      "notesDe": "Handels-Kollektivvertrag. Lange Laufbahn von 11 Jahren, aber weiterhin auf Junior-Niveau. Niedrige Löhne typisch für den Einzelhandel.",
+      "notes": "Sports retail sales and goods-receiving assistant, 38.5h, 11 years including apprenticeship. Payslip adds a tax-free annual season ticket and deducts union and works-council dues after tax, so the payout is not a net salary.",
+      "notesDe": "Verkauf und Warenannahme im Sporthandel, 38,5 Std., 11 Jahre inkl. Lehre. Der Lohnzettel enthält eine steuerfreie Jahreskarte und zieht Gewerkschafts- und Betriebsratsbeiträge nach Steuern ab, daher ist die Auszahlung kein Nettogehalt.",
       "collectiveAgreementGroup": null
     },
     {
@@ -16833,27 +16871,28 @@
       "hoursPerWeek": null,
       "employmentType": "employee",
       "salaryKind": "current",
-      "paymentsPerYear": 12,
-      "grossMonthly": 10692,
-      "grossAnnual": 128304,
-      "netMonthly": 6123.31,
+      "paymentsPerYear": 14,
+      "grossMonthly": 5500,
+      "grossAnnual": 77000,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": null,
       "collectiveAgreement": null,
       "salarySource": "image",
       "derived": [
+        "paymentsPerYear",
         "grossAnnual"
       ],
       "figuresVerified": true,
       "evidence": [
         "[image] Gehalt 5.500,00",
         "[image] Provision 5.192,00",
-        "[image] Netto 6.123,31"
+        "[image] Brutto 10.692,00"
       ],
-      "confidence": 0.65,
-      "notes": "Unclean month: 50% commission included in gross. Base salary 5500 plus variable commission. Net shown but includes commission impact.",
-      "notesDe": "Unsauberer Monat: 50% Provision im Brutto enthalten. Grundgehalt 5.500 € plus variable Provision. Netto angegeben, enthält jedoch den Provisionseffekt.",
+      "confidence": 0.75,
+      "notes": "Freight forwarding dispatcher, 20 years; base Gehalt only. Payslip also shows a monthly sales commission of about the same size, so the printed total and net are not a regular month.",
+      "notesDe": "Disponent in der Spedition, 20 Jahre; nur Grundgehalt. Der Lohnzettel zeigt auch eine monatliche Verkaufsprovision in etwa gleicher Höhe, daher sind die gedruckte Summe und das Netto kein normaler Monat.",
       "collectiveAgreementGroup": null
     },
     {
@@ -16885,15 +16924,17 @@
       "collectiveAgreement": "RIVIT",
       "salarySource": "image",
       "derived": [
+        "paymentsPerYear",
         "grossAnnual"
       ],
       "figuresVerified": true,
       "evidence": [
-        "[image] Summe Bruttobeziige 8.423,03"
+        "[image] Grundbezug 04/2026 7.386,89",
+        "[image] Summe Bruttobezüge 8.423,03"
       ],
-      "confidence": 0.6,
-      "notes": "Public sector, RIVIT 2, leadership responsibility for small dept. Hours range stated as ca. 45-55h/week. No all-in. Net figure missing from transcript.",
-      "notesDe": "Öffentlicher Dienst, RIVIT 2, Führungsverantwortung für eine kleine Abteilung. Angegebene Arbeitszeit ca. 45–55 Std./Woche. Kein All-In. Netto-Wert im Transkript fehlend.",
+      "confidence": 0.8,
+      "notes": "Federal IT department head, RIVIT 2, small department, 45-55h a week with overtime taken as time off; no all-in. Summe Bruttobezüge is the base plus a fixed leadership surcharge and small fixed allowances.",
+      "notesDe": "Abteilungsleiter einer IT-Abteilung im Bund, RIVIT 2, kleine Abteilung, 45–55 Std. pro Woche, Überstunden als Zeitausgleich; kein All-In. Die Summe Bruttobezüge ist das Grundgehalt plus fixe Leitungszulage und kleine fixe Zulagen.",
       "collectiveAgreementGroup": "2"
     },
     {
@@ -16915,9 +16956,9 @@
       "hoursPerWeek": 38.5,
       "employmentType": "employee",
       "salaryKind": "current",
-      "paymentsPerYear": 12,
+      "paymentsPerYear": 14,
       "grossMonthly": 5200,
-      "grossAnnual": 62400,
+      "grossAnnual": 72800,
       "netMonthly": 3306.88,
       "hourlyGross": null,
       "bonusAnnual": null,
@@ -16925,6 +16966,7 @@
       "collectiveAgreement": "IT-KV",
       "salarySource": "image",
       "derived": [
+        "paymentsPerYear",
         "grossAnnual"
       ],
       "figuresVerified": true,
@@ -16933,8 +16975,8 @@
         "[image] Netto 3.306,88"
       ],
       "confidence": 0.85,
-      "notes": "All-in contract: overtime premium included; base salary ST1 Erfahrung 4476. 5200 includes ~15.4h/month overtime absorbed (lost ~20h in 2025). 3 additional vacation days. Learned trade (Lehrberuf). 19 total years IT.",
-      "notesDe": "All-In-Vertrag: Überstundenzuschlag inkludiert; Grundgehalt ST1 Erfahrung 4.476 €. Die 5.200 € beinhalten ca. 15,4 Std./Monat abgegoltene Überstunden (2025 wurden dadurch ca. 20 Std. nicht extra bezahlt). 3 zusätzliche Urlaubstage. Erlernter Lehrberuf. Insgesamt 19 Jahre in der IT.",
+      "notes": "All-in contract: the difference to KV ST1 Erfahrung 4476 covers overtime; flexitime, 38.5h. Ticket 38.92 shown for information only, not paid monthly. 3 extra vacation days.",
+      "notesDe": "All-In-Vertrag: die Differenz zum KV ST1 Erfahrung von 4.476 € deckt Überstunden ab; Gleitzeit, 38,5 Std. Das Ticket von 38,92 € steht nur zur Information da und wird nicht monatlich bezahlt. 3 zusätzliche Urlaubstage.",
       "collectiveAgreementGroup": "ST1"
     },
     {
@@ -16957,9 +16999,9 @@
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 12,
-      "grossMonthly": 6624.34,
-      "grossAnnual": 79492,
-      "netMonthly": 4026.34,
+      "grossMonthly": 3500,
+      "grossAnnual": 42000,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": false,
@@ -16972,12 +17014,11 @@
       "evidence": [
         "[image] Gehalt 3.500,00",
         "[image] Bonus GEN 3.018,59",
-        "[image] Brutto 6.624,34",
-        "[image] Netto 4.026,34"
+        "€ 6.624,34 (Fixum € 3.500,00 + Bonus/Provision)"
       ],
       "confidence": 0.75,
-      "notes": "Unclean month: bonus/commission 3018.59 included. Fixum 3500 plus variable bonus. Track record 150%+ target consistently. <1 year in current sales role, 5-6y consulting background. Typical month ~6.6k gross.",
-      "notesDe": "Unsauberer Monat: Bonus/Provision von 3.018,59 € enthalten. Fixum 3.500 € plus variabler Bonus. Erreicht durchgehend über 150% des Ziels. Unter 1 Jahr in der aktuellen Vertriebsrolle, davor 5–6 Jahre im Consulting. Typischer Monat ca. 6.600 € brutto.",
+      "notes": "Tech pre-sales for a US software vendor, first sales role after consulting. Base salary only; payslip adds a monthly bonus and commission plus meal vouchers, so the printed gross and net are not a regular month.",
+      "notesDe": "Technischer Pre-Sales für einen US-Softwarehersteller, erste Vertriebsrolle nach der Beratung. Nur Grundgehalt; der Lohnzettel enthält zusätzlich einen monatlichen Bonus, Provision und Essensgutscheine, daher sind das gedruckte Brutto und Netto kein normaler Monat.",
       "collectiveAgreementGroup": null
     },
     {
@@ -17000,9 +17041,9 @@
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 4944.39,
-      "grossAnnual": 69221,
-      "netMonthly": 3320.91,
+      "grossMonthly": 3575.26,
+      "grossAnnual": 50054,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": false,
@@ -17013,12 +17054,13 @@
       ],
       "figuresVerified": true,
       "evidence": [
+        "[image] 1-1 Gehalt 3.575,26",
         "[image] Summe der Beziige 4.944,39",
-        "[image] Auszahlungsbetrag 3.320,91"
+        "Ohne Üstd meist 3k netto"
       ],
-      "confidence": 0.85,
-      "notes": "Unclean month: includes overtime allowances (GL-Std Zuschlag, ND-Zulage, Sonn-/Feiertagszuschlag). Base ~3575. Intensive care specialization (highest pay group). One short overtime shift included. Works 12.5h shifts, ~12 services/month, 3 nights. Says normally 3k netto without overtime.",
-      "notesDe": "Unsauberer Monat: enthält Überstundenzuschläge (GL-Std.-Zuschlag, Nachtdienstzulage, Sonn-/Feiertagszuschlag). Basis ca. 3.575 €. Spezialisierung Intensivpflege (höchste Gehaltsgruppe). Eine kurze Überstundenschicht enthalten. Arbeitet in 12,5-Std.-Schichten, ca. 12 Dienste/Monat, 3 Nächte. Laut eigener Angabe normalerweise 3.000 € netto ohne Überstunden.",
+      "confidence": 0.75,
+      "notes": "Ward nurse (DGKP) on a 30h contract, 16 years at the same employer, top pay group for a special-care ward. Base Gehalt only; payslip adds overtime, weekend/holiday and on-call allowances. A month without overtime is around 3000 net.",
+      "notesDe": "Stationspflegerin (DGKP) mit 30-Std.-Vertrag, 16 Jahre beim selben Dienstgeber, höchste Gehaltsgruppe für eine Sonderpflegestation. Nur Grundgehalt; der Lohnzettel enthält zusätzlich Überstunden, Wochenend-/Feiertags- und Bereitschaftszulagen. Ein Monat ohne Überstunden liegt bei etwa 3.000 € netto.",
       "collectiveAgreementGroup": "Stadt Wien"
     },
     {
@@ -17054,14 +17096,54 @@
       ],
       "figuresVerified": true,
       "evidence": [
-        "[image] Gehalt 3.075,93",
-        "[image] Sonderzulage 689,42",
+        "[image] Gehalt 600 3.075,93",
         "[image] Brutto 3.971,35",
         "[image] Netto 2.792,96"
       ],
       "confidence": 0.85,
-      "notes": "First year post-Bachelor (Sept 2025 start). Unclean month: includes Sonderzulage and Gefahrenzulage. Public/private clinic at Öffentliche Krankenanstalt (Ordi). No weekend/night duties this month mentioned but capability exists. 14 salary payments incl. 13/14 Gehalt.",
-      "notesDe": "Erstes Jahr nach dem Bachelor (Beginn September 2025). Unsauberer Monat: enthält Sonderzulage und Gefahrenzulage. Öffentliche/private Klinik an einer öffentlichen Krankenanstalt (Ordination). Für diesen Monat keine Wochenend-/Nachtdienste erwähnt, grundsätzlich aber möglich. 14 Gehälter inklusive 13./14. Gehalt.",
+      "notes": "Radiologic technologist, first year after bachelor, Tyrol, hospital setting (MRI, some sono and X-ray). Fixed special and hardship allowances are part of the regular monthly gross; no weekend or night duty. 14 payments a year.",
+      "notesDe": "Radiologietechnologin im ersten Jahr nach dem Bachelor, Tirol, im Spital (MRT, etwas Sono und Röntgen). Fixe Sonder- und Erschwerniszulagen gehören zum regulären Monatsbrutto; keine Wochenend- oder Nachtdienste. 14 Gehälter pro Jahr.",
+      "collectiveAgreementGroup": null
+    },
+    {
+      "id": "1sz8ii7",
+      "postId": "1sz8ii7",
+      "sourceUrl": "https://www.reddit.com/r/GehaltAT/comments/1sz8ii7/",
+      "postDate": "2026-04-29",
+      "postTitle": "Verwaltungspraktikum beim Bund / Vollzeit / Matura HLW",
+      "flair": null,
+      "upvotes": 11,
+      "numComments": 22,
+      "jobTitle": "Verwaltungspraktikum beim Bund",
+      "standardizedTitle": "Public Administration Officer",
+      "roleFamily": "public-administration",
+      "industry": "Public Sector",
+      "seniority": "junior",
+      "experienceYears": null,
+      "region": null,
+      "hoursPerWeek": 40,
+      "employmentType": "intern",
+      "salaryKind": "current",
+      "paymentsPerYear": 14,
+      "grossMonthly": 2754.9,
+      "grossAnnual": 38569,
+      "netMonthly": null,
+      "hourlyGross": null,
+      "bonusAnnual": null,
+      "allIn": null,
+      "collectiveAgreement": null,
+      "salarySource": "image",
+      "derived": [
+        "paymentsPerYear",
+        "grossAnnual"
+      ],
+      "figuresVerified": true,
+      "evidence": [
+        "[image] Grundbezug 03/2026 2.754,90"
+      ],
+      "confidence": 0.7,
+      "notes": "Federal administration internship (Verwaltungspraktikum) after HLW Matura, full time. Base pay only; payslip adds a commuter allowance and a quarterly special payment, so no net is reported.",
+      "notesDe": "Verwaltungspraktikum im Bund nach der HLW-Matura, Vollzeit. Nur Grundbezug; der Lohnzettel enthält zusätzlich eine Fahrtkostenzulage und eine vierteljährliche Sonderzahlung, daher kein Netto.",
       "collectiveAgreementGroup": null
     },
     {
@@ -17079,18 +17161,18 @@
       "industry": "Finance & Insurance",
       "seniority": "junior",
       "experienceYears": 1,
-      "region": "Vienna",
+      "region": null,
       "hoursPerWeek": 38.5,
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
       "grossMonthly": 3725.29,
       "grossAnnual": 52154,
-      "netMonthly": 2589.67,
+      "netMonthly": 2590.76,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": false,
-      "collectiveAgreement": "IT-KV",
+      "collectiveAgreement": null,
       "salarySource": "image",
       "derived": [
         "grossAnnual"
@@ -17099,13 +17181,12 @@
       "evidence": [
         "[image] Gehalt 3.053,29",
         "[image] Uberzahlung (14x mit UP) 670,00",
-        "[image] Brutto 3.725,29",
-        "[image] Netto 2.589,67"
+        "[image] Netto 2.590,76"
       ],
       "confidence": 0.85,
-      "notes": "Bank trainee, 1 year experience. Überzahlung 670€ = overtime paid (14x annual). BSc WiWi, pursuing MSc. Assistant in corporate lending (Firmenkundenbereich). Works 41h real including ÜP buffer.",
-      "notesDe": "Bank-Trainee, 1 Jahr Erfahrung. Überzahlung 670 € = bezahlte Überstunden (14x jährlich). BSc WiWi, absolviert einen MSc. Assistent im Firmenkundenbereich. Arbeitet tatsächlich 41 Std. inklusive ÜP-Puffer.",
-      "collectiveAgreementGroup": "ST4"
+      "notes": "Assistant to corporate-client advisors at a large bank, 1 year, BSc in business; pay is still at trainee level. Gross includes a fixed 670 overpayment paid 14 times.",
+      "notesDe": "Assistenz der Firmenkundenbetreuung in einer Großbank, 1 Jahr, BSc in Wirtschaft; Bezahlung noch auf Trainee-Niveau. Das Brutto enthält eine fixe Überzahlung von 670 €, 14-mal bezahlt.",
+      "collectiveAgreementGroup": null
     },
     {
       "id": "1sxz5fs",
@@ -17122,7 +17203,7 @@
       "industry": "Consulting & Professional Services",
       "seniority": "mid",
       "experienceYears": 2,
-      "region": "Vienna",
+      "region": null,
       "hoursPerWeek": 40,
       "employmentType": "employee",
       "salaryKind": "current",
@@ -17142,11 +17223,11 @@
       "figuresVerified": true,
       "evidence": [
         "[image] Gehalt 4.100,00",
-        "[image] Netto 2.767,79"
+        "[image] Gesetzliches Netto 2.767,79"
       ],
       "confidence": 0.9,
-      "notes": "Big 4 consulting. VWL+Mathe Bachelor (foreign) + VWL Master Vienna. Third career year in consulting. Clean payslip. KV Basis 3080 shown but salary 4100.",
-      "notesDe": "Big-4-Beratung. Bachelor VWL plus Mathematik (im Ausland) plus VWL-Master in Wien. Drittes Berufsjahr im Consulting. Sauberer Lohnzettel. KV-Basis 3.080 € ausgewiesen, tatsächliches Gehalt jedoch 4.100 €.",
+      "notes": "Consultant at an audit and advisory firm, 40h, 2 years in. Clean payslip: only the collective-agreement base of 3080 is shown next to the actual 4100 salary.",
+      "notesDe": "Consultant in einer Wirtschaftsprüfungs- und Beratungsgesellschaft, 40 Std., 2 Jahre dabei. Sauberer Lohnzettel: neben dem tatsächlichen Gehalt von 4.100 € steht nur der KV-Grundbetrag von 3.080 €.",
       "collectiveAgreementGroup": null
     },
     {
@@ -17186,8 +17267,8 @@
         "[image] NETTO 1.609,72"
       ],
       "confidence": 0.85,
-      "notes": "Part-time student role (HTL + BSc Elektronik). Full remote, Vienna studies + Vorarlberg employment. ~1 year experience (Sept 2025 start). Can work 3300€ brutto annualized (~220€/week). Very clean payslip.",
-      "notesDe": "Teilzeit-Werkstudentenrolle (HTL plus BSc Elektronik). Vollständig remote, Studium in Wien plus Anstellung in Vorarlberg. Ca. 1 Jahr Erfahrung (Beginn September 2025). Kann bei 3.300 € brutto aufs Jahr hochgerechnet arbeiten (ca. 220 €/Woche). Sehr sauberer Lohnzettel.",
+      "notes": "Working student in PCB and software design, 23.1h, remote, about 1 year in the role. A back payment is added after the Netto line.",
+      "notesDe": "Werkstudent in PCB- und Softwaredesign, 23,1 Std., remote, etwa 1 Jahr in der Rolle. Eine Nachzahlung steht nach der Netto-Zeile.",
       "collectiveAgreementGroup": null
     },
     {
@@ -17210,9 +17291,9 @@
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 3606.95,
-      "grossAnnual": 50497,
-      "netMonthly": 2851.7,
+      "grossMonthly": 3740,
+      "grossAnnual": 52360,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": false,
@@ -17221,15 +17302,58 @@
       "derived": [
         "grossAnnual"
       ],
-      "figuresVerified": false,
+      "figuresVerified": true,
       "evidence": [
         "[image] Gehalt 3.740,00",
-        "[image] BRUTTO 3.606,95",
-        "[image] AUSZAHLUNG 2.851,70"
+        "[image] Netto 2.739,86",
+        "[image] Aufrollung 111,84"
       ],
-      "confidence": 0.8,
-      "notes": "Unclean month: Aufrollung 111.84 (salary increase catchup). Clean base 3740 minus JobRad deduction 133.05 = 3606.95 gross. 40% home office. 14 payments (13/14 incl). Free/subsidized canteen 8€. Recently promoted with raise and percentage change.",
-      "notesDe": "Unsauberer Monat: Aufrollung 111,84 € (Nachholung der Gehaltserhöhung). Sauberes Basis-Brutto 3.740 € minus JobRad-Abzug 133,05 € = 3.606,95 € Brutto. 40% Homeoffice. 14 Gehälter (13./14. inklusive). Kostenlose/vergünstigte Kantine 8 €. Kürzlich befördert mit Gehaltserhöhung und prozentueller Anpassung.",
+      "confidence": 0.75,
+      "notes": "In-house photographer and videographer in marketing, 32.7h, 7 years; base Gehalt only. Payslip has a bike-leasing deduction before gross and a back payment from a raise, so the printed net is not a regular month.",
+      "notesDe": "Inhouse-Fotograf und Videograf im Marketing, 32,7 Std., 7 Jahre; nur Grundgehalt. Der Lohnzettel hat einen Radleasing-Abzug vor dem Brutto und eine Nachzahlung aus einer Gehaltserhöhung, daher ist das gedruckte Netto kein normaler Monat.",
+      "collectiveAgreementGroup": null
+    },
+    {
+      "id": "1sx888u",
+      "postId": "1sx888u",
+      "sourceUrl": "https://www.reddit.com/r/GehaltAT/comments/1sx888u/",
+      "postDate": "2026-04-27",
+      "postTitle": "Krankenpfleger Gehalt",
+      "flair": null,
+      "upvotes": 171,
+      "numComments": 91,
+      "jobTitle": "Krankenpfleger",
+      "standardizedTitle": "Registered Nurse (DGKP)",
+      "roleFamily": "registered-nursing",
+      "industry": "Healthcare & Social",
+      "seniority": "senior",
+      "experienceYears": 7,
+      "region": "Vienna",
+      "hoursPerWeek": 40,
+      "employmentType": "civil_servant",
+      "salaryKind": "current",
+      "paymentsPerYear": 14,
+      "grossMonthly": 3383.74,
+      "grossAnnual": 47372,
+      "netMonthly": null,
+      "hourlyGross": null,
+      "bonusAnnual": null,
+      "allIn": null,
+      "collectiveAgreement": null,
+      "salarySource": "image",
+      "derived": [
+        "paymentsPerYear",
+        "grossAnnual"
+      ],
+      "figuresVerified": true,
+      "evidence": [
+        "[image] Gehalt/Entsch. 3.383,74",
+        "[image] Summe Beziige: EUR 8.908,01",
+        "2800–3.100 € netto"
+      ],
+      "confidence": 0.75,
+      "notes": "Nurse for the City of Vienna, 40h, 7 years. Base salary only; this payslip is an outlier with about 86 overtime hours, night and Sunday supplements, a care bonus and back payments. A normal month is roughly 2800-3100 net before overtime.",
+      "notesDe": "Pflegekraft bei der Stadt Wien, 40 Std., 7 Jahre. Nur Grundgehalt; dieser Lohnzettel ist ein Ausreißer mit etwa 86 Überstunden, Nacht- und Sonntagszuschlägen, einer Pflegeprämie und Nachzahlungen. Ein normaler Monat liegt ohne Überstunden bei etwa 2.800–3.100 € netto.",
       "collectiveAgreementGroup": null
     },
     {
@@ -17244,7 +17368,7 @@
       "jobTitle": "Personalverrechnerin",
       "standardizedTitle": "Payroll Administrator",
       "roleFamily": "finance-accounting",
-      "industry": "Consulting & Professional Services",
+      "industry": "Engineering & Manufacturing",
       "seniority": "mid",
       "experienceYears": 3,
       "region": null,
@@ -17269,8 +17393,8 @@
         "[image] Netto 1.969,08"
       ],
       "confidence": 0.8,
-      "notes": "Part-time 27.5h/week. 3 years experience: 1.5y tax advisor, 1.5y manufacturing. Manages payroll for 300+ employees and 4 firms. Diploma Personalverrechnung + Arbeitsrecht certification. Rural location. No automatic raises (renegotiated yearly).",
-      "notesDe": "Teilzeit 27,5 Std./Woche. 3 Jahre Erfahrung: 1,5 Jahre Steuerberatung, 1,5 Jahre Produktion. Verantwortet die Lohnverrechnung für über 300 Mitarbeiter und 4 Firmen. Diplom Personalverrechnung plus Zertifikat Arbeitsrecht. Ländliche Lage. Keine automatischen Erhöhungen (wird jährlich neu verhandelt).",
+      "notes": "In-house payroll clerk in a plastics-processing plant, 27.5h, 3 years; handles payroll and time tracking for 300+ staff across 4 companies. Clean payslip; no automatic raises, pay renegotiated yearly.",
+      "notesDe": "Inhouse-Lohnverrechnerin in einem kunststoffverarbeitenden Betrieb, 27,5 Std., 3 Jahre; betreut Lohnverrechnung und Zeiterfassung für über 300 Beschäftigte in 4 Firmen. Sauberer Lohnzettel; keine automatischen Erhöhungen, Gehalt wird jährlich neu verhandelt.",
       "collectiveAgreementGroup": null
     },
     {
@@ -17315,6 +17439,48 @@
       "collectiveAgreementGroup": null
     },
     {
+      "id": "1suek30",
+      "postId": "1suek30",
+      "sourceUrl": "https://www.reddit.com/r/GehaltAT/comments/1suek30/",
+      "postDate": "2026-04-24",
+      "postTitle": "Produktionsleiter Holzverarbeitende Industrie, HTL Ingenieur, 50h Woche, 11 Jahre Berufserfahrung, Grundgehalt ~3800€ netto",
+      "flair": null,
+      "upvotes": 19,
+      "numComments": 3,
+      "jobTitle": "Produktionsleiter Holzverarbeitende Industrie",
+      "standardizedTitle": "Production Manager",
+      "roleFamily": "production-manufacturing-operations",
+      "industry": "Engineering & Manufacturing",
+      "seniority": "lead",
+      "experienceYears": 11,
+      "region": null,
+      "hoursPerWeek": 50,
+      "employmentType": "employee",
+      "salaryKind": "current",
+      "paymentsPerYear": 14,
+      "grossMonthly": 6192.41,
+      "grossAnnual": 86694,
+      "netMonthly": 3800,
+      "hourlyGross": null,
+      "bonusAnnual": null,
+      "allIn": null,
+      "collectiveAgreement": null,
+      "salarySource": "image",
+      "derived": [
+        "paymentsPerYear",
+        "grossAnnual"
+      ],
+      "figuresVerified": true,
+      "evidence": [
+        "[image] GRUNDGEHALT 6.192,41",
+        "Grundgehalt ~3800€ netto"
+      ],
+      "confidence": 0.75,
+      "notes": "Production manager at a window and door maker, 11 years with the firm. Base salary from the payslip; the month adds overtime. The title states about 3800 net for the base salary.",
+      "notesDe": "Produktionsleiter bei einem Fenster- und Türenhersteller, 11 Jahre im Unternehmen. Grundgehalt laut Lohnzettel; im Monat kommen Überstunden dazu. Laut Titel etwa 3.800 € netto für das Grundgehalt.",
+      "collectiveAgreementGroup": null
+    },
+    {
       "id": "1stdm8r",
       "postId": "1stdm8r",
       "sourceUrl": "https://www.reddit.com/r/GehaltAT/comments/1stdm8r/",
@@ -17334,9 +17500,9 @@
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 3671.53,
-      "grossAnnual": 51401,
-      "netMonthly": 2608.14,
+      "grossMonthly": 3021.33,
+      "grossAnnual": 42299,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": false,
@@ -17347,13 +17513,13 @@
       ],
       "figuresVerified": true,
       "evidence": [
-        "[image] Gehalt 3.021,33",
+        "[image] 0001 Gehalt 3.021,33",
         "[image] Summe 3.671,53",
         "[image] Auszahlung Wahrung EUR 2.608,14"
       ],
-      "confidence": 0.8,
-      "notes": "Unclean month: includes night-shift, driving-duty and 100% overtime supplements, holiday pay and other allowances. Base 3021. 12 years of service. The March payslip mixes February and March data.",
-      "notesDe": "Unsauberer Monat: enthält Nachtschicht-, Fahrdienst- und 100-%-Mehrarbeitszuschläge, Urlaubsentgelt und weitere Zulagen. Grundgehalt 3.021 €. 12 Dienstjahre. Der März-Lohnzettel mischt Daten aus Februar und März.",
+      "confidence": 0.75,
+      "notes": "Tram driver with the Vienna city operator, 12th year of service. Base Gehalt only; the payslip adds night, driving-duty and overtime supplements and deducts union, culture-club and pension items before the payout.",
+      "notesDe": "Straßenbahnfahrer bei den Wiener Linien, 12. Dienstjahr. Nur Grundgehalt; der Lohnzettel enthält zusätzlich Nacht-, Fahrdienst- und Überstundenzuschläge und zieht Gewerkschafts-, Kulturvereins- und Pensionsposten vor der Auszahlung ab.",
       "collectiveAgreementGroup": null
     },
     {
@@ -17372,7 +17538,7 @@
       "seniority": "mid",
       "experienceYears": 4,
       "region": "Vienna",
-      "hoursPerWeek": 22,
+      "hoursPerWeek": null,
       "employmentType": "civil_servant",
       "salaryKind": "current",
       "paymentsPerYear": 14,
@@ -17393,8 +17559,8 @@
         "[image] Frühaufsicht 45,06"
       ],
       "confidence": 0.6,
-      "notes": "Special needs teacher (VSK = Volksschule Klasse). Stufe 01, 4 years experience, 22 teaching hours. Very low pay for academic background. Noting: payslip shows discrepancy (10% reduction on base), possibly traineeship or permanent contract issue. Net figure not fully visible in transcript.",
-      "notesDe": "Sonderschullehrerin (VSK = Volksschulklasse), Stufe 01, 4 Jahre Erfahrung, 22 Unterrichtsstunden. Sehr niedrige Bezahlung für den akademischen Hintergrund. Anmerkung: Lohnzettel zeigt eine Abweichung (10% Abzug auf die Basis), möglicherweise ein Problem mit dem Ausbildungsdienstverhältnis oder dem unbefristeten Vertrag. Netto-Wert im Transkript nicht vollständig sichtbar.",
+      "notes": "Primary-school special-needs teacher, full-time, 4 years, salary step 1. Base Grundbezug only; the payslip adds a morning-supervision fee, so the printed net is not a regular month.",
+      "notesDe": "Sonderschullehrerin an einer Volksschule, Vollzeit, 4 Jahre, Gehaltsstufe 1. Nur Grundbezug; der Lohnzettel enthält zusätzlich eine Vergütung für die Frühaufsicht, daher ist das gedruckte Netto kein normaler Monat.",
       "collectiveAgreementGroup": "Lehrkräfte"
     },
     {
@@ -17412,30 +17578,32 @@
       "industry": "Public Sector",
       "seniority": "mid",
       "experienceYears": null,
-      "region": "Vienna",
+      "region": null,
       "hoursPerWeek": null,
       "employmentType": "civil_servant",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 2646.7,
-      "grossAnnual": 37054,
+      "grossMonthly": 2572.6,
+      "grossAnnual": 36016,
       "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
-      "allIn": false,
+      "allIn": null,
       "collectiveAgreement": "Öffentlicher Dienst",
       "salarySource": "image",
       "derived": [
+        "paymentsPerYear",
         "grossAnnual"
       ],
       "figuresVerified": true,
       "evidence": [
-        "[image] Grundbezug 2.572,60",
-        "[image] Summe Gehalt u. Wahr.zul. 2.572,60"
+        "[image] Grundbezug 02/2026 2.572,60",
+        "[image] KIOP Ber.pram. 600,13",
+        "[image] Uberstunden 50% 481,32"
       ],
-      "confidence": 0.6,
-      "notes": "Unclean month: 30h overtime + KIOP premium 600.13 (overseas deployment readiness). Base 2572.60, Truppendienst-Zulage 74.10, Pendler 143.24, KPE Pramie 600.13, OT 50% 21h + 9h. Unteroffizier, KPE (Kader-Praesenz-Einheit). Completed UNIFIL deployment Lebanon earning 7000€ extra month. Net not in tran",
-      "notesDe": "Unsauberer Monat: 30 Std. Überstunden plus KIOP-Prämie 600,13 € (Auslandseinsatzbereitschaft). Basis 2.572,60 €, Truppendienstzulage 74,10 €, Pendlerpauschale 143,24 €, KPE-Prämie 600,13 €, Überstunden 50% für 21 Std. Plus 9 Std. Unteroffizier, KPE (Kaderpräsenzeinheit). Absolvierte einen UNIFIL-Einsatz im Libanon mit 7.000 € Zusatzverdienst in diesem Monat. Netto nicht",
+      "confidence": 0.75,
+      "notes": "Non-commissioned officer in the armed forces, no hours or region stated. Base Grundbezug only; the payslip adds a troop-duty allowance, commuter and expense reimbursements, a deployment-readiness premium and 30 overtime hours.",
+      "notesDe": "Unteroffizier beim Bundesheer, keine Angaben zu Stunden oder Region. Nur Grundbezug; der Lohnzettel enthält zusätzlich eine Truppendienstzulage, Fahrtkosten- und Aufwandsersätze, eine Bereitschaftsprämie und 30 Überstunden.",
       "collectiveAgreementGroup": "Bundesheer"
     },
     {
@@ -17467,6 +17635,7 @@
       "collectiveAgreement": "Ordensspitäler",
       "salarySource": "post",
       "derived": [
+        "paymentsPerYear",
         "grossAnnual"
       ],
       "figuresVerified": true,
@@ -17475,8 +17644,8 @@
         "€2450 netto"
       ],
       "confidence": 0.75,
-      "notes": "Building services electrician at hospital. 7 years experience. Stufe 04 (step 4). Specific KV between religious order and union (likely not standard). Payslip shows 3521.50 / 2469.64 (minor rounding difference). Using body figures as stated by OP.",
-      "notesDe": "Elektriker für Gebäudetechnik in einem Krankenhaus. 7 Jahre Erfahrung. Stufe 04. Spezieller KV zwischen Ordensträger und Gewerkschaft (vermutlich nicht standardisiert). Lohnzettel zeigt 3.521,50 € / 2.469,64 € (kleine Rundungsdifferenz). Es werden die vom Verfasser im Beitrag genannten Zahlen verwendet.",
+      "notes": "Building-services electrician at a hospital, 40h, 7 years, step 4 of a collective agreement between the order and the union. Figures as stated in the body; the payslip total is slightly higher.",
+      "notesDe": "Haustechnik-Elektriker in einem Spital, 40 Std., 7 Jahre, Stufe 4 eines Kollektivvertrags zwischen dem Orden und der Gewerkschaft. Zahlen wie im Post angegeben; die Summe am Lohnzettel ist etwas höher.",
       "collectiveAgreementGroup": "Stufe 4"
     },
     {
@@ -17503,7 +17672,7 @@
       "grossAnnual": 81360,
       "netMonthly": null,
       "hourlyGross": null,
-      "bonusAnnual": 560,
+      "bonusAnnual": null,
       "allIn": true,
       "collectiveAgreement": null,
       "salarySource": "image",
@@ -17515,8 +17684,8 @@
         "[image] Sunnme Gezige 6780.00"
       ],
       "confidence": 0.5,
-      "notes": "All-in contract. HTL Hochbau. Salary 6780 base, plus ~560/month travel expense (Germany project Mon-Thu). Started Oct 2025. Works 40h now (was 45-50h initially). Supervision construction (Bauleitung = project management). Payslip minimal detail (abzüge 0.00 unusual - may indicate deduction format is",
-      "notesDe": "All-In-Vertrag. HTL Hochbau. Gehalt 6.780 € Basis, plus ca. 560 €/Monat Reisekosten (Projekt in Deutschland, Montag bis Donnerstag). Beginn Oktober 2025. Arbeitet jetzt 40 Std. (anfangs 45–50 Std.). Bauleitung. Lohnzettel mit minimalen Details (Abzüge 0,00 € ungewöhnlich – könnte auf eine Abzugsform hindeuten",
+      "notes": "Site supervision and construction management (ÖBA/ÖÜ) for a building contractor, 10 years, HTL building construction; all-in contract where all extra hours are covered by the salary. Payslip shows only the total.",
+      "notesDe": "Örtliche Bauaufsicht und Bauleitung (ÖBA/ÖÜ) für ein Bauunternehmen, 10 Jahre, HTL Hochbau; All-In-Vertrag, alle Mehrstunden sind mit dem Gehalt abgegolten. Der Lohnzettel zeigt nur die Summe.",
       "collectiveAgreementGroup": null
     },
     {
@@ -17541,7 +17710,7 @@
       "paymentsPerYear": 14,
       "grossMonthly": 5303.58,
       "grossAnnual": 74250,
-      "netMonthly": 3587.97,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": false,
@@ -17552,11 +17721,12 @@
       ],
       "figuresVerified": true,
       "evidence": [
-        "[image] Summe der Entgeltbestandteile 5.303,58"
+        "[image] Grundbezug lt. Tarif 5.141,30",
+        "[image] 04/2026 Summe der Entgeltbestandteile 5.303,58"
       ],
-      "confidence": 0.7,
-      "notes": "Unclean month: Strahlengefährdungszulage (radiation hazard) 142.28, Sondergeb allowances 343.72. Last month of year 1 training (will get 100€ more in year 2). Minimal duties this month (1x 24h only), usually 6/month. Interventional radiology/nuclear medicine specialty (good Sondergeb fees). No night",
-      "notesDe": "Unsauberer Monat: Strahlengefährdungszulage 142,28 €, Sondergebühren 343,72 €. Letzter Monat des 1. Ausbildungsjahres (im 2. Jahr gibt es 100 € mehr). Diesen Monat nur minimale Dienste (nur 1x 24 Std.), normalerweise 6/Monat. Fachbereich interventionelle Radiologie/Nuklearmedizin (gute Sondergebühren). Keine Nacht",
+      "confidence": 0.8,
+      "notes": "Physician in specialist training, Salzburg, 40h, last month of the first training year. The April subtotal is the tariff base plus a fixed radiation-hazard allowance and a job ticket; March duty fees and overtime are listed apart.",
+      "notesDe": "Arzt in Facharztausbildung, Salzburg, 40 Std., letzter Monat des ersten Ausbildungsjahres. Die April-Zwischensumme ist das Tarifgehalt plus fixe Strahlengefahrenzulage und Jobticket; Journaldienstgebühren und Überstunden für März sind getrennt aufgeführt.",
       "collectiveAgreementGroup": null
     },
     {
@@ -17574,13 +17744,13 @@
       "industry": "Energy & Utilities",
       "seniority": "senior",
       "experienceYears": 8,
-      "region": "Vienna",
-      "hoursPerWeek": null,
+      "region": null,
+      "hoursPerWeek": 37.5,
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 5589.66,
-      "grossAnnual": 78255,
+      "grossMonthly": 4414.67,
+      "grossAnnual": 61805,
       "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
@@ -17588,6 +17758,7 @@
       "collectiveAgreement": null,
       "salarySource": "image",
       "derived": [
+        "paymentsPerYear",
         "grossAnnual"
       ],
       "figuresVerified": true,
@@ -17595,9 +17766,9 @@
         "[image] Gehalt 4.414,67",
         "[image] Summe 5.589,66"
       ],
-      "confidence": 0.55,
-      "notes": "Unclean month: December payslip (year-end). Multiple allowances: RB-Dienst, Außendienst, various OT rates (150%/200%), SEG, Pendler 6€/km. Base 4414.67, heavy OT. Elektro-Anlagen Betriebstechniker + Schlosser double apprentice. 7 days standby mandatory + field OT. 146 total hours that month (2 days ",
-      "notesDe": "Unsauberer Monat: Dezember-Lohnzettel (Jahresende). Mehrere Zulagen: Rufbereitschaftsdienst, Außendienst, verschiedene Überstundensätze (150%/200%), SEG, Pendlerpauschale 6 €/km. Basis 4.414,67 €, viele Überstunden. Doppellehre Elektroanlagen-Betriebstechniker plus Schlosser. 7 Tage verpflichtende Rufbereitschaft plus Außendienst-Überstunden. Insgesamt 146 Stunden in diesem Monat",
+      "confidence": 0.75,
+      "notes": "Service technician at an energy utility, at least 37.5h, 8 years, electrical and fitting double apprenticeship. Base Gehalt only; the payslip adds standby and field-service allowances, SEG shares and 150-200% overtime; the payout follows canteen and works-council deductions.",
+      "notesDe": "Servicetechniker bei einem Energieversorger, mindestens 37,5 Std., 8 Jahre, Doppellehre Elektro und Installation. Nur Grundgehalt; der Lohnzettel enthält zusätzlich Bereitschafts- und Außendienstzulagen, SEG-Anteile und Überstunden zu 150–200 %; die Auszahlung folgt nach Kantinen- und Betriebsratsabzügen.",
       "collectiveAgreementGroup": null
     },
     {
@@ -17680,6 +17851,49 @@
       "collectiveAgreementGroup": null
     },
     {
+      "id": "1spvcef",
+      "postId": "1spvcef",
+      "sourceUrl": "https://www.reddit.com/r/GehaltAT/comments/1spvcef/",
+      "postDate": "2026-04-19",
+      "postTitle": "Senior Account Manager/ Amerikanischer Tech. Konzern/ min. 40 Stunden / 10 Jahre Berufserfahrung",
+      "flair": null,
+      "upvotes": 143,
+      "numComments": 146,
+      "jobTitle": "Senior Account Manager",
+      "standardizedTitle": "Sales Manager",
+      "roleFamily": "b2b-sales-account-management",
+      "industry": "IT & Software",
+      "seniority": "senior",
+      "experienceYears": 10,
+      "region": null,
+      "hoursPerWeek": 40,
+      "employmentType": "employee",
+      "salaryKind": "current",
+      "paymentsPerYear": 14,
+      "grossMonthly": 6770.2,
+      "grossAnnual": 94783,
+      "netMonthly": null,
+      "hourlyGross": null,
+      "bonusAnnual": null,
+      "allIn": false,
+      "collectiveAgreement": null,
+      "salarySource": "image",
+      "derived": [
+        "paymentsPerYear",
+        "grossAnnual"
+      ],
+      "figuresVerified": true,
+      "evidence": [
+        "[image] Gehalt 6.770,20",
+        "[image] Sales Incentive Plan 99.116,38",
+        "[image] Netto 55.274,45"
+      ],
+      "confidence": 0.75,
+      "notes": "Senior account manager for a US tech vendor, 40h, 10 years, responsible for Europe with weekly travel. Base Gehalt only: this payslip carries a large sales-incentive bonus payout and a company-car benefit, so the printed net is not a regular month.",
+      "notesDe": "Senior Account Manager für einen US-Technologieanbieter, 40 Std., 10 Jahre, zuständig für Europa mit wöchentlichen Reisen. Nur Grundgehalt: dieser Lohnzettel enthält eine große Sales-Incentive-Bonusauszahlung und einen Firmenwagen-Sachbezug, daher ist das gedruckte Netto kein normaler Monat.",
+      "collectiveAgreementGroup": null
+    },
+    {
       "id": "1spz1cg",
       "postId": "1spz1cg",
       "sourceUrl": "https://www.reddit.com/r/GehaltAT/comments/1spz1cg/",
@@ -17698,16 +17912,17 @@
       "hoursPerWeek": null,
       "employmentType": "employee",
       "salaryKind": "current",
-      "paymentsPerYear": 12,
-      "grossMonthly": 4858.5,
-      "grossAnnual": 58302,
-      "netMonthly": 3153.15,
+      "paymentsPerYear": 14,
+      "grossMonthly": 4150,
+      "grossAnnual": 58100,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": false,
       "collectiveAgreement": "IT-KV",
       "salarySource": "image",
       "derived": [
+        "paymentsPerYear",
         "grossAnnual"
       ],
       "figuresVerified": true,
@@ -17717,9 +17932,9 @@
         "[image] Brutto 4.858,50",
         "[image] Netto 3.153,15"
       ],
-      "confidence": 0.7,
-      "notes": "Unclean month: includes standby duty (Rufbereitschaft) 656.25 every 2 months. KMU 55 people, IT services. HTL + IT-Techniker apprenticeship + 9y experience (3y apprenticeship included). Only promised Senior title not yet delivered. Studying FH M365/Azure/Terraform/Docker/Kubernetes self-taught.",
-      "notesDe": "Unsauberer Monat: enthält Rufbereitschaft 656,25 € alle 2 Monate. KMU mit 55 Mitarbeitern, IT-Dienstleistungen. HTL plus IT-Techniker-Lehre plus 9 Jahre Erfahrung (davon 3 Jahre Lehre). Senior-Titel nur versprochen, noch nicht umgesetzt. FH-Studium, M365/Azure/Terraform/Docker/Kubernetes autodidaktisch angeeignet.",
+      "confidence": 0.75,
+      "notes": "M365 and security system engineer at a 55-person IT service provider, 9 years including the apprenticeship. Fixgehalt only; standby duty is paid every second month and the payslip also has a back payment, so the printed net is not a regular month.",
+      "notesDe": "System Engineer für M365 und Security bei einem IT-Dienstleister mit 55 Mitarbeitenden, 9 Jahre inkl. Lehre. Nur Fixgehalt; Rufbereitschaft wird jeden zweiten Monat bezahlt und der Lohnzettel enthält auch eine Nachzahlung, daher ist das gedruckte Netto kein normaler Monat.",
       "collectiveAgreementGroup": "ST1"
     },
     {
@@ -17865,16 +18080,17 @@
       "hoursPerWeek": 12,
       "employmentType": "employee",
       "salaryKind": "current",
-      "paymentsPerYear": 12,
-      "grossMonthly": 1216.5,
-      "grossAnnual": 14598,
-      "netMonthly": 1000.32,
+      "paymentsPerYear": 14,
+      "grossMonthly": 927.27,
+      "grossAnnual": 12982,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": false,
       "collectiveAgreement": "Handel",
       "salarySource": "image",
       "derived": [
+        "paymentsPerYear",
         "grossAnnual"
       ],
       "figuresVerified": true,
@@ -17882,9 +18098,9 @@
         "[image] Gehalt 927,27",
         "[image] Brutto 1.216,50"
       ],
-      "confidence": 0.7,
-      "notes": "Part-time, 12h/week, 9 years at the firm. Unclean month: includes overtime and extra-hours supplements and substitution hours; many tax-free allowances. Base 927.27.",
-      "notesDe": "Teilzeit, 12 Std./Woche, 9 Jahre im Betrieb. Unsauberer Monat: enthält Mehr- und Überstundenzuschläge sowie Vertretungsstunden; viele steuerfreie Zulagen. Grundgehalt 927,27 €.",
+      "confidence": 0.75,
+      "notes": "Retail sales assistant, 12h a week, almost 9 years with the firm. Base Gehalt only; the payslip adds overtime, 50% and 70% extra-hour supplements and substitution hours.",
+      "notesDe": "Verkäuferin im Einzelhandel, 12 Std. pro Woche, fast 9 Jahre im Unternehmen. Nur Grundgehalt; der Lohnzettel enthält zusätzlich Überstunden, Mehrstundenzuschläge von 50 % und 70 % sowie Vertretungsstunden.",
       "collectiveAgreementGroup": null
     },
     {
@@ -17907,9 +18123,9 @@
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 1482.72,
-      "grossAnnual": 20758,
-      "netMonthly": 1447.58,
+      "grossMonthly": 1122.4,
+      "grossAnnual": 15714,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": false,
@@ -17924,9 +18140,9 @@
         "[image] Brutto 1,482,,72",
         "[image] Auszahlung Netto EUR 1-447,58"
       ],
-      "confidence": 0.55,
-      "notes": "Unclean month (September payslip): includes Sunday duty, night-duty supplement (§ 68/1), on-call standby, hazard allowance and back-pay items. The post states 30k gross a year with about 100 overtime hours. Round-the-clock shift work with standby duties.",
-      "notesDe": "Unsauberer Monat (Lohnzettel September): enthält Sonntagsdienst, Nachtdienstzuschlag (§ 68 Abs. 1), Rufbereitschaft, Gefahrenzulage und Aufrollungen. Laut Beitrag 30.000 € brutto im Jahr bei rund 100 Überstunden. Schichtdienst rund um die Uhr mit Bereitschaften.",
+      "confidence": 0.6,
+      "notes": "Emergency-department secretary in a hospital, 16h, 3 years, apprenticeship without Matura. Base salary only; the payslip adds Sunday duty, night supplement, standby, a hazard allowance and a back payment, with canteen deductions before the payout. About 30k gross a year incl. ~100 overtime hours.",
+      "notesDe": "Sekretariat in der Notaufnahme eines Spitals, 16 Std., 3 Jahre, Lehre ohne Matura. Nur Grundgehalt; der Lohnzettel enthält zusätzlich Sonntagsdienst, Nachtzuschlag, Bereitschaft, eine Gefahrenzulage und eine Nachzahlung, mit Kantinenabzügen vor der Auszahlung. Rund 30.000 € brutto im Jahr inkl. ca. 100 Überstunden.",
       "collectiveAgreementGroup": "Spital"
     },
     {
@@ -17987,9 +18203,9 @@
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 1591.34,
-      "grossAnnual": 22279,
-      "netMonthly": 1346.58,
+      "grossMonthly": 1546.34,
+      "grossAnnual": 21649,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": false,
@@ -18005,9 +18221,51 @@
         "[image] Provision 45,00",
         "[image] Auszahlung 1.346,58"
       ],
-      "confidence": 0.85,
-      "notes": "Callcenter work, part-time, started January 2026. Below Austria poverty line per commenter but legal per KV.",
-      "notesDe": "Callcenter-Tätigkeit, Teilzeit, Beginn Jänner 2026. Laut einem Kommentator unter der österreichischen Armutsgrenze, aber gemäß KV legal.",
+      "confidence": 0.75,
+      "notes": "Service-centre call agent, part-time 30h, first months in the firm after Matura, paid by collective agreement with time off instead of overtime pay. Base salary only; the payslip adds a commission.",
+      "notesDe": "Call-Agent in einem Servicecenter, Teilzeit 30 Std., erste Monate im Unternehmen nach der Matura, Bezahlung nach KV mit Zeitausgleich statt Überstundenbezahlung. Nur Grundgehalt; der Lohnzettel enthält zusätzlich eine Provision.",
+      "collectiveAgreementGroup": null
+    },
+    {
+      "id": "1smab52",
+      "postId": "1smab52",
+      "sourceUrl": "https://www.reddit.com/r/GehaltAT/comments/1smab52/",
+      "postDate": "2026-04-15",
+      "postTitle": "Reiseverkäufer / 38,5 Std. / 5 bzw. 6 Tage pro Woche",
+      "flair": null,
+      "upvotes": 10,
+      "numComments": 6,
+      "jobTitle": "Reiseverkäufer",
+      "standardizedTitle": "Travel Agent",
+      "roleFamily": "retail-shop-staff",
+      "industry": "Hospitality & Tourism",
+      "seniority": "junior",
+      "experienceYears": null,
+      "region": null,
+      "hoursPerWeek": 38.5,
+      "employmentType": "employee",
+      "salaryKind": "current",
+      "paymentsPerYear": 14,
+      "grossMonthly": 2225,
+      "grossAnnual": 31150,
+      "netMonthly": null,
+      "hourlyGross": null,
+      "bonusAnnual": null,
+      "allIn": null,
+      "collectiveAgreement": "Reisebüros",
+      "salarySource": "image",
+      "derived": [
+        "paymentsPerYear",
+        "grossAnnual"
+      ],
+      "figuresVerified": true,
+      "evidence": [
+        "[image] Gehatt 2,225.00",
+        "[image] Provision 68.80"
+      ],
+      "confidence": 0.7,
+      "notes": "Travel agency sales, 38.5h over 5 or 6 days, paid under the travel-agency collective agreement. Base salary only; the payslip adds a commission and the net line is unreadable.",
+      "notesDe": "Verkauf im Reisebüro, 38,5 Std. an 5 oder 6 Tagen, Bezahlung nach dem Reisebüro-KV. Nur Grundgehalt; der Lohnzettel enthält zusätzlich eine Provision und die Netto-Zeile ist unleserlich.",
       "collectiveAgreementGroup": null
     },
     {
@@ -18032,7 +18290,7 @@
       "paymentsPerYear": 14,
       "grossMonthly": 4044.22,
       "grossAnnual": 56619,
-      "netMonthly": 2687.51,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": false,
@@ -18047,9 +18305,52 @@
         "[image] Monatsgehalt 4.044,22",
         "[image] Auszahlung 2.687,51"
       ],
-      "confidence": 0.85,
-      "notes": "No special items on payslip. Region from comment (Schärding, OÖ).",
-      "notesDe": "Keine besonderen Posten am Lohnzettel. Region laut Kommentar (Schärding, OÖ).",
+      "confidence": 0.75,
+      "notes": "Project manager in mechanical engineering, 38.5h, 8 years after HTL and six years as a service technician; works in Schärding, Upper Austria. Payslip shows the monthly salary only, but the payout follows fuel-card and canteen deductions, so it is not a net salary.",
+      "notesDe": "Projektmanager im Maschinenbau, 38,5 Std., 8 Jahre nach der HTL und sechs Jahren als Servicetechniker; arbeitet in Schärding, Oberösterreich. Der Lohnzettel zeigt nur das Monatsgehalt, die Auszahlung folgt aber nach Tankkarten- und Kantinenabzügen, daher kein Nettogehalt.",
+      "collectiveAgreementGroup": null
+    },
+    {
+      "id": "1smhdkl",
+      "postId": "1smhdkl",
+      "sourceUrl": "https://www.reddit.com/r/GehaltAT/comments/1smhdkl/",
+      "postDate": "2026-04-15",
+      "postTitle": "Bau / Vorarbeiter/ 38,5 Std / 15 Jahre Berufserfahrung",
+      "flair": null,
+      "upvotes": 26,
+      "numComments": 24,
+      "jobTitle": "Vorarbeiter Bau",
+      "standardizedTitle": "Construction Foreman",
+      "roleFamily": "construction-site-management",
+      "industry": "Construction & Trades",
+      "seniority": "lead",
+      "experienceYears": 15,
+      "region": null,
+      "hoursPerWeek": 38.5,
+      "employmentType": "employee",
+      "salaryKind": "current",
+      "paymentsPerYear": 14,
+      "grossMonthly": 3534,
+      "grossAnnual": 49476,
+      "netMonthly": null,
+      "hourlyGross": 21.2,
+      "bonusAnnual": null,
+      "allIn": null,
+      "collectiveAgreement": null,
+      "salarySource": "image",
+      "derived": [
+        "paymentsPerYear",
+        "grossMonthly",
+        "grossAnnual"
+      ],
+      "figuresVerified": false,
+      "evidence": [
+        "[image] KV-LOHN 155,0 21,20 3.286,00",
+        "Vorarbeiter/ 38,5 Std / 15 Jahre Berufserfahrung"
+      ],
+      "confidence": 0.7,
+      "notes": "Construction foreman, 38.5h, 15 years. Paid by the hour (KV-Lohn 21.20); the month also has driving time, hardship and dirt allowances, per diems and bad-weather pay.",
+      "notesDe": "Polier, 38,5 Std., 15 Jahre. Bezahlung pro Stunde (KV-Lohn 21,20 €); im Monat zusätzlich Fahrzeit, Erschwernis- und Schmutzzulagen, Taggeld und Schlechtwetterentschädigung.",
       "collectiveAgreementGroup": null
     },
     {
@@ -18095,6 +18396,90 @@
       "collectiveAgreementGroup": null
     },
     {
+      "id": "1smiixl",
+      "postId": "1smiixl",
+      "sourceUrl": "https://www.reddit.com/r/GehaltAT/comments/1smiixl/",
+      "postDate": "2026-04-15",
+      "postTitle": "Oberstufenlehrerkraft / 35 h im Schnitt (Beschäftigungsgrad 88%) / 10 Jahre Erfahrung",
+      "flair": null,
+      "upvotes": 73,
+      "numComments": 66,
+      "jobTitle": "Oberstufenlehrerin",
+      "standardizedTitle": "Teacher",
+      "roleFamily": "teaching-education",
+      "industry": "Education & Research",
+      "seniority": "senior",
+      "experienceYears": 10,
+      "region": null,
+      "hoursPerWeek": 35,
+      "employmentType": "civil_servant",
+      "salaryKind": "current",
+      "paymentsPerYear": 14,
+      "grossMonthly": 3644.7,
+      "grossAnnual": 51026,
+      "netMonthly": null,
+      "hourlyGross": null,
+      "bonusAnnual": null,
+      "allIn": null,
+      "collectiveAgreement": null,
+      "salarySource": "image",
+      "derived": [
+        "paymentsPerYear",
+        "grossAnnual"
+      ],
+      "figuresVerified": true,
+      "evidence": [
+        "[image] Grundbezug 04/2026 3.644,70",
+        "[image] Prifungsentschad. 8,50"
+      ],
+      "confidence": 0.75,
+      "notes": "Upper-secondary teacher at a BHS, 88% employment, 35h in the posts. Base Grundbezug only; the payslip adds a small exam fee, so the printed net is not a regular month.",
+      "notesDe": "Lehrerin an einer BHS (Oberstufe), 88 % Beschäftigungsausmaß, laut Posts 35 Std. Nur Grundbezug; der Lohnzettel enthält zusätzlich eine kleine Prüfungstaxe, daher ist das gedruckte Netto kein normaler Monat.",
+      "collectiveAgreementGroup": null
+    },
+    {
+      "id": "1smk1jc",
+      "postId": "1smk1jc",
+      "sourceUrl": "https://www.reddit.com/r/GehaltAT/comments/1smk1jc/",
+      "postDate": "2026-04-15",
+      "postTitle": "Filialleiter Lebensmittelhandel",
+      "flair": null,
+      "upvotes": 46,
+      "numComments": 32,
+      "jobTitle": "Filialleiter Lebensmittelhandel",
+      "standardizedTitle": "Store Manager",
+      "roleFamily": "retail-shop-staff",
+      "industry": "Retail & Sales",
+      "seniority": "lead",
+      "experienceYears": null,
+      "region": null,
+      "hoursPerWeek": 45,
+      "employmentType": "employee",
+      "salaryKind": "current",
+      "paymentsPerYear": 14,
+      "grossMonthly": 5049.33,
+      "grossAnnual": 70691,
+      "netMonthly": 3500,
+      "hourlyGross": null,
+      "bonusAnnual": null,
+      "allIn": null,
+      "collectiveAgreement": null,
+      "salarySource": "image",
+      "derived": [
+        "paymentsPerYear",
+        "grossAnnual"
+      ],
+      "figuresVerified": false,
+      "evidence": [
+        "[image] Gehalt incl. Mehr/Üst.P. 5.049,33",
+        "~ 3500 netto"
+      ],
+      "confidence": 0.7,
+      "notes": "Branch manager of a large grocery store, 45h. Base salary includes an overtime flat rate; the month adds overtime credits and supplements. Net as the poster states it for a regular month.",
+      "notesDe": "Filialleiter eines großen Lebensmittelgeschäfts, 45 Std. Das Grundgehalt enthält eine Überstundenpauschale; im Monat kommen Zeitgutschriften und Zuschläge dazu. Netto wie vom Poster für einen normalen Monat angegeben.",
+      "collectiveAgreementGroup": null
+    },
+    {
       "id": "1sl5gih",
       "postId": "1sl5gih",
       "sourceUrl": "https://www.reddit.com/r/GehaltAT/comments/1sl5gih/",
@@ -18114,9 +18499,9 @@
       "employmentType": "civil_servant",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 3979.84,
-      "grossAnnual": 55718,
-      "netMonthly": 2776.18,
+      "grossMonthly": 3048.5,
+      "grossAnnual": 42679,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": false,
@@ -18133,9 +18518,9 @@
         "[image] Summe Bruttobezige 3.979,84",
         "[image] Netto 2.776,18"
       ],
-      "confidence": 0.9,
-      "notes": "Has personnel responsibility. Public sector (A2 schema). 13 years service.",
-      "notesDe": "Hat Personalverantwortung. Öffentlicher Dienst (Schema A2). 13 Dienstjahre.",
+      "confidence": 0.75,
+      "notes": "Civil servant in a provincial administration (A2 scheme, salary step 7), 13 years, 40h, with personnel responsibility. Base Grundbezug only; the payslip adds a function allowance, a performance allowance and back-paid telework lump sums.",
+      "notesDe": "Landesbediensteter in der Verwaltung (Schema A2, Gehaltsstufe 7), 13 Jahre, 40 Std., mit Personalverantwortung. Nur Grundbezug; der Lohnzettel enthält zusätzlich eine Funktionszulage, eine Leistungszulage und nachbezahlte Telearbeitspauschalen.",
       "collectiveAgreementGroup": null
     },
     {
@@ -18152,7 +18537,7 @@
       "roleFamily": "social-work-pedagogy",
       "industry": "Healthcare & Social",
       "seniority": "junior",
-      "experienceYears": 0.08,
+      "experienceYears": null,
       "region": null,
       "hoursPerWeek": 40,
       "employmentType": "civil_servant",
@@ -18160,7 +18545,7 @@
       "paymentsPerYear": 14,
       "grossMonthly": 4208,
       "grossAnnual": 58912,
-      "netMonthly": 2838.5,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": false,
@@ -18175,9 +18560,93 @@
         "von 4.073€ auf 4.208€ brutto",
         "[image] Auszahlungsbetrag: 2.838,50"
       ],
+      "confidence": 0.7,
+      "notes": "Social worker employed by a province, 40h, less than a year in the job, flexitime. Gross as stated in the post; the payslip payout follows union, housing-support and insurance deductions, so it is not a net salary.",
+      "notesDe": "Sozialarbeiterin im Landesdienst, 40 Std., weniger als ein Jahr im Job, Gleitzeit. Brutto wie im Post angegeben; die Auszahlung am Lohnzettel folgt nach Gewerkschafts-, Wohnbauförderungs- und Versicherungsabzügen, daher kein Nettogehalt.",
+      "collectiveAgreementGroup": null
+    },
+    {
+      "id": "1sk76ck",
+      "postId": "1sk76ck",
+      "sourceUrl": "https://www.reddit.com/r/GehaltAT/comments/1sk76ck/",
+      "postDate": "2026-04-13",
+      "postTitle": "31 J./ Teamleiter in der Produktion / 38.5 h / 8 Jahre im Betrieb",
+      "flair": null,
+      "upvotes": 8,
+      "numComments": 8,
+      "jobTitle": "Teamleiter Produktion",
+      "standardizedTitle": "Production Manager",
+      "roleFamily": "production-manufacturing-operations",
+      "industry": "Engineering & Manufacturing",
+      "seniority": "lead",
+      "experienceYears": 8,
+      "region": null,
+      "hoursPerWeek": 38.5,
+      "employmentType": "employee",
+      "salaryKind": "current",
+      "paymentsPerYear": 14,
+      "grossMonthly": 3884.56,
+      "grossAnnual": 54384,
+      "netMonthly": 2668.04,
+      "hourlyGross": null,
+      "bonusAnnual": null,
+      "allIn": null,
+      "collectiveAgreement": null,
+      "salarySource": "image",
+      "derived": [
+        "paymentsPerYear",
+        "grossAnnual"
+      ],
+      "figuresVerified": false,
+      "evidence": [
+        "[image] Gesamtbrutto 3.884,56",
+        "[image] Überweisung 2.668,04"
+      ],
       "confidence": 0.8,
-      "notes": "Social work degree, <1 year working. Land employment (public sector). Gross from post text.",
-      "notesDe": "Studium der Sozialen Arbeit, unter 1 Jahr berufstätig. Anstellung beim Land (öffentlicher Dienst). Brutto aus dem Beitragstext.",
+      "notes": "Production team leader, 38.5h, 8 years in the company. Gross includes a fixed 5% foreman allowance; payout follows only social insurance and tax.",
+      "notesDe": "Teamleiter in der Produktion, 38,5 Std., 8 Jahre im Unternehmen. Das Brutto enthält eine fixe Vorarbeiterzulage von 5 %; die Auszahlung folgt nur nach Sozialversicherung und Steuer.",
+      "collectiveAgreementGroup": null
+    },
+    {
+      "id": "1skh1xa",
+      "postId": "1skh1xa",
+      "sourceUrl": "https://www.reddit.com/r/GehaltAT/comments/1skh1xa/",
+      "postDate": "2026-04-13",
+      "postTitle": "Einzelhandel Elektro 35 Std",
+      "flair": null,
+      "upvotes": 37,
+      "numComments": 9,
+      "jobTitle": "Einzelhandel Elektro",
+      "standardizedTitle": "Retail Sales",
+      "roleFamily": "retail-shop-staff",
+      "industry": "Retail & Sales",
+      "seniority": "senior",
+      "experienceYears": 6,
+      "region": null,
+      "hoursPerWeek": 35,
+      "employmentType": "employee",
+      "salaryKind": "current",
+      "paymentsPerYear": 14,
+      "grossMonthly": 2490.16,
+      "grossAnnual": 34862,
+      "netMonthly": 1893.88,
+      "hourlyGross": null,
+      "bonusAnnual": null,
+      "allIn": null,
+      "collectiveAgreement": null,
+      "salarySource": "image",
+      "derived": [
+        "paymentsPerYear",
+        "grossAnnual"
+      ],
+      "figuresVerified": false,
+      "evidence": [
+        "[image] Bruttosumme 2.490,16",
+        "[image] Auszahlungsbetrag 1.893,88"
+      ],
+      "confidence": 0.8,
+      "notes": "Electrical goods retail, 35h, 6 years with the company, paid above the collective agreement. Clean month; payout follows only social insurance and tax.",
+      "notesDe": "Elektrohandel, 35 Std., 6 Jahre im Unternehmen, Bezahlung über KV. Sauberer Monat; die Auszahlung folgt nur nach Sozialversicherung und Steuer.",
       "collectiveAgreementGroup": null
     },
     {
@@ -18635,6 +19104,48 @@
       "collectiveAgreementGroup": null
     },
     {
+      "id": "1sgihlp",
+      "postId": "1sgihlp",
+      "sourceUrl": "https://www.reddit.com/r/GehaltAT/comments/1sgihlp/",
+      "postDate": "2026-04-09",
+      "postTitle": "Bautechniker 38,5h + 15h ÜP",
+      "flair": null,
+      "upvotes": 8,
+      "numComments": 5,
+      "jobTitle": "Bautechniker",
+      "standardizedTitle": "Civil Engineering Technician",
+      "roleFamily": "technical-design-drafting",
+      "industry": "Construction & Trades",
+      "seniority": "junior",
+      "experienceYears": null,
+      "region": null,
+      "hoursPerWeek": 38.5,
+      "employmentType": "employee",
+      "salaryKind": "current",
+      "paymentsPerYear": 14,
+      "grossMonthly": 3482,
+      "grossAnnual": 48748,
+      "netMonthly": null,
+      "hourlyGross": null,
+      "bonusAnnual": null,
+      "allIn": null,
+      "collectiveAgreement": null,
+      "salarySource": "image",
+      "derived": [
+        "paymentsPerYear",
+        "grossAnnual"
+      ],
+      "figuresVerified": true,
+      "evidence": [
+        "[image] Gehalt 3482,00",
+        "[image] Uberstundenpauschale 536,63"
+      ],
+      "confidence": 0.75,
+      "notes": "Construction technician, 38.5h plus a 15h overtime flat rate, with a company car for private use. Base salary only; the payslip adds the overtime flat rate, per-diems and car benefits.",
+      "notesDe": "Bautechniker, 38,5 Std. plus Überstundenpauschale für 15 Std., Firmenwagen auch privat. Nur Grundgehalt; der Lohnzettel enthält zusätzlich die Überstundenpauschale, Diäten und Sachbezüge für das Auto.",
+      "collectiveAgreementGroup": null
+    },
+    {
       "id": "1sgj644",
       "postId": "1sgj644",
       "sourceUrl": "https://www.reddit.com/r/GehaltAT/comments/1sgj644/",
@@ -18654,9 +19165,9 @@
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 2674.45,
-      "grossAnnual": 37442,
-      "netMonthly": 1999.48,
+      "grossMonthly": 2691.45,
+      "grossAnnual": 37680,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": false,
@@ -18668,12 +19179,12 @@
       ],
       "figuresVerified": true,
       "evidence": [
-        "[image] Gesamtbrutto 2674.45",
-        "[image] Uberweisung 1,999,48"
+        "[image] 4203 Gehalt WIMAM 2691,45",
+        "[image] Gesamtbrutto 2674.45"
       ],
-      "confidence": 0.85,
-      "notes": "MA (Master) degree, 30h part-time. Social sciences field. Homeoffice days included. 1st position post-graduation.",
-      "notesDe": "MA-Abschluss (Master), 30 Std. Teilzeit. Sozialwissenschaftlicher Bereich. Homeoffice-Tage inkludiert. Erste Position nach dem Studienabschluss.",
+      "confidence": 0.75,
+      "notes": "Research assistant at a university of applied sciences, 30h, master's degree, social sciences. Base salary only; the payslip deducts a voluntary pension contribution and carries back-paid home-office allowances plus a net back payment.",
+      "notesDe": "Wissenschaftliche Mitarbeiterin an einer Fachhochschule, 30 Std., Masterabschluss, Sozialwissenschaften. Nur Grundgehalt; der Lohnzettel zieht einen freiwilligen Pensionsbeitrag ab und enthält nachbezahlte Homeoffice-Pauschalen sowie eine Netto-Nachzahlung.",
       "collectiveAgreementGroup": null
     },
     {
@@ -18691,7 +19202,7 @@
       "industry": "Education & Research",
       "seniority": "mid",
       "experienceYears": 3,
-      "region": "Vienna",
+      "region": null,
       "hoursPerWeek": 30,
       "employmentType": "employee",
       "salaryKind": "current",
@@ -18705,6 +19216,7 @@
       "collectiveAgreement": null,
       "salarySource": "image",
       "derived": [
+        "paymentsPerYear",
         "grossAnnual"
       ],
       "figuresVerified": true,
@@ -18713,8 +19225,8 @@
         "[image] Page 2 netto 1599,95"
       ],
       "confidence": 0.8,
-      "notes": "30h per week at university. 75% employment. 14x payments including quarterly bonus (SZ). OP clarified: regular month ~1600 net, month shown includes vacation bonus.",
-      "notesDe": "30 Std./Woche an der Universität. 75% Anstellung. 14 Gehälter inklusive Quartalsbonus (Sonderzahlung). Laut Klarstellung des Verfassers: regulärer Monat ca. 1.600 € netto, der gezeigte Monat enthält Urlaubszuschuss.",
+      "notes": "University secretary, 30h at 75% employment, since 2023. Clean regular month; the second payslip in the post shows the quarter with the special payment, which the poster says is not a normal month.",
+      "notesDe": "Universitätssekretärin, 30 Std. bei 75 % Beschäftigung, seit 2023. Sauberer normaler Monat; der zweite Lohnzettel im Post zeigt das Quartal mit der Sonderzahlung, laut Poster kein normaler Monat.",
       "collectiveAgreementGroup": null
     },
     {
@@ -18752,7 +19264,7 @@
       "figuresVerified": true,
       "evidence": [
         "[image] Total gross amount 1.267,66",
-        "[image] Payment Amount 1.072,83"
+        "[image] Statutory Net Pay 1.072,83"
       ],
       "confidence": 0.85,
       "notes": "Part-time during Master studies. Early shift work with night allowance. Will graduate in ~1-1.5 months.",
@@ -18772,8 +19284,8 @@
       "standardizedTitle": "Social Worker",
       "roleFamily": "social-work-pedagogy",
       "industry": "Healthcare & Social",
-      "seniority": "senior",
-      "experienceYears": 7,
+      "seniority": "mid",
+      "experienceYears": null,
       "region": null,
       "hoursPerWeek": 30,
       "employmentType": "employee",
@@ -18815,7 +19327,7 @@
       "roleFamily": "legal-compliance",
       "industry": "Legal",
       "seniority": "junior",
-      "experienceYears": 0.08,
+      "experienceYears": 0,
       "region": null,
       "hoursPerWeek": 40,
       "employmentType": "employee",
@@ -18839,8 +19351,8 @@
         "[image] Auszahlung 2.529,58"
       ],
       "confidence": 0.85,
-      "notes": "1st year trainee outside Vienna. ~45-50h actual. ÄK employer-covered. Better net due to RAK's own pension scheme.",
-      "notesDe": "Turnusarzt im 1. Jahr außerhalb Wiens. Tatsächlich ca. 45–50 Std. ÄK-Beitrag vom Arbeitgeber übernommen. Höheres Netto aufgrund der eigenen Pensionsvorsorge der RAK.",
+      "notes": "Trainee lawyer in the first year outside Vienna, 40h contract and 45-50h in practice; chamber fees are paid by the firm and the bar has its own pension scheme. Clean payslip with only social insurance and tax deducted.",
+      "notesDe": "Rechtsanwaltsanwärter im ersten Jahr außerhalb Wiens, 40 Std. laut Vertrag und 45–50 Std. in der Praxis; die Kammerbeiträge zahlt die Kanzlei und die Anwaltschaft hat ein eigenes Pensionssystem. Sauberer Lohnzettel, nur Sozialversicherung und Steuer abgezogen.",
       "collectiveAgreementGroup": null
     },
     {
@@ -18863,9 +19375,9 @@
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 8171.49,
-      "grossAnnual": 114401,
-      "netMonthly": 4673.97,
+      "grossMonthly": 5221.2,
+      "grossAnnual": 73097,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": null,
@@ -18877,12 +19389,54 @@
       ],
       "figuresVerified": true,
       "evidence": [
-        "[image] Brutto: Vormonat 696,99 | Lfd. 7.474,50 | 8.171,49",
-        "[image] Netto 4.673,97"
+        "[image] 0001 Gehalt 5.221,20",
+        "[image] 2110 Nachtdienstpausch. Arzt 665,60"
       ],
       "confidence": 0.75,
-      "notes": "Orthopädie & Traumatologie. ~47-50h realistic. 3 night shifts/month. Complex payslip with quarterly overtime reconciliation. ÄK fees ~€670. Multiple insurances due to pooled private patient revenues.",
-      "notesDe": "Orthopädie und Traumatologie. Realistisch ca. 47–50 Std. 3 Nachtdienste/Monat. Komplexer Lohnzettel mit quartalsweiser Überstundenabrechnung. ÄK-Beiträge ca. 670 €. Mehrere Versicherungen aufgrund gepoolter Einnahmen von Privatpatienten.",
+      "notes": "Specialist in training for orthopaedics and trauma surgery, Upper Austria, 47-50h with three night shifts a month. Base Gehalt only; the payslip adds night-duty flat rates, hazard and hardship allowances, a training grant and an overtime advance; payout follows chamber and works-council dues.",
+      "notesDe": "Assistenzarzt in Ausbildung für Orthopädie und Traumatologie, Oberösterreich, 47–50 Std. mit drei Nachtdiensten im Monat. Nur Grundgehalt; der Lohnzettel enthält zusätzlich Nachtdienstpauschalen, Gefahren- und Erschwerniszulagen, einen Ausbildungszuschuss und einen Überstundenvorschuss; die Auszahlung folgt nach Kammer- und Betriebsratsabzügen.",
+      "collectiveAgreementGroup": null
+    },
+    {
+      "id": "1sgs0ax",
+      "postId": "1sgs0ax",
+      "sourceUrl": "https://www.reddit.com/r/GehaltAT/comments/1sgs0ax/",
+      "postDate": "2026-04-09",
+      "postTitle": "27J | Vollzeit | Assistenzarzt | W | ca. 55h/Woche",
+      "flair": null,
+      "upvotes": 136,
+      "numComments": 153,
+      "jobTitle": "Assistenzarzt",
+      "standardizedTitle": "Physician Trainee",
+      "roleFamily": "medicine-pharmacy",
+      "industry": "Healthcare & Social",
+      "seniority": "mid",
+      "experienceYears": 3,
+      "region": "Vienna",
+      "hoursPerWeek": 55,
+      "employmentType": "employee",
+      "salaryKind": "current",
+      "paymentsPerYear": 14,
+      "grossMonthly": 3776.1,
+      "grossAnnual": 52865,
+      "netMonthly": null,
+      "hourlyGross": null,
+      "bonusAnnual": null,
+      "allIn": null,
+      "collectiveAgreement": null,
+      "salarySource": "image",
+      "derived": [
+        "paymentsPerYear",
+        "grossAnnual"
+      ],
+      "figuresVerified": true,
+      "evidence": [
+        "[image] Grundvergutung 04/2026 3.776,10",
+        "[image] Arztezulage 776,32"
+      ],
+      "confidence": 0.75,
+      "notes": "Assistant doctor in the third training year at a university hospital, about 55h a week in four 25-hour shifts. Base salary only; the payslip adds duty, night and Sunday supplements, doctor and hospital allowances and a job ticket.",
+      "notesDe": "Assistenzarzt im dritten Ausbildungsjahr an einem Universitätsklinikum, etwa 55 Std. pro Woche in vier 25-Stunden-Diensten. Nur Grundgehalt; der Lohnzettel enthält zusätzlich Dienst-, Nacht- und Sonntagszuschläge, Ärzte- und Spitalszulagen sowie ein Jobticket.",
       "collectiveAgreementGroup": null
     },
     {
@@ -19266,7 +19820,7 @@
       "jobTitle": "Schanktechniker",
       "standardizedTitle": "Bar Equipment Technician",
       "roleFamily": "service-field-technicians",
-      "industry": "Logistics & Transport",
+      "industry": "Construction & Trades",
       "seniority": "mid",
       "experienceYears": null,
       "region": null,
@@ -19274,8 +19828,8 @@
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 4586.99,
-      "grossAnnual": 64218,
+      "grossMonthly": 3777.1,
+      "grossAnnual": 52879,
       "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
@@ -19288,12 +19842,12 @@
       ],
       "figuresVerified": true,
       "evidence": [
-        "[image] Gesamtbrutto 4.561,99",
-        "[image] Uberweisung 3.541,05"
+        "[image] MONATSBEZUG 3.777,10",
+        "[image] BEREITSCH.PAUSCH 295,59"
       ],
       "confidence": 0.7,
-      "notes": "Discontinued electrician apprenticeship. Installs/maintains beverage distribution systems. Unclean month with extensive zulagen (Mehrarb 50%, Überstunden, Taggeld, Ausloese, Bereitschpasch).",
-      "notesDe": "Abgebrochene Elektrikerlehre. Installiert und wartet Getränkeschankanlagen. Unsauberer Monat mit umfangreichen Zulagen (Mehrarbeit 50%, Überstunden, Taggeld, Auslöse, Bereitschaftspauschale).",
+      "notes": "Tap-system technician installing and servicing beverage lines, after an unfinished electrician apprenticeship. Base monthly salary only; the payslip adds an allowance paid 12 times, overtime, an on-call flat rate, per-diems and travel money.",
+      "notesDe": "Schankanlagentechniker für Installation und Service von Getränkeleitungen, nach abgebrochener Elektrikerlehre. Nur Grundgehalt; der Lohnzettel enthält zusätzlich eine 12-mal bezahlte Zulage, Überstunden, eine Rufbereitschaftspauschale, Diäten und Reisegeld.",
       "collectiveAgreementGroup": null
     },
     {
@@ -19316,9 +19870,9 @@
       "employmentType": "employee",
       "salaryKind": "current",
       "paymentsPerYear": 14,
-      "grossMonthly": 4368,
-      "grossAnnual": 61152,
-      "netMonthly": 2899.13,
+      "grossMonthly": 4250,
+      "grossAnnual": 59500,
+      "netMonthly": null,
       "hourlyGross": null,
       "bonusAnnual": null,
       "allIn": true,
@@ -19330,12 +19884,12 @@
       ],
       "figuresVerified": true,
       "evidence": [
-        "[image] Brutto 4.368,00",
-        "[image] Auszahlung 2.899,13"
+        "[image] GEHALT 4.250,00",
+        "[image] Dynamischer Gehaltsanteil 98,00"
       ],
-      "confidence": 0.8,
-      "notes": "All-in contract. 4YOE total. Consulting role with long-term customer placement. Extra €40/h bonus for overtime (poorly taxed). Fitness studio + restaurant voucher + Öffi ticket.",
-      "notesDe": "All-In-Vertrag. Insgesamt 4 Jahre Erfahrung. Consulting-Rolle mit langfristigem Kundeneinsatz. Zusätzlicher Bonus von 40 €/Std. für Überstunden (steuerlich ungünstig). Fitnessstudio plus Restaurantgutschein plus Öffi-Ticket.",
+      "confidence": 0.75,
+      "notes": "Software developer in consulting, 38.5h all-in, placed at a client; overtime is paid at 40 an hour afterwards. Base salary only; the payslip adds a fitness-studio contribution and a variable salary component with back pay for the previous month.",
+      "notesDe": "Softwareentwickler in der Beratung, 38,5 Std. All-In, bei einem Kunden im Einsatz; darüber hinaus werden Überstunden mit 40 € pro Stunde bezahlt. Nur Grundgehalt; der Lohnzettel enthält zusätzlich einen Fitnessstudio-Zuschuss und einen variablen Gehaltsbestandteil mit Nachzahlung für den Vormonat.",
       "collectiveAgreementGroup": null
     },
     {
@@ -19627,6 +20181,47 @@
       "confidence": 0.85,
       "notes": "All-in US Tech scale-up role. Presales/Solutions. 1 year+ at firm. 25% quarterly bonus at full achievement (on top of €12,514 base). Equity options (private company). Extensive travel (2-3 flights/month). Often 45-50h/week reality. No formal education beyond HTL-Matura.",
       "notesDe": "All-In-Rolle bei einem US-Tech-Scale-up. Presales/Solutions. Über 1 Jahr in der Firma. 25% Quartalsbonus bei voller Zielerreichung (zusätzlich zur Basis von 12.514 €). Equity-Optionen (privates Unternehmen). Umfangreiche Reisetätigkeit (2–3 Flüge/Monat). Tatsächlich oft 45–50 Std./Woche. Keine formale Ausbildung über die HTL-Matura hinaus.",
+      "collectiveAgreementGroup": null
+    },
+    {
+      "id": "1sf0yvt",
+      "postId": "1sf0yvt",
+      "sourceUrl": "https://www.reddit.com/r/GehaltAT/comments/1sf0yvt/",
+      "postDate": "2026-04-07",
+      "postTitle": "Anwendungsingenieur/All In/38,5h+8h",
+      "flair": null,
+      "upvotes": 9,
+      "numComments": 2,
+      "jobTitle": "Anwendungsingenieur",
+      "standardizedTitle": "Hardware Engineer",
+      "roleFamily": "degree-engineers",
+      "industry": "Engineering & Manufacturing",
+      "seniority": "senior",
+      "experienceYears": 14,
+      "region": null,
+      "hoursPerWeek": 38.5,
+      "employmentType": "employee",
+      "salaryKind": "current",
+      "paymentsPerYear": 14,
+      "grossMonthly": 6174.96,
+      "grossAnnual": 86449,
+      "netMonthly": null,
+      "hourlyGross": null,
+      "bonusAnnual": null,
+      "allIn": true,
+      "collectiveAgreement": null,
+      "salarySource": "image",
+      "derived": [
+        "paymentsPerYear",
+        "grossAnnual"
+      ],
+      "figuresVerified": true,
+      "evidence": [
+        "[image] Gehalt 03 6.174,96"
+      ],
+      "confidence": 0.65,
+      "notes": "Application engineer in product development for electronic components, 14 years in the same company, all-in with about 8 extra hours. Base salary only; the payslip adds overtime supplements and a company canteen and sports-club deductions before the payout.",
+      "notesDe": "Applikationsingenieur in der Produktentwicklung elektronischer Bauteile, 14 Jahre im selben Unternehmen, All-In mit etwa 8 Mehrstunden. Nur Grundgehalt; der Lohnzettel enthält zusätzlich Überstundenzuschläge sowie Abzüge für Betriebskantine und Sportverein vor der Auszahlung.",
       "collectiveAgreementGroup": null
     },
     {

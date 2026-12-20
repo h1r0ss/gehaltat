@@ -1052,6 +1052,10 @@
     "Technical Drafter": "technical-design-drafting",
     "Software Architect": "it-infrastructure-operations",
     "Support Team Lead": "it-infrastructure-operations",
-    "Sales Manager": "b2b-sales-account-management"
+    "Sales Manager": "b2b-sales-account-management",
+    "Medical Office Assistant": "administrative-clerical",
+    "Manufacturing Support Specialist": "production-manufacturing-operations",
+    "Biomedical Analyst": "allied-health-medical-technicians",
+    "Construction Foreman": "construction-site-management"
   }
 }
